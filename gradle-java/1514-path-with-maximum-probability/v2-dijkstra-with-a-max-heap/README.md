@@ -24,7 +24,7 @@ n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.3], start = 0, end = 2
 distance. So the node with the highest known probability is final when it is popped from a max-heap. Relax each neighbour with
 `best[u] * p`; skip stale heap entries.
 
-* Time: **O((V + E) log V)**.
+* Time: **O((V + E) log V)** — each edge can add a heap entry, and each heap operation is logarithmic.
 * Space: **O(V + E)** — adjacency and heap.
 
 ## Project layout

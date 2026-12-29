@@ -160,7 +160,7 @@ approach=r'''
 **One bit.** Powers of two are positive and have a single 1-bit. Subtracting 1 turns that bit off and every bit below it on, so
 `n & (n - 1)` is 0 exactly for powers of two (and for 0, which the `n > 0` check excludes).
 
-* Time: **O(1)**.
+* Time: **O(1)** — one bit operation.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",
@@ -218,7 +218,7 @@ approach=r'''
 **Steal the successor.** Copy `node.next.val` into `node`, then unlink `node.next`. The node that physically disappears is the successor,
 but the sequence of values is exactly the list without the deleted value.
 
-* Time: **O(1)**.
+* Time: **O(1)** — two assignments, independent of the length.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",
@@ -357,7 +357,7 @@ approach=r'''
 **Mod 9.** Since `10 ≡ 1 (mod 9)`, a number and its digit sum are congruent mod 9, and so is the final digit. That digit is between 1 and
 9 for positive input, so it equals `1 + (num - 1) % 9`. Zero stays zero.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one division with remainder.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",

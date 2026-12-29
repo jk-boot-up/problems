@@ -17,7 +17,7 @@ n = 1 → [0]
 approach=r'''
 **Mirror pairs.** Put `k` and `-k` for `k = 1..n/2`; each pair cancels. If `n` is odd, the remaining slot holds `0`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one step per pair.
 * Space: **O(1)** — besides the output.
 ''',
 tc="n", sc="1",
@@ -81,7 +81,7 @@ approach=r'''
 **Two sorted runs.** An in-order traversal of a BST yields its values in order. Collect both (iteratively, with a stack) and merge them
 like in merge sort.
 
-* Time: **O(m + n)**.
+* Time: **O(m + n)** — both traversals and the merge handle each node once.
 * Space: **O(m + n)** — the lists.
 ''',
 tc="n", sc="n",
@@ -164,7 +164,7 @@ approach=r'''
 **Bottom-up.** Recurse into both children first and replace them with the pruned results. Only then check the node itself: if it has no
 children left and its value is `target`, return `null`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 ''',
 tc="n", sc="n",
@@ -233,8 +233,8 @@ approach=r'''
 **Count, then order.** Binary search each row for the first `0`; its index is the soldier count. Encode each row as `count * m + index`
 so a plain integer sort orders by count, then by index, and take the first `k`.
 
-* Time: **O(m log n + m log m)**.
-* Space: **O(m)**.
+* Time: **O(m log n + m log m)** — one binary search per row, then sorting the rows.
+* Space: **O(m)** — one entry per row.
 ''',
 tc="nlogn", sc="n",
 java=r'''
@@ -304,7 +304,7 @@ approach=r'''
 **Staircase.** Start at the bottom-left. If the value is negative, everything to its right in that row is too: add `n - col` and move up.
 Otherwise move right. Each step leaves a row or a column for good.
 
-* Time: **O(m + n)**.
+* Time: **O(m + n)** — each step leaves a row or a column.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -371,8 +371,8 @@ approach=r'''
 time at which each employee hears the news: a child hears at `time[parent] + informTime[parent]`. The answer is the latest time. Iteration
 avoids deep recursion on a 10⁵-long chain.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — every employee enters the queue once.
+* Space: **O(n)** — the lists of direct reports and the queue.
 ''',
 tc="n", sc="n",
 java=r'''
@@ -467,7 +467,7 @@ approach=r'''
 When popping index `i`, return `stack[i] + inc[i]` and move `inc[i]` down to `inc[i - 1]`, since it also applies below.
 
 * Time: **O(1)** — every operation.
-* Space: **O(maxSize)**.
+* Space: **O(maxSize)** — one value and one pending increment per place.
 ''',
 tc="1", sc="n",
 java=r'''

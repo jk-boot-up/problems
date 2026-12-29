@@ -23,7 +23,7 @@ Given a binary array, return the length of the longest contiguous subarray with 
 **Balance.** Add +1 for a 1 and -1 for a 0. A subarray is balanced exactly when the running balance is the same at both ends. The balance
 stays within `[-n, n]`, so a plain array (offset by `n`) stores the earliest index of each balance; no hash map is needed.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one map access per number.
 * Space: **O(n)** — the `2n + 1` slots.
 
 ## Project layout

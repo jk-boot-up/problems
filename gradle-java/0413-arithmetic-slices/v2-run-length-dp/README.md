@@ -23,7 +23,7 @@ contiguous subarrays of `nums`.
 **Count slices ending here.** Let `cur` be the number of arithmetic slices ending at `i`. If `nums[i] - nums[i-1] == nums[i-1] - nums[i-2]`,
 then `cur = previous cur + 1` (all earlier slices extend, plus the new three-element one); otherwise `cur = 0`. Sum `cur` over all `i`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one comparison per number.
 * Space: **O(1)**.
 
 ## Project layout

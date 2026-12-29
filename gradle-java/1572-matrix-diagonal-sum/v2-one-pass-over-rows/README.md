@@ -21,7 +21,7 @@ Return the sum of a square matrix's primary diagonal and secondary diagonal, cou
 
 **Both diagonals per row.** Row `i` contributes `mat[i][i]` and `mat[i][n-1-i]`; when those are the same cell (`i == n-1-i`), add it once.
 
-* Time: **O(n)**.
+* Time: **O(n)** — two cells per row.
 * Space: **O(1)**.
 
 ## Project layout

@@ -926,7 +926,7 @@ approach=r'''
 **Inclusion–exclusion.** The overlap is a rectangle from `max` of the left/bottom edges to `min` of the right/top edges. Its width and
 height are clamped at 0 when the rectangles do not meet. Answer: `areaA + areaB - overlap`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — a fixed number of comparisons and multiplications.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",

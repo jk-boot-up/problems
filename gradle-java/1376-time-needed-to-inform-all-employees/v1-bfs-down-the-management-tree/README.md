@@ -24,8 +24,8 @@ n = 7, headID = 6, manager = [1,2,3,4,5,6,-1], informTime = [0,6,5,4,3,2,1] → 
 time at which each employee hears the news: a child hears at `time[parent] + informTime[parent]`. The answer is the latest time. Iteration
 avoids deep recursion on a 10⁵-long chain.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — every employee enters the queue once.
+* Space: **O(n)** — the lists of direct reports and the queue.
 
 ## Project layout
 

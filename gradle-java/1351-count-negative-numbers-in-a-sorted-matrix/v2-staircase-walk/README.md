@@ -22,7 +22,7 @@ A matrix is sorted in **non-increasing** order along every row and every column.
 **Staircase.** Start at the bottom-left. If the value is negative, everything to its right in that row is too: add `n - col` and move up.
 Otherwise move right. Each step leaves a row or a column for good.
 
-* Time: **O(m + n)**.
+* Time: **O(m + n)** — each step leaves a row or a column.
 * Space: **O(1)**.
 
 ## Project layout

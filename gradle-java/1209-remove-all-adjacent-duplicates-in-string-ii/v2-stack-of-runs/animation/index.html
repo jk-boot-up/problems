@@ -208,7 +208,7 @@ s = &quot;pbbcggttciiippooaais&quot;, k = 2 → &quot;ps&quot;</code></pre>
           <h3>💡 Key idea (v2 · Stack of runs)</h3>
           <div class="idea">Keep a stack of (letter, run length); when a run reaches k, pop it.</div>
           <p><strong>Runs on a stack.</strong> Push each letter: if it matches the top run, increase that run's count, else push a new run of 1. When a count hits <code>k</code>, pop the run; the runs on either side can now merge naturally on the next push. Rebuild the string from the remaining runs.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — each letter changes only the top of the stack.</li><li>Space: <strong>O(n)</strong> — the stack of runs.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -264,11 +264,11 @@ public class RemoveAdjacentDuplicatesII {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-search-the-next-group-again-and-again/animation/index.html">v1</a></td><td>Search the next group again and again</td><td><code>O(n² / k)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-stack-of-runs/animation/index.html">v2</a></td><td>Stack of runs</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Runs on a stack.</strong> Push each letter: if it matches the top run, increase that run's count, else push a new run of 1. When a count hits <code>k</code>, pop the run; the runs on either side can now merge naturally on the next push. Rebuild the string from the remaining runs.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — each letter changes only the top of the stack.</li><li>Space: <strong>O(n)</strong> — the stack of runs.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1209, "title": "Remove All Adjacent Duplicates in String II", "idea": "Keep a stack of (letter, run length); when a run reaches k, pop it.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1209, "title": "Remove All Adjacent Duplicates in String II", "idea": "Keep a stack of (letter, run length); when a run reaches k, pop it.", "time": "O(n)", "timeWhy": "each letter changes only the top of the stack.", "space": "O(n)", "spaceWhy": "the stack of runs.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

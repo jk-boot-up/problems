@@ -207,7 +207,7 @@ arr = [1,2,3,4],    k = 2 → 6</code></pre>
           <h3>💡 Key idea (v2 · Binary search on missing counts)</h3>
           <div class="idea">arr[i] − (i + 1) counts the positives missing before arr[i]; binary search where that count reaches k.</div>
           <p><strong>Missing counter.</strong> Before <code>arr[i]</code> there are <code>arr[i] - (i + 1)</code> missing positives, and this count never decreases. Binary search for the first index <code>lo</code> whose count is at least <code>k</code>. Exactly <code>lo</code> array values are below the answer, so the answer is <code>lo + k</code>.</p>
-<ul><li>Time: <strong>O(log n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(log n)</strong> — every step halves the range.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(log n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -256,11 +256,11 @@ public class KthMissingPositive {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-push-the-answer-up/animation/index.html">v1</a></td><td>Push the answer up</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-binary-search-on-missing-counts/animation/index.html">v2</a></td><td>Binary search on missing counts</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Missing counter.</strong> Before <code>arr[i]</code> there are <code>arr[i] - (i + 1)</code> missing positives, and this count never decreases. Binary search for the first index <code>lo</code> whose count is at least <code>k</code>. Exactly <code>lo</code> array values are below the answer, so the answer is <code>lo + k</code>.</p>
-<ul><li>Time: <strong>O(log n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(log n)</strong> — every step halves the range.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1539, "title": "Kth Missing Positive Number", "idea": "arr[i] \u2212 (i + 1) counts the positives missing before arr[i]; binary search where that count reaches k.", "time": "O(log n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "log", "sc": "1"};
+window.PROBLEM = {"num": 1539, "title": "Kth Missing Positive Number", "idea": "arr[i] \u2212 (i + 1) counts the positives missing before arr[i]; binary search where that count reaches k.", "time": "O(log n)", "timeWhy": "every step halves the range.", "space": "O(1)", "spaceWhy": "", "tc": "log", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

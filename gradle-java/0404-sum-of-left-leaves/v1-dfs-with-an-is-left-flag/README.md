@@ -21,7 +21,7 @@ Return the sum of all **left leaves**: leaves that are the left child of their p
 
 **DFS.** Recurse with a flag saying whether the node is a left child. A leaf contributes its value only when the flag is set.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node is visited once.
 * Space: **O(h)** — recursion depth.
 
 ## Project layout

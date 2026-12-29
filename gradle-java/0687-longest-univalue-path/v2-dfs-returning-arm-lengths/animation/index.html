@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · DFS returning arm lengths)</h3>
           <div class="idea">Each node returns the longest same-value arm going down; a path can bend through a node using two arms.</div>
           <p><strong>Arms.</strong> <code>arm(node)</code> is the longest downward path of equal values starting at <code>node</code>. A child's arm counts (plus one edge) only if the child has the same value. The best path bending at <code>node</code> uses both counted arms; record the maximum and return the longer arm.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one call per node.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(h)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -263,11 +263,11 @@ public class LongestUnivaluePath {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-measure-at-every-node/animation/index.html">v1</a></td><td>Measure at every node</td><td><code>O(n²)</code></td><td><code>O(h)</code></td></tr><tr class="on"><td><a href="../../v2-dfs-returning-arm-lengths/animation/index.html">v2</a></td><td>DFS returning arm lengths</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Arms.</strong> <code>arm(node)</code> is the longest downward path of equal values starting at <code>node</code>. A child's arm counts (plus one edge) only if the child has the same value. The best path bending at <code>node</code> uses both counted arms; record the maximum and return the longer arm.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one call per node.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 687, "title": "Longest Univalue Path", "idea": "Each node returns the longest same-value arm going down; a path can bend through a node using two arms.", "time": "O(n)", "timeWhy": "", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 687, "title": "Longest Univalue Path", "idea": "Each node returns the longest same-value arm going down; a path can bend through a node using two arms.", "time": "O(n)", "timeWhy": "one call per node.", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

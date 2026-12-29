@@ -23,8 +23,8 @@ s = "pbbcggttciiippooaais", k = 2 → "ps"
 **Runs on a stack.** Push each letter: if it matches the top run, increase that run's count, else push a new run of 1. When a count hits
 `k`, pop the run; the runs on either side can now merge naturally on the next push. Rebuild the string from the remaining runs.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — each letter changes only the top of the stack.
+* Space: **O(n)** — the stack of runs.
 
 ## Project layout
 

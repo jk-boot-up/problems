@@ -22,7 +22,7 @@ Given a non-negative integer `num`, repeatedly add its digits until one digit re
 **Mod 9.** Since `10 ≡ 1 (mod 9)`, a number and its digit sum are congruent mod 9, and so is the final digit. That digit is between 1 and
 9 for positive input, so it equals `1 + (num - 1) % 9`. Zero stays zero.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one division with remainder.
 * Space: **O(1)**.
 
 ## Project layout

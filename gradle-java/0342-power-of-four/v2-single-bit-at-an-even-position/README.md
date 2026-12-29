@@ -23,7 +23,7 @@ Return `true` if `n` is a power of four.
 **Two bit tests.** `n > 0 && (n & (n - 1)) == 0` checks for a single 1-bit. Powers of four have it at bit 0, 2, 4, …, so it must also
 overlap the mask `0x55555555` (binary `…0101`).
 
-* Time: **O(1)**.
+* Time: **O(1)** — a few bit operations.
 * Space: **O(1)**.
 
 ## Project layout

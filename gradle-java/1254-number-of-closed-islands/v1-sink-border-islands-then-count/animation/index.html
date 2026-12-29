@@ -210,7 +210,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Sink border islands, then count)</h3>
           <div class="idea">Remove islands that touch the border, then count the islands that remain.</div>
           <p><strong>Two flood fills.</strong> First sink (turn into water) every island reachable from a border land cell; those are not closed. Then every remaining island is closed: count them, sinking each as it is found. Work on a copy so the input is untouched.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(mn)</strong> — the copy and the fill stack.</li></ul>
+<ul><li>Time: <strong>O(mn)</strong> — each cell is sunk at most once.</li><li>Space: <strong>O(mn)</strong> — the copy and the fill stack.</li></ul>
           <div class="chips"><span class="chip">⏱ O(mn)</span><span class="chip">🧠 O(mn)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -283,11 +283,11 @@ public class NumberOfClosedIslands {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-sink-border-islands-then-count/animation/index.html">v1</a></td><td>Sink border islands, then count</td><td><code>O(mn)</code></td><td><code>O(mn)</code></td></tr><tr class=""><td><a href="../../v2-ask-each-island-once/animation/index.html">v2</a></td><td>Ask each island once</td><td><code>O(m · n)</code></td><td><code>O(m · n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two flood fills.</strong> First sink (turn into water) every island reachable from a border land cell; those are not closed. Then every remaining island is closed: count them, sinking each as it is found. Work on a copy so the input is untouched.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(mn)</strong> — the copy and the fill stack.</li></ul></div>
+<ul><li>Time: <strong>O(mn)</strong> — each cell is sunk at most once.</li><li>Space: <strong>O(mn)</strong> — the copy and the fill stack.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1254, "title": "Number of Closed Islands", "idea": "Remove islands that touch the border, then count the islands that remain.", "time": "O(mn)", "timeWhy": "", "space": "O(mn)", "spaceWhy": "the copy and the fill stack.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1254, "title": "Number of Closed Islands", "idea": "Remove islands that touch the border, then count the islands that remain.", "time": "O(mn)", "timeWhy": "each cell is sunk at most once.", "space": "O(mn)", "spaceWhy": "the copy and the fill stack.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

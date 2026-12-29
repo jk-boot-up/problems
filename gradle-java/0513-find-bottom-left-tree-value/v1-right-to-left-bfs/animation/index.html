@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Right-to-left BFS)</h3>
           <div class="idea">Do a BFS that visits each level right to left; the very last node dequeued is the bottom-left one.</div>
           <p><strong>Reverse BFS.</strong> Enqueue the right child before the left child. Then the last node dequeued is in the deepest level and is its leftmost node.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — every node enters the queue once.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(w)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class BottomLeftValue {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-right-to-left-bfs/animation/index.html">v1</a></td><td>Right-to-left BFS</td><td><code>O(n)</code></td><td><code>O(w)</code></td></tr><tr class=""><td><a href="../../v2-depth-first-search/animation/index.html">v2</a></td><td>Depth-first search</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Reverse BFS.</strong> Enqueue the right child before the left child. Then the last node dequeued is in the deepest level and is its leftmost node.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — every node enters the queue once.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 513, "title": "Find Bottom Left Tree Value", "idea": "Do a BFS that visits each level right to left; the very last node dequeued is the bottom-left one.", "time": "O(n)", "timeWhy": "", "space": "O(w)", "spaceWhy": "the widest level.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 513, "title": "Find Bottom Left Tree Value", "idea": "Do a BFS that visits each level right to left; the very last node dequeued is the bottom-left one.", "time": "O(n)", "timeWhy": "every node enters the queue once.", "space": "O(w)", "spaceWhy": "the widest level.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

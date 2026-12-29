@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · DFS with an is-left flag)</h3>
           <div class="idea">A node is a left leaf when it is a parent&#x27;s left child and has no children; pass that flag down.</div>
           <p><strong>DFS.</strong> Recurse with a flag saying whether the node is a left child. A leaf contributes its value only when the flag is set.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — every node is visited once.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(h)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -256,11 +256,11 @@ public class SumOfLeftLeaves {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-dfs-with-an-is-left-flag/animation/index.html">v1</a></td><td>DFS with an is-left flag</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr><tr class=""><td><a href="../../v2-stack-of-nodes/animation/index.html">v2</a></td><td>Stack of nodes</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>DFS.</strong> Recurse with a flag saying whether the node is a left child. A leaf contributes its value only when the flag is set.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — every node is visited once.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 404, "title": "Sum of Left Leaves", "idea": "A node is a left leaf when it is a parent's left child and has no children; pass that flag down.", "time": "O(n)", "timeWhy": "", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 404, "title": "Sum of Left Leaves", "idea": "A node is a left leaf when it is a parent's left child and has no children; pass that flag down.", "time": "O(n)", "timeWhy": "every node is visited once.", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

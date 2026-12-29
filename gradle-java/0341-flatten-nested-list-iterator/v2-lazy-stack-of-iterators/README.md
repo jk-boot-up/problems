@@ -29,7 +29,7 @@ A nested list holds integers or other nested lists. Implement an iterator over a
 iterator. If it is exhausted, pop it; if its next item is a list, push that list's iterator; if it is an integer, keep it ready. Empty
 lists simply get popped. `next` returns the ready integer.
 
-* Time: **O(1)** amortised — each item and each list is visited once over the whole iteration.
+* Time: **O(1)** — amortised: each item and each list is visited once over the whole iteration.
 * Space: **O(d)** — one iterator per nesting level.
 
 ## Project layout

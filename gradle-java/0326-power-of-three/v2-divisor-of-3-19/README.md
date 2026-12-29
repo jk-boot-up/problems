@@ -24,7 +24,7 @@ Return `true` if `n` is a power of three (`n == 3^x` for some integer `x >= 0`).
 **One modulo.** `3^19 = 1162261467` is the biggest power of three that fits in an `int`. Since 3 is prime, the positive divisors of
 `3^19` are exactly `3^0 … 3^19`. So `n` is a power of three iff `n > 0` and `1162261467 % n == 0`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one division with remainder.
 * Space: **O(1)**.
 
 ## Project layout

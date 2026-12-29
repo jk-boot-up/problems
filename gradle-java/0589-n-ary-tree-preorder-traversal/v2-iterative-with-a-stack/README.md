@@ -28,7 +28,7 @@ The tree uses `NaryPreorder.Node`, which has `val` and `children`.
 **Explicit stack.** Pop a node, record it, then push its children from right to left so the leftmost child is on top. This avoids deep
 recursion.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node is pushed and popped once.
 * Space: **O(n)** — the stack.
 
 ## Project layout

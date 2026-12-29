@@ -208,7 +208,7 @@ nums = [9], target = 3 → 0</code></pre>
           <h3>💡 Key idea (v2 · DP over the target)</h3>
           <div class="idea">Order matters, so ways(t) sums ways(t − x) over every choice x of the last number.</div>
           <p><strong>Last element.</strong> <code>ways[0] = 1</code> (the empty sequence). For <code>t = 1..target</code>, every sequence summing to <code>t</code> ends in some <code>x</code>, so <code>ways[t] = Σ ways[t - x]</code> over <code>x &lt;= t</code>. Some unused intermediate values can overflow an <code>int</code>; Java's wrap-around arithmetic is exact modulo <code>2^32</code>, so the guaranteed-small final answer is still correct.</p>
-<ul><li>Time: <strong>O(target · n)</strong>.</li><li>Space: <strong>O(target)</strong>.</li></ul>
+<ul><li>Time: <strong>O(target · n)</strong> — <code>n</code> choices for each sum up to the target.</li><li>Space: <strong>O(target)</strong> — one entry per sum.</li></ul>
           <div class="chips"><span class="chip">⏱ O(target · n)</span><span class="chip">🧠 O(target)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -255,11 +255,11 @@ public class CombinationSumIV {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-recursion-with-memory/animation/index.html">v1</a></td><td>Recursion with memory</td><td><code>O(target · n)</code></td><td><code>O(target)</code></td></tr><tr class="on"><td><a href="../../v2-dp-over-the-target/animation/index.html">v2</a></td><td>DP over the target</td><td><code>O(target · n)</code></td><td><code>O(target)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Last element.</strong> <code>ways[0] = 1</code> (the empty sequence). For <code>t = 1..target</code>, every sequence summing to <code>t</code> ends in some <code>x</code>, so <code>ways[t] = Σ ways[t - x]</code> over <code>x &lt;= t</code>. Some unused intermediate values can overflow an <code>int</code>; Java's wrap-around arithmetic is exact modulo <code>2^32</code>, so the guaranteed-small final answer is still correct.</p>
-<ul><li>Time: <strong>O(target · n)</strong>.</li><li>Space: <strong>O(target)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(target · n)</strong> — <code>n</code> choices for each sum up to the target.</li><li>Space: <strong>O(target)</strong> — one entry per sum.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 377, "title": "Combination Sum IV", "idea": "Order matters, so ways(t) sums ways(t \u2212 x) over every choice x of the last number.", "time": "O(target \u00b7 n)", "timeWhy": "", "space": "O(target)", "spaceWhy": "", "tc": "n2", "sc": "n"};
+window.PROBLEM = {"num": 377, "title": "Combination Sum IV", "idea": "Order matters, so ways(t) sums ways(t \u2212 x) over every choice x of the last number.", "time": "O(target \u00b7 n)", "timeWhy": "`n` choices for each sum up to the target.", "space": "O(target)", "spaceWhy": "one entry per sum.", "tc": "n2", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

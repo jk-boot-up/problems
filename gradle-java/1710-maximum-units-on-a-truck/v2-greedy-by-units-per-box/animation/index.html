@@ -207,7 +207,7 @@ boxTypes = [[5,10],[2,5],[4,7],[3,9]], truckSize = 10 → 91</code></pre>
           <h3>💡 Key idea (v2 · Greedy by units per box)</h3>
           <div class="idea">Load the boxes with the most units per box first.</div>
           <p><strong>Best boxes first.</strong> Every box takes one slot, so a box with more units is always at least as good. Unit counts are at most 1000, so bucket the box counts by units (no comparison sort needed) and load from 1000 down until the truck is full.</p>
-<ul><li>Time: <strong>O(n + U)</strong> — <code>U = 1000</code>.</li><li>Space: <strong>O(U)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n + U)</strong> — <code>U = 1000</code>.</li><li>Space: <strong>O(U)</strong> — one counter for each possible number of units.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n + U)</span><span class="chip">🧠 O(U)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -258,11 +258,11 @@ public class MaximumUnitsOnTruck {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-sort-the-box-types/animation/index.html">v1</a></td><td>Sort the box types</td><td><code>O(n log n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-greedy-by-units-per-box/animation/index.html">v2</a></td><td>Greedy by units per box</td><td><code>O(n + U)</code></td><td><code>O(U)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Best boxes first.</strong> Every box takes one slot, so a box with more units is always at least as good. Unit counts are at most 1000, so bucket the box counts by units (no comparison sort needed) and load from 1000 down until the truck is full.</p>
-<ul><li>Time: <strong>O(n + U)</strong> — <code>U = 1000</code>.</li><li>Space: <strong>O(U)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n + U)</strong> — <code>U = 1000</code>.</li><li>Space: <strong>O(U)</strong> — one counter for each possible number of units.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1710, "title": "Maximum Units on a Truck", "idea": "Load the boxes with the most units per box first.", "time": "O(n + U)", "timeWhy": "`U = 1000`.", "space": "O(U)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1710, "title": "Maximum Units on a Truck", "idea": "Load the boxes with the most units per box first.", "time": "O(n + U)", "timeWhy": "`U = 1000`.", "space": "O(U)", "spaceWhy": "one counter for each possible number of units.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

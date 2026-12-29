@@ -207,7 +207,7 @@ root1 = [1,null,8], root2 = [8,1]  → [1,1,8,8]</code></pre>
           <h3>💡 Key idea (v2 · In-order lists, then merge)</h3>
           <div class="idea">An in-order walk of each tree is sorted; merge the two sorted lists.</div>
           <p><strong>Two sorted runs.</strong> An in-order traversal of a BST yields its values in order. Collect both (iteratively, with a stack) and merge them like in merge sort.</p>
-<ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(m + n)</strong> — the lists.</li></ul>
+<ul><li>Time: <strong>O(m + n)</strong> — both traversals and the merge handle each node once.</li><li>Space: <strong>O(m + n)</strong> — the lists.</li></ul>
           <div class="chips"><span class="chip">⏱ O(m + n)</span><span class="chip">🧠 O(m + n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -271,11 +271,11 @@ public class AllElementsTwoBST {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-collect-and-sort/animation/index.html">v1</a></td><td>Collect and sort</td><td><code>O(n log n)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-in-order-lists-then-merge/animation/index.html">v2</a></td><td>In-order lists, then merge</td><td><code>O(m + n)</code></td><td><code>O(m + n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two sorted runs.</strong> An in-order traversal of a BST yields its values in order. Collect both (iteratively, with a stack) and merge them like in merge sort.</p>
-<ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(m + n)</strong> — the lists.</li></ul></div>
+<ul><li>Time: <strong>O(m + n)</strong> — both traversals and the merge handle each node once.</li><li>Space: <strong>O(m + n)</strong> — the lists.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1305, "title": "All Elements in Two Binary Search Trees", "idea": "An in-order walk of each tree is sorted; merge the two sorted lists.", "time": "O(m + n)", "timeWhy": "", "space": "O(m + n)", "spaceWhy": "the lists.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1305, "title": "All Elements in Two Binary Search Trees", "idea": "An in-order walk of each tree is sorted; merge the two sorted lists.", "time": "O(m + n)", "timeWhy": "both traversals and the merge handle each node once.", "space": "O(m + n)", "spaceWhy": "the lists.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

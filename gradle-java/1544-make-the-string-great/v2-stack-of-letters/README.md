@@ -24,8 +24,8 @@ pairs and return the resulting string (possibly empty).
 **Stack.** Read characters left to right. If the next one and the top of the stack differ exactly by the case offset (`|a - b| == 32`),
 pop; otherwise push. Removing a pair can expose a new pair, which the stack handles automatically.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — each letter is pushed and popped at most once.
+* Space: **O(n)** — the stack.
 
 ## Project layout
 

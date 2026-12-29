@@ -22,7 +22,7 @@ Return the leftmost value in the **last** row of a binary tree.
 **Reverse BFS.** Enqueue the right child before the left child. Then the last node dequeued is in the deepest level and is its leftmost
 node.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node enters the queue once.
 * Space: **O(w)** — the widest level.
 
 ## Project layout

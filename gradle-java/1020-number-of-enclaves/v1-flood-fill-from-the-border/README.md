@@ -25,7 +25,7 @@ which you **cannot** walk off the grid.
 **Reverse the question.** A land cell can escape iff it is connected to a border land cell. Flood fill (iteratively, with a stack) from
 every border land cell, marking cells as visited. Count the land cells that were never reached.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell is sunk or counted at most once.
 * Space: **O(mn)** — the visited marks and stack.
 
 ## Project layout

@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Multi-source BFS)</h3>
           <div class="idea">Multi-source BFS from all land cells at once; the last water cell reached is the farthest.</div>
           <p><strong>All sources at once.</strong> Put every land cell in the queue at distance 0 and BFS outward in 4 directions. On a grid without obstacles the BFS distance equals the Manhattan distance to the nearest land. The number of BFS rounds needed to cover all water is the answer.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n²)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n²)</strong> — each cell enters the queue at most once.</li><li>Space: <strong>O(n²)</strong> — the queue.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n²)</span><span class="chip">🧠 O(n²)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -271,11 +271,11 @@ public class AsFarFromLand {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-compare-with-all-land-cells/animation/index.html">v1</a></td><td>Compare with all land cells</td><td><code>O(n⁴)</code></td><td><code>O(n²)</code></td></tr><tr class="on"><td><a href="../../v2-multi-source-bfs/animation/index.html">v2</a></td><td>Multi-source BFS</td><td><code>O(n²)</code></td><td><code>O(n²)</code></td></tr><tr class=""><td><a href="../../v3-two-passes-over-the-grid/animation/index.html">v3</a></td><td>Two passes over the grid</td><td><code>O(n²)</code></td><td><code>O(n²)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>All sources at once.</strong> Put every land cell in the queue at distance 0 and BFS outward in 4 directions. On a grid without obstacles the BFS distance equals the Manhattan distance to the nearest land. The number of BFS rounds needed to cover all water is the answer.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n²)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n²)</strong> — each cell enters the queue at most once.</li><li>Space: <strong>O(n²)</strong> — the queue.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1162, "title": "As Far from Land as Possible", "idea": "Multi-source BFS from all land cells at once; the last water cell reached is the farthest.", "time": "O(n\u00b2)", "timeWhy": "", "space": "O(n\u00b2)", "spaceWhy": "", "tc": "n2", "sc": "n2"};
+window.PROBLEM = {"num": 1162, "title": "As Far from Land as Possible", "idea": "Multi-source BFS from all land cells at once; the last water cell reached is the farthest.", "time": "O(n\u00b2)", "timeWhy": "each cell enters the queue at most once.", "space": "O(n\u00b2)", "spaceWhy": "the queue.", "tc": "n2", "sc": "n2"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

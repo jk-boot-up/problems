@@ -207,7 +207,7 @@ students = [1,1,1,0,0,1], sandwiches = [1,0,0,0,1,1] → 3</code></pre>
           <h3>💡 Key idea (v2 · Count preferences)</h3>
           <div class="idea">Queue order does not matter: the line only stalls when nobody left wants the sandwich on top.</div>
           <p><strong>Counts suffice.</strong> Students rotate freely, so the top sandwich is eventually taken if anyone still wants that type. Count students per preference. For each sandwich from the top, if its count is zero, everyone left is stuck; otherwise decrement it.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one pass to count and one over the sandwiches.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -256,11 +256,11 @@ public class StudentsUnableToEat {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-simulate-the-queue/animation/index.html">v1</a></td><td>Simulate the queue</td><td><code>O(n²)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-count-preferences/animation/index.html">v2</a></td><td>Count preferences</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Counts suffice.</strong> Students rotate freely, so the top sandwich is eventually taken if anyone still wants that type. Count students per preference. For each sandwich from the top, if its count is zero, everyone left is stuck; otherwise decrement it.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one pass to count and one over the sandwiches.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1700, "title": "Number of Students Unable to Eat Lunch", "idea": "Queue order does not matter: the line only stalls when nobody left wants the sandwich on top.", "time": "O(n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 1700, "title": "Number of Students Unable to Eat Lunch", "idea": "Queue order does not matter: the line only stalls when nobody left wants the sandwich on top.", "time": "O(n)", "timeWhy": "one pass to count and one over the sandwiches.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

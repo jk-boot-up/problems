@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Prefix minimum, check every pair)</h3>
           <div class="idea">For each j, the best &#x27;1&#x27; is the minimum to its left; look for a k with that minimum &lt; nums[k] &lt; nums[j].</div>
           <p><strong>Fix the middle.</strong> Track the smallest value before <code>j</code>. For each later <code>k</code>, check <code>min &lt; nums[k] &lt; nums[j]</code>.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n²)</strong> — for each middle number, all numbers behind it are checked.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n²)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -256,11 +256,11 @@ public class Pattern132 {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-prefix-minimum-check-every-pair/animation/index.html">v1</a></td><td>Prefix minimum, check every pair</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-monotonic-stack-from-the-right/animation/index.html">v2</a></td><td>Monotonic stack from the right</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Fix the middle.</strong> Track the smallest value before <code>j</code>. For each later <code>k</code>, check <code>min &lt; nums[k] &lt; nums[j]</code>.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n²)</strong> — for each middle number, all numbers behind it are checked.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 456, "title": "132 Pattern", "idea": "For each j, the best '1' is the minimum to its left; look for a k with that minimum < nums[k] < nums[j].", "time": "O(n\u00b2)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n2", "sc": "1"};
+window.PROBLEM = {"num": 456, "title": "132 Pattern", "idea": "For each j, the best '1' is the minimum to its left; look for a k with that minimum < nums[k] < nums[j].", "time": "O(n\u00b2)", "timeWhy": "for each middle number, all numbers behind it are checked.", "space": "O(1)", "spaceWhy": "", "tc": "n2", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

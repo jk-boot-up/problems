@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Next smaller-or-equal with a stack)</h3>
           <div class="idea">Each item&#x27;s discount is the next item to its right that costs no more; a monotonic stack finds all of them in one pass.</div>
           <p><strong>Pending items.</strong> Keep a stack of indices still waiting for their discount (their prices increase up the stack). When a new price is <code>&lt;=</code> the price on top, that top item gets this discount: pop it and subtract. Then push the new index.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — each price is pushed and popped at most once.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class FinalPrices {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-look-ahead-for-each-price/animation/index.html">v1</a></td><td>Look ahead for each price</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-next-smaller-or-equal-with-a-stack/animation/index.html">v2</a></td><td>Next smaller-or-equal with a stack</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Pending items.</strong> Keep a stack of indices still waiting for their discount (their prices increase up the stack). When a new price is <code>&lt;=</code> the price on top, that top item gets this discount: pop it and subtract. Then push the new index.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — each price is pushed and popped at most once.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1475, "title": "Final Prices With a Special Discount in a Shop", "idea": "Each item's discount is the next item to its right that costs no more; a monotonic stack finds all of them in one pass.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1475, "title": "Final Prices With a Special Discount in a Shop", "idea": "Each item's discount is the next item to its right that costs no more; a monotonic stack finds all of them in one pass.", "time": "O(n)", "timeWhy": "each price is pushed and popped at most once.", "space": "O(n)", "spaceWhy": "the stack.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

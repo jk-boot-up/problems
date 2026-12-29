@@ -24,7 +24,7 @@ root = [1], target = 1, k = 3 → []
 neighbours: left, right and parent. Run BFS from `target` for `k` levels, with a visited set so no node is used twice; the last level is
 the answer.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass for the parents and one search, each visiting a node once.
 * Space: **O(n)** — the parent map, visited set and queue.
 
 Hash lookups use `MyHashMap` / `MyHashSet`, our own hash table (bucket array, chaining, resizing), instead of `java.util.HashMap`.

@@ -212,7 +212,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Iterative with a stack)</h3>
           <div class="idea">Use a stack; push children in reverse so the leftmost child is processed first.</div>
           <p><strong>Explicit stack.</strong> Pop a node, record it, then push its children from right to left so the leftmost child is on top. This avoids deep recursion.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — every node is pushed and popped once.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -273,11 +273,11 @@ public class NaryPreorder {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-recursion/animation/index.html">v1</a></td><td>Recursion</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr><tr class="on"><td><a href="../../v2-iterative-with-a-stack/animation/index.html">v2</a></td><td>Iterative with a stack</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Explicit stack.</strong> Pop a node, record it, then push its children from right to left so the leftmost child is on top. This avoids deep recursion.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — every node is pushed and popped once.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 589, "title": "N-ary Tree Preorder Traversal", "idea": "Use a stack; push children in reverse so the leftmost child is processed first.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "the stack.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 589, "title": "N-ary Tree Preorder Traversal", "idea": "Use a stack; push children in reverse so the leftmost child is processed first.", "time": "O(n)", "timeWhy": "every node is pushed and popped once.", "space": "O(n)", "spaceWhy": "the stack.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

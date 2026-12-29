@@ -24,8 +24,8 @@ Return the final prices.
 **Pending items.** Keep a stack of indices still waiting for their discount (their prices increase up the stack). When a new price is `<=`
 the price on top, that top item gets this discount: pop it and subtract. Then push the new index.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — each price is pushed and popped at most once.
+* Space: **O(n)** — the stack.
 
 ## Project layout
 

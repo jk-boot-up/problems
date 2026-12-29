@@ -23,7 +23,7 @@ root = [1,2,4,null,3],  to_delete = [3]   → [[1,2,4]]
 A kept node with that flag set is a new root. Process children before deciding, and return `null` for a deleted node so its parent
 unlinks it.
 
-* Time: **O(n + d)**.
+* Time: **O(n + d)** — every node is visited once, plus `d` values for the set.
 * Space: **O(h + d)** — recursion and the set.
 
 Hash lookups use `MyHashMap` / `MyHashSet`, our own hash table (bucket array, chaining, resizing), instead of `java.util.HashMap`.

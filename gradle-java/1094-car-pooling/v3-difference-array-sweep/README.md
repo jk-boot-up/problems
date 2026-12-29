@@ -24,7 +24,7 @@ trips = [[2,1,5],[3,3,7]], capacity = 5 → true
 keeping a running sum; if it ever exceeds `capacity`, return `false`.
 
 * Time: **O(n + L)** — `L = 1001` positions.
-* Space: **O(L)**.
+* Space: **O(L)** — one entry per position of the road.
 
 ## Project layout
 

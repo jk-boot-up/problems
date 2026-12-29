@@ -23,7 +23,7 @@ Return the lowest total ASCII value of characters deleted from `s1` and `s2` to 
 `dp[i-1][j-1]`. Otherwise delete one of them: `min(dp[i-1][j] + s1[i-1], dp[i][j-1] + s2[j-1])`. The first row and column delete
 everything.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — one step for each pair of letters.
 * Space: **O(n)** — one row.
 
 ## Project layout

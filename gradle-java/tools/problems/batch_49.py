@@ -17,7 +17,7 @@ Return the sum of a square matrix's primary diagonal and secondary diagonal, cou
 approach=r'''
 **Both diagonals per row.** Row `i` contributes `mat[i][i]` and `mat[i][n-1-i]`; when those are the same cell (`i == n-1-i`), add it once.
 
-* Time: **O(n)**.
+* Time: **O(n)** — two cells per row.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -81,7 +81,7 @@ approach=r'''
 **Contribution.** Element `i` is in `(i + 1) · (n - i)` subarrays (choose a start at or before it and an end at or after it). Of these,
 `((i + 1) · (n - i) + 1) / 2` have odd length. Add `arr[i]` times that count.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one multiplication per number.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -124,7 +124,7 @@ idea="Try every start and every odd length, reading each sum from prefix sums.",
 approach=r'''
 **Enumerate with prefix sums.** `prefix[j] - prefix[i]` is the sum of `arr[i..j-1]`. Loop over every start and every odd length.
 
-* Time: **O(n²)**.
+* Time: **O(n²)** — one subtraction for each start and odd length.
 * Space: **O(n)** — the prefix array.
 ''',
 tc="n2", sc="n",
@@ -176,7 +176,7 @@ approach=r'''
 **BFS per level.** Walk each level left to right, remembering the previous value. On even levels require `val` odd and `val > prev`; on odd
 levels require `val` even and `val < prev`. Fail fast on the first violation.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node enters the queue once.
 * Space: **O(w)** — the widest level.
 ''',
 tc="n", sc="n",
@@ -256,8 +256,8 @@ approach=r'''
 **Minimax Dijkstra.** Extending a path can only keep or raise its maximum step, so the greedy order of Dijkstra still holds. Store
 `effort[cell]`, pop the cell with the smallest effort, and relax each neighbour with `max(effort[cell], |height difference|)`.
 
-* Time: **O(mn log(mn))**.
-* Space: **O(mn)**.
+* Time: **O(mn log(mn))** — each cell can be added to the heap by each of its neighbours.
+* Space: **O(mn)** — the heap and one effort per cell.
 ''',
 tc="nlogn", sc="n",
 java=r'''
@@ -344,7 +344,7 @@ approach=r'''
 means the **longest** such block. All values are positive, so a sliding window finds it: grow the right end, shrink from the left while the
 sum is too big, and record the length when the sum is exactly right.
 
-* Time: **O(n)**.
+* Time: **O(n)** — both ends of the window only move to the right.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -419,7 +419,7 @@ spec=r'''
 approach=r'''
 **Row sums.** Add up each row and track the maximum.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each account is read once.
 * Space: **O(1)**.
 ''',
 tc="n2", sc="1",
@@ -481,7 +481,7 @@ approach=r'''
 **Counts suffice.** Students rotate freely, so the top sandwich is eventually taken if anyone still wants that type. Count students per
 preference. For each sandwich from the top, if its count is zero, everyone left is stuck; otherwise decrement it.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass to count and one over the sandwiches.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -547,7 +547,7 @@ approach=r'''
 bucket the box counts by units (no comparison sort needed) and load from 1000 down until the truck is full.
 
 * Time: **O(n + U)** — `U = 1000`.
-* Space: **O(U)**.
+* Space: **O(U)** — one counter for each possible number of units.
 ''',
 tc="n", sc="1",
 java=r'''
@@ -680,7 +680,7 @@ approach=r'''
 **Shared endpoint.** Every edge touches the centre and no other node appears twice, so the node common to `edges[0]` and `edges[1]` is the
 centre.
 
-* Time: **O(1)**.
+* Time: **O(1)** — only two edges are read.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",

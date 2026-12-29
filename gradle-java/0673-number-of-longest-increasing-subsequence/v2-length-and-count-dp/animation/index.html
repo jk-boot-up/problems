@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Length and count DP)</h3>
           <div class="idea">Alongside the LIS length ending at each index, keep how many subsequences achieve it.</div>
           <p><strong>Two arrays.</strong> <code>len[i]</code> is the longest increasing subsequence ending at <code>i</code>, <code>cnt[i]</code> how many reach that length. For each <code>j &lt; i</code> with <code>nums[j] &lt; nums[i]</code>: a longer chain <code>len[j] + 1 &gt; len[i]</code> replaces the count with <code>cnt[j]</code>; an equal one adds <code>cnt[j]</code>. Finally add up the counts of all positions whose length is the maximum.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n²)</strong> — each number is compared with all numbers before it.</li><li>Space: <strong>O(n)</strong> — a length and a counter per number.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n²)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -267,11 +267,11 @@ public class NumberOfLIS {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-try-all-subsequences/animation/index.html">v1</a></td><td>Try all subsequences</td><td><code>O(2ⁿ)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-length-and-count-dp/animation/index.html">v2</a></td><td>Length and count DP</td><td><code>O(n²)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two arrays.</strong> <code>len[i]</code> is the longest increasing subsequence ending at <code>i</code>, <code>cnt[i]</code> how many reach that length. For each <code>j &lt; i</code> with <code>nums[j] &lt; nums[i]</code>: a longer chain <code>len[j] + 1 &gt; len[i]</code> replaces the count with <code>cnt[j]</code>; an equal one adds <code>cnt[j]</code>. Finally add up the counts of all positions whose length is the maximum.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n²)</strong> — each number is compared with all numbers before it.</li><li>Space: <strong>O(n)</strong> — a length and a counter per number.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 673, "title": "Number of Longest Increasing Subsequence", "idea": "Alongside the LIS length ending at each index, keep how many subsequences achieve it.", "time": "O(n\u00b2)", "timeWhy": "", "space": "O(n)", "spaceWhy": "", "tc": "n2", "sc": "n"};
+window.PROBLEM = {"num": 673, "title": "Number of Longest Increasing Subsequence", "idea": "Alongside the LIS length ending at each index, keep how many subsequences achieve it.", "time": "O(n\u00b2)", "timeWhy": "each number is compared with all numbers before it.", "space": "O(n)", "spaceWhy": "a length and a counter per number.", "tc": "n2", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

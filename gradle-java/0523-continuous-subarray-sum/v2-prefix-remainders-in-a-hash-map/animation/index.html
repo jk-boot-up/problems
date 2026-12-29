@@ -208,7 +208,7 @@ nums = [23,2,6,4,7], k = 13 → false</code></pre>
           <h3>💡 Key idea (v2 · Prefix remainders in a hash map)</h3>
           <div class="idea">Two prefix sums with the same remainder mod k bracket a subarray whose sum is a multiple of k.</div>
           <p><strong>Same remainder.</strong> If <code>prefix[j] % k == prefix[i] % k</code> then <code>nums[i..j-1]</code> sums to a multiple of <code>k</code>. Record the <strong>earliest</strong> index of each remainder in a <code>MyHashMap</code> (remainder 0 at index -1, for subarrays starting at 0); if a remainder repeats at least two positions later, return <code>true</code>. Use <code>long</code> because the running value plus <code>nums[i]</code> can pass <code>2^31</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(min(n, k))</strong> — distinct remainders.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one map access per number.</li><li>Space: <strong>O(min(n, k))</strong> — distinct remainders.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(min(n, k))</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -260,11 +260,11 @@ public class ContinuousSubarraySum {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-test-all-parts/animation/index.html">v1</a></td><td>Test all parts</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-prefix-remainders-in-a-hash-map/animation/index.html">v2</a></td><td>Prefix remainders in a hash map</td><td><code>O(n)</code></td><td><code>O(min(n, k))</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Same remainder.</strong> If <code>prefix[j] % k == prefix[i] % k</code> then <code>nums[i..j-1]</code> sums to a multiple of <code>k</code>. Record the <strong>earliest</strong> index of each remainder in a <code>MyHashMap</code> (remainder 0 at index -1, for subarrays starting at 0); if a remainder repeats at least two positions later, return <code>true</code>. Use <code>long</code> because the running value plus <code>nums[i]</code> can pass <code>2^31</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(min(n, k))</strong> — distinct remainders.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one map access per number.</li><li>Space: <strong>O(min(n, k))</strong> — distinct remainders.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 523, "title": "Continuous Subarray Sum", "idea": "Two prefix sums with the same remainder mod k bracket a subarray whose sum is a multiple of k.", "time": "O(n)", "timeWhy": "", "space": "O(min(n, k))", "spaceWhy": "distinct remainders.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 523, "title": "Continuous Subarray Sum", "idea": "Two prefix sums with the same remainder mod k bracket a subarray whose sum is a multiple of k.", "time": "O(n)", "timeWhy": "one map access per number.", "space": "O(min(n, k))", "spaceWhy": "distinct remainders.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

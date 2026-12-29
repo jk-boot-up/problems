@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Row-by-row DP)</h3>
           <div class="idea">Row by row, each cell adds the cheapest of the up to three cells above it.</div>
           <p><strong>DP.</strong> <code>best[c]</code> is the cheapest path ending at column <code>c</code> of the current row. For the next row, each cell adds <code>min(best[c-1], best[c], best[c+1])</code> (where they exist). The answer is the minimum of the last row.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n)</strong> — two rows.</li></ul>
+<ul><li>Time: <strong>O(n²)</strong> — each of the <code>n²</code> cells looks at three cells above.</li><li>Space: <strong>O(n)</strong> — two rows.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n²)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -264,11 +264,11 @@ public class MinimumFallingPathSum {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-recursion/animation/index.html">v1</a></td><td>Recursion</td><td><code>O(n · 3ⁿ)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-row-by-row-dp/animation/index.html">v2</a></td><td>Row-by-row DP</td><td><code>O(n²)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>DP.</strong> <code>best[c]</code> is the cheapest path ending at column <code>c</code> of the current row. For the next row, each cell adds <code>min(best[c-1], best[c], best[c+1])</code> (where they exist). The answer is the minimum of the last row.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n)</strong> — two rows.</li></ul></div>
+<ul><li>Time: <strong>O(n²)</strong> — each of the <code>n²</code> cells looks at three cells above.</li><li>Space: <strong>O(n)</strong> — two rows.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 931, "title": "Minimum Falling Path Sum", "idea": "Row by row, each cell adds the cheapest of the up to three cells above it.", "time": "O(n\u00b2)", "timeWhy": "", "space": "O(n)", "spaceWhy": "two rows.", "tc": "n2", "sc": "n"};
+window.PROBLEM = {"num": 931, "title": "Minimum Falling Path Sum", "idea": "Row by row, each cell adds the cheapest of the up to three cells above it.", "time": "O(n\u00b2)", "timeWhy": "each of the `n\u00b2` cells looks at three cells above.", "space": "O(n)", "spaceWhy": "two rows.", "tc": "n2", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

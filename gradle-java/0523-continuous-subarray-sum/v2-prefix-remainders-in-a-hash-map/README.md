@@ -24,7 +24,7 @@ nums = [23,2,6,4,7], k = 13 → false
 each remainder in a `MyHashMap` (remainder 0 at index -1, for subarrays starting at 0); if a remainder repeats at least two positions
 later, return `true`. Use `long` because the running value plus `nums[i]` can pass `2^31`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one map access per number.
 * Space: **O(min(n, k))** — distinct remainders.
 
 Hash lookups use `MyHashMap` / `MyHashSet`, our own hash table (bucket array, chaining, resizing), instead of `java.util.HashMap`.

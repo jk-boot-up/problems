@@ -28,7 +28,7 @@ Return whether the tree is Even-Odd.
 **BFS per level.** Walk each level left to right, remembering the previous value. On even levels require `val` odd and `val > prev`; on odd
 levels require `val` even and `val < prev`. Fail fast on the first violation.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node enters the queue once.
 * Space: **O(w)** — the widest level.
 
 ## Project layout

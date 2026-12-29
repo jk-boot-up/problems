@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Stack of letters)</h3>
           <div class="idea">Use the output as a stack; drop the top whenever the next letter is the same letter in the other case.</div>
           <p><strong>Stack.</strong> Read characters left to right. If the next one and the top of the stack differ exactly by the case offset (<code>|a - b| == 32</code>), pop; otherwise push. Removing a pair can expose a new pair, which the stack handles automatically.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — each letter is pushed and popped at most once.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class MakeStringGreat {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-remove-one-pair-after-the-other/animation/index.html">v1</a></td><td>Remove one pair after the other</td><td><code>O(n²)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-stack-of-letters/animation/index.html">v2</a></td><td>Stack of letters</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Stack.</strong> Read characters left to right. If the next one and the top of the stack differ exactly by the case offset (<code>|a - b| == 32</code>), pop; otherwise push. Removing a pair can expose a new pair, which the stack handles automatically.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — each letter is pushed and popped at most once.</li><li>Space: <strong>O(n)</strong> — the stack.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1544, "title": "Make The String Great", "idea": "Use the output as a stack; drop the top whenever the next letter is the same letter in the other case.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1544, "title": "Make The String Great", "idea": "Use the output as a stack; drop the top whenever the next letter is the same letter in the other case.", "time": "O(n)", "timeWhy": "each letter is pushed and popped at most once.", "space": "O(n)", "spaceWhy": "the stack.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Row sums)</h3>
           <div class="idea">Sum each row and keep the largest.</div>
           <p><strong>Row sums.</strong> Add up each row and track the maximum.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(mn)</strong> — each account is read once.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(mn)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -256,11 +256,11 @@ public class RichestCustomerWealth {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-store-all-totals/animation/index.html">v1</a></td><td>Store all totals</td><td><code>O(m · n)</code></td><td><code>O(m)</code></td></tr><tr class="on"><td><a href="../../v2-row-sums/animation/index.html">v2</a></td><td>Row sums</td><td><code>O(mn)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Row sums.</strong> Add up each row and track the maximum.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(mn)</strong> — each account is read once.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1672, "title": "Richest Customer Wealth", "idea": "Sum each row and keep the largest.", "time": "O(mn)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 1672, "title": "Richest Customer Wealth", "idea": "Sum each row and keep the largest.", "time": "O(mn)", "timeWhy": "each account is read once.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

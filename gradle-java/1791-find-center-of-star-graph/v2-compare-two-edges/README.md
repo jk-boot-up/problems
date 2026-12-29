@@ -22,7 +22,7 @@ An undirected **star** graph has one centre connected to every other node, and n
 **Shared endpoint.** Every edge touches the centre and no other node appears twice, so the node common to `edges[0]` and `edges[1]` is the
 centre.
 
-* Time: **O(1)**.
+* Time: **O(1)** — only two edges are read.
 * Space: **O(1)**.
 
 ## Project layout

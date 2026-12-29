@@ -23,7 +23,7 @@ Letters are case-sensitive (`"Aa"` is not a palindrome).
 **Pairs plus a centre.** Count each letter. A palindrome can use `count / 2 * 2` copies of every letter (mirrored pairs), and one more
 letter in the middle if any count is odd.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass over the letters; the counters have a fixed size.
 * Space: **O(1)** — 128 counters.
 
 ## Project layout

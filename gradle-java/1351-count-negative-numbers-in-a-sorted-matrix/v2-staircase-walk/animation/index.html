@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Staircase walk)</h3>
           <div class="idea">Rows and columns are non-increasing, so the boundary of the negatives is a staircase you can walk in m + n steps.</div>
           <p><strong>Staircase.</strong> Start at the bottom-left. If the value is negative, everything to its right in that row is too: add <code>n - col</code> and move up. Otherwise move right. Each step leaves a row or a column for good.</p>
-<ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(m + n)</strong> — each step leaves a row or a column.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(m + n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class CountNegatives {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-binary-search-in-each-row/animation/index.html">v1</a></td><td>Binary search in each row</td><td><code>O(m · log n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-staircase-walk/animation/index.html">v2</a></td><td>Staircase walk</td><td><code>O(m + n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Staircase.</strong> Start at the bottom-left. If the value is negative, everything to its right in that row is too: add <code>n - col</code> and move up. Otherwise move right. Each step leaves a row or a column for good.</p>
-<ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(m + n)</strong> — each step leaves a row or a column.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1351, "title": "Count Negative Numbers in a Sorted Matrix", "idea": "Rows and columns are non-increasing, so the boundary of the negatives is a staircase you can walk in m + n steps.", "time": "O(m + n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 1351, "title": "Count Negative Numbers in a Sorted Matrix", "idea": "Rows and columns are non-increasing, so the boundary of the negatives is a staircase you can walk in m + n steps.", "time": "O(m + n)", "timeWhy": "each step leaves a row or a column.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

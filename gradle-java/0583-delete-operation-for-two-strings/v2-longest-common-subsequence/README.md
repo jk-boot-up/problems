@@ -23,7 +23,7 @@ Return the minimum number of single-character deletions (from either string) nee
 length with the standard table (`dp[i][j] = dp[i-1][j-1] + 1` on a match, else the max of the two neighbours) using one row. Answer:
 `m + n - 2 · LCS`.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — one step for each pair of letters.
 * Space: **O(n)** — one row.
 
 ## Project layout

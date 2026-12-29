@@ -23,7 +23,7 @@ Return `true` if `n` is a power of two, that is `n == 2^x` for some integer `x >
 **One bit.** Powers of two are positive and have a single 1-bit. Subtracting 1 turns that bit off and every bit below it on, so
 `n & (n - 1)` is 0 exactly for powers of two (and for 0, which the `n > 0` check excludes).
 
-* Time: **O(1)**.
+* Time: **O(1)** — one bit operation.
 * Space: **O(1)**.
 
 ## Project layout

@@ -23,7 +23,7 @@ n = 1 → 1
 **Divisors pair up.** Bulb `k` is toggled in every round `d` that divides `k`. Divisors come in pairs `d` and `k / d`, except when
 `d = √k`. So bulb `k` ends on exactly when `k` is a perfect square, and there are `⌊√n⌋` of those up to `n`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one square root.
 * Space: **O(1)**.
 
 ## Project layout

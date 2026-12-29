@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Two-pointer check per word)</h3>
           <div class="idea">Check each word with two pointers moving inward; return the first that passes.</div>
           <p><strong>Scan.</strong> For each word, compare characters from both ends moving inward; stop at the first mismatch. Return the first word with none.</p>
-<ul><li>Time: <strong>O(total length)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(total length)</strong> — each letter is compared at most once.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(total length)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class FirstPalindrome {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-compare-with-the-reversed-word/animation/index.html">v1</a></td><td>Compare with the reversed word</td><td><code>O(L)</code></td><td><code>O(w)</code></td></tr><tr class="on"><td><a href="../../v2-two-pointer-check-per-word/animation/index.html">v2</a></td><td>Two-pointer check per word</td><td><code>O(total length)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Scan.</strong> For each word, compare characters from both ends moving inward; stop at the first mismatch. Return the first word with none.</p>
-<ul><li>Time: <strong>O(total length)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(total length)</strong> — each letter is compared at most once.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 2108, "title": "Find First Palindromic String in the Array", "idea": "Check each word with two pointers moving inward; return the first that passes.", "time": "O(total length)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 2108, "title": "Find First Palindromic String in the Array", "idea": "Check each word with two pointers moving inward; return the first that passes.", "time": "O(total length)", "timeWhy": "each letter is compared at most once.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

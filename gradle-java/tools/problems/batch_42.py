@@ -532,7 +532,7 @@ Return the sum of all **left leaves**: leaves that are the left child of their p
 approach=r'''
 **DFS.** Recurse with a flag saying whether the node is a left child. A leaf contributes its value only when the flag is set.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node is visited once.
 * Space: **O(h)** — recursion depth.
 ''',
 tc="n", sc="n",
@@ -665,7 +665,7 @@ approach=r'''
 **Pairs plus a centre.** Count each letter. A palindrome can use `count / 2 * 2` copies of every letter (mirrored pairs), and one more
 letter in the middle if any count is odd.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass over the letters; the counters have a fixed size.
 * Space: **O(1)** — 128 counters.
 ''',
 tc="n", sc="1",
@@ -859,7 +859,7 @@ approach=r'''
 **Count slices ending here.** Let `cur` be the number of arithmetic slices ending at `i`. If `nums[i] - nums[i-1] == nums[i-1] - nums[i-2]`,
 then `cur = previous cur + 1` (all earlier slices extend, plus the new three-element one); otherwise `cur = 0`. Sum `cur` over all `i`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one comparison per number.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",

@@ -207,7 +207,7 @@ n = 1 → [0]</code></pre>
           <h3>💡 Key idea (v1 · Symmetric pairs)</h3>
           <div class="idea">Pair each k with −k; add a 0 when n is odd.</div>
           <p><strong>Mirror pairs.</strong> Put <code>k</code> and <code>-k</code> for <code>k = 1..n/2</code>; each pair cancels. If <code>n</code> is odd, the remaining slot holds <code>0</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong> — besides the output.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one step per pair.</li><li>Space: <strong>O(1)</strong> — besides the output.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -255,11 +255,11 @@ public class SumZero {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-symmetric-pairs/animation/index.html">v1</a></td><td>Symmetric pairs</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-balance-with-the-last-number/animation/index.html">v2</a></td><td>Balance with the last number</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Mirror pairs.</strong> Put <code>k</code> and <code>-k</code> for <code>k = 1..n/2</code>; each pair cancels. If <code>n</code> is odd, the remaining slot holds <code>0</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong> — besides the output.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one step per pair.</li><li>Space: <strong>O(1)</strong> — besides the output.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1304, "title": "Find N Unique Integers Sum up to Zero", "idea": "Pair each k with \u2212k; add a 0 when n is odd.", "time": "O(n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "besides the output.", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 1304, "title": "Find N Unique Integers Sum up to Zero", "idea": "Pair each k with \u2212k; add a 0 when n is odd.", "time": "O(n)", "timeWhy": "one step per pair.", "space": "O(1)", "spaceWhy": "besides the output.", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

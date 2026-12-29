@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Digital root formula)</h3>
           <div class="idea">A number and its digit sum leave the same remainder mod 9, so the answer is the digital root.</div>
           <p><strong>Mod 9.</strong> Since <code>10 ≡ 1 (mod 9)</code>, a number and its digit sum are congruent mod 9, and so is the final digit. That digit is between 1 and 9 for positive input, so it equals <code>1 + (num - 1) % 9</code>. Zero stays zero.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — one division with remainder.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -250,11 +250,11 @@ public class AddDigits {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-repeated-digit-sums/animation/index.html">v1</a></td><td>Repeated digit sums</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-digital-root-formula/animation/index.html">v2</a></td><td>Digital root formula</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Mod 9.</strong> Since <code>10 ≡ 1 (mod 9)</code>, a number and its digit sum are congruent mod 9, and so is the final digit. That digit is between 1 and 9 for positive input, so it equals <code>1 + (num - 1) % 9</code>. Zero stays zero.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — one division with remainder.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 258, "title": "Add Digits", "idea": "A number and its digit sum leave the same remainder mod 9, so the answer is the digital root.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 258, "title": "Add Digits", "idea": "A number and its digit sum leave the same remainder mod 9, so the answer is the digital root.", "time": "O(1)", "timeWhy": "one division with remainder.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

@@ -207,7 +207,7 @@ low = 8, high = 10 → 1   (9)</code></pre>
           <h3>💡 Key idea (v2 · Prefix count formula)</h3>
           <div class="idea">There are (x + 1) / 2 odd numbers in [0, x]; subtract the count below low.</div>
           <p><strong>Prefix counts.</strong> The odd numbers in <code>[0, x]</code> number <code>(x + 1) / 2</code> (integer division), and those in <code>[0, low - 1]</code> number <code>low / 2</code>. The difference is the answer.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — two divisions.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -250,11 +250,11 @@ public class CountOddsInRange {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-count-one-by-one/animation/index.html">v1</a></td><td>Count one by one</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-prefix-count-formula/animation/index.html">v2</a></td><td>Prefix count formula</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Prefix counts.</strong> The odd numbers in <code>[0, x]</code> number <code>(x + 1) / 2</code> (integer division), and those in <code>[0, low - 1]</code> number <code>low / 2</code>. The difference is the answer.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — two divisions.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1523, "title": "Count Odd Numbers in an Interval Range", "idea": "There are (x + 1) / 2 odd numbers in [0, x]; subtract the count below low.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 1523, "title": "Count Odd Numbers in an Interval Range", "idea": "There are (x + 1) / 2 odd numbers in [0, x]; subtract the count below low.", "time": "O(1)", "timeWhy": "two divisions.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

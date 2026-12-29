@@ -24,8 +24,8 @@ Remove the minimum number of parentheses from `s` (letters stay) so that the res
 pop its partner. Any `'('` left on the stack never closes: mark those. Each marked character must go and removing them suffices, so it is
 minimal.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — one pass and one for the deletion.
+* Space: **O(n)** — the stack and the marked positions.
 
 ## Project layout
 

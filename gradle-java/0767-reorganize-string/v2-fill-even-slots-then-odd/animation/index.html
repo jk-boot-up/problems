@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Fill even slots, then odd)</h3>
           <div class="idea">Place the most frequent letter on the even positions first, then fill the remaining slots in order.</div>
           <p><strong>Even slots first.</strong> If some letter appears more than <code>(n + 1) / 2</code> times it is impossible. Otherwise write the most frequent letter at positions <code>0, 2, 4, …</code>, then continue with every other letter, wrapping from the even positions to <code>1, 3, 5, …</code>. Equal letters are written two apart, and the only way a letter could meet itself after the wrap is ruled out because the most frequent letter went first.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the output (26 counters otherwise).</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — counting and one write per letter; the alphabet has a fixed size.</li><li>Space: <strong>O(n)</strong> — the output (26 counters otherwise).</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -266,11 +266,11 @@ public class ReorganizeString {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-heap-of-letters/animation/index.html">v1</a></td><td>Heap of letters</td><td><code>O(n log 26)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-fill-even-slots-then-odd/animation/index.html">v2</a></td><td>Fill even slots, then odd</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Even slots first.</strong> If some letter appears more than <code>(n + 1) / 2</code> times it is impossible. Otherwise write the most frequent letter at positions <code>0, 2, 4, …</code>, then continue with every other letter, wrapping from the even positions to <code>1, 3, 5, …</code>. Equal letters are written two apart, and the only way a letter could meet itself after the wrap is ruled out because the most frequent letter went first.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the output (26 counters otherwise).</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — counting and one write per letter; the alphabet has a fixed size.</li><li>Space: <strong>O(n)</strong> — the output (26 counters otherwise).</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 767, "title": "Reorganize String", "idea": "Place the most frequent letter on the even positions first, then fill the remaining slots in order.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "the output (26 counters otherwise).", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 767, "title": "Reorganize String", "idea": "Place the most frequent letter on the even positions first, then fill the remaining slots in order.", "time": "O(n)", "timeWhy": "counting and one write per letter; the alphabet has a fixed size.", "space": "O(n)", "spaceWhy": "the output (26 counters otherwise).", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

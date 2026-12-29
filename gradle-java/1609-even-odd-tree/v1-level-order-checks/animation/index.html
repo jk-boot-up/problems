@@ -210,7 +210,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Level-order checks)</h3>
           <div class="idea">Check each level during a BFS: parity of every value and strict direction of the sequence.</div>
           <p><strong>BFS per level.</strong> Walk each level left to right, remembering the previous value. On even levels require <code>val</code> odd and <code>val &gt; prev</code>; on odd levels require <code>val</code> even and <code>val &lt; prev</code>. Fail fast on the first violation.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — every node enters the queue once.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(w)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -266,11 +266,11 @@ public class EvenOddTree {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-level-order-checks/animation/index.html">v1</a></td><td>Level-order checks</td><td><code>O(n)</code></td><td><code>O(w)</code></td></tr><tr class=""><td><a href="../../v2-depth-first-search/animation/index.html">v2</a></td><td>Depth-first search</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>BFS per level.</strong> Walk each level left to right, remembering the previous value. On even levels require <code>val</code> odd and <code>val &gt; prev</code>; on odd levels require <code>val</code> even and <code>val &lt; prev</code>. Fail fast on the first violation.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — every node enters the queue once.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1609, "title": "Even Odd Tree", "idea": "Check each level during a BFS: parity of every value and strict direction of the sequence.", "time": "O(n)", "timeWhy": "", "space": "O(w)", "spaceWhy": "the widest level.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1609, "title": "Even Odd Tree", "idea": "Check each level during a BFS: parity of every value and strict direction of the sequence.", "time": "O(n)", "timeWhy": "every node enters the queue once.", "space": "O(w)", "spaceWhy": "the widest level.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

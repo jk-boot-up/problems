@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Dijkstra on the max edge)</h3>
           <div class="idea">Dijkstra where a path&#x27;s cost is its largest single step instead of the sum of steps.</div>
           <p><strong>Minimax Dijkstra.</strong> Extending a path can only keep or raise its maximum step, so the greedy order of Dijkstra still holds. Store <code>effort[cell]</code>, pop the cell with the smallest effort, and relax each neighbour with <code>max(effort[cell], |height difference|)</code>.</p>
-<ul><li>Time: <strong>O(mn log(mn))</strong>.</li><li>Space: <strong>O(mn)</strong>.</li></ul>
+<ul><li>Time: <strong>O(mn log(mn))</strong> — each cell can be added to the heap by each of its neighbours.</li><li>Space: <strong>O(mn)</strong> — the heap and one effort per cell.</li></ul>
           <div class="chips"><span class="chip">⏱ O(mn log(mn))</span><span class="chip">🧠 O(mn)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -272,11 +272,11 @@ public class PathWithMinimumEffort {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-binary-search-with-a-flood/animation/index.html">v1</a></td><td>Binary search with a flood</td><td><code>O(m · n · log H)</code></td><td><code>O(m · n)</code></td></tr><tr class="on"><td><a href="../../v2-dijkstra-on-the-max-edge/animation/index.html">v2</a></td><td>Dijkstra on the max edge</td><td><code>O(mn log(mn))</code></td><td><code>O(mn)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Minimax Dijkstra.</strong> Extending a path can only keep or raise its maximum step, so the greedy order of Dijkstra still holds. Store <code>effort[cell]</code>, pop the cell with the smallest effort, and relax each neighbour with <code>max(effort[cell], |height difference|)</code>.</p>
-<ul><li>Time: <strong>O(mn log(mn))</strong>.</li><li>Space: <strong>O(mn)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(mn log(mn))</strong> — each cell can be added to the heap by each of its neighbours.</li><li>Space: <strong>O(mn)</strong> — the heap and one effort per cell.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1631, "title": "Path With Minimum Effort", "idea": "Dijkstra where a path's cost is its largest single step instead of the sum of steps.", "time": "O(mn log(mn))", "timeWhy": "", "space": "O(mn)", "spaceWhy": "", "tc": "nlogn", "sc": "n"};
+window.PROBLEM = {"num": 1631, "title": "Path With Minimum Effort", "idea": "Dijkstra where a path's cost is its largest single step instead of the sum of steps.", "time": "O(mn log(mn))", "timeWhy": "each cell can be added to the heap by each of its neighbours.", "space": "O(mn)", "spaceWhy": "the heap and one effort per cell.", "tc": "nlogn", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

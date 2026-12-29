@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Single bit at an even position)</h3>
           <div class="idea">A power of four is a power of two whose single 1-bit sits at an even position.</div>
           <p><strong>Two bit tests.</strong> <code>n &gt; 0 &amp;&amp; (n &amp; (n - 1)) == 0</code> checks for a single 1-bit. Powers of four have it at bit 0, 2, 4, …, so it must also overlap the mask <code>0x55555555</code> (binary <code>…0101</code>).</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — a few bit operations.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -251,11 +251,11 @@ public class PowerOfFour {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-divide-by-four/animation/index.html">v1</a></td><td>Divide by four</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-single-bit-at-an-even-position/animation/index.html">v2</a></td><td>Single bit at an even position</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two bit tests.</strong> <code>n &gt; 0 &amp;&amp; (n &amp; (n - 1)) == 0</code> checks for a single 1-bit. Powers of four have it at bit 0, 2, 4, …, so it must also overlap the mask <code>0x55555555</code> (binary <code>…0101</code>).</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — a few bit operations.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 342, "title": "Power of Four", "idea": "A power of four is a power of two whose single 1-bit sits at an even position.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 342, "title": "Power of Four", "idea": "A power of four is a power of two whose single 1-bit sits at an even position.", "time": "O(1)", "timeWhy": "a few bit operations.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

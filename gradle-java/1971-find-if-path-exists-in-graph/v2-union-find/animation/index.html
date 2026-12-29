@@ -207,7 +207,7 @@ n = 6, edges = [[0,1],[0,2],[3,5],[5,4],[4,3]], source = 0, destination = 5 → 
           <h3>💡 Key idea (v2 · Union–find)</h3>
           <div class="idea">Union the endpoints of every edge; a path exists iff source and destination end up in the same set.</div>
           <p><strong>Disjoint sets.</strong> Start with every node in its own set. For each edge, merge the two endpoints' sets (union by size, with path halving in <code>find</code>). Afterwards, compare the roots of <code>source</code> and <code>destination</code>.</p>
-<ul><li>Time: <strong>O((n + E) · α(n))</strong> — practically linear.</li><li>Space: <strong>O(n)</strong>.</li></ul>
+<ul><li>Time: <strong>O((n + E) · α(n))</strong> — practically linear.</li><li>Space: <strong>O(n)</strong> — one parent per node.</li></ul>
           <div class="chips"><span class="chip">⏱ O((n + E) · α(n))</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -279,11 +279,11 @@ public class FindIfPathExists {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-breadth-first-search/animation/index.html">v1</a></td><td>Breadth-first search</td><td><code>O(n + E)</code></td><td><code>O(n + E)</code></td></tr><tr class="on"><td><a href="../../v2-union-find/animation/index.html">v2</a></td><td>Union–find</td><td><code>O((n + E) · α(n))</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Disjoint sets.</strong> Start with every node in its own set. For each edge, merge the two endpoints' sets (union by size, with path halving in <code>find</code>). Afterwards, compare the roots of <code>source</code> and <code>destination</code>.</p>
-<ul><li>Time: <strong>O((n + E) · α(n))</strong> — practically linear.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O((n + E) · α(n))</strong> — practically linear.</li><li>Space: <strong>O(n)</strong> — one parent per node.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1971, "title": "Find if Path Exists in Graph", "idea": "Union the endpoints of every edge; a path exists iff source and destination end up in the same set.", "time": "O((n + E) \u00b7 \u03b1(n))", "timeWhy": "practically linear.", "space": "O(n)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1971, "title": "Find if Path Exists in Graph", "idea": "Union the endpoints of every edge; a path exists iff source and destination end up in the same set.", "time": "O((n + E) \u00b7 \u03b1(n))", "timeWhy": "practically linear.", "space": "O(n)", "spaceWhy": "one parent per node.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

@@ -22,7 +22,7 @@ Return `true` if `num` is a perfect square, without using a built-in square root
 **Search the root.** The root, if any, is between 1 and 46340 (`46341² > 2^31`). Binary search on that range, squaring `mid` as a
 `long` and comparing with `num`.
 
-* Time: **O(log n)**.
+* Time: **O(log n)** — every step halves the range.
 * Space: **O(1)**.
 
 ## Project layout

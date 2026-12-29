@@ -207,7 +207,7 @@ head = [4,5,1,9], node = 1 → [4,5,9]</code></pre>
           <h3>💡 Key idea (v2 · Copy the next node)</h3>
           <div class="idea">You cannot reach the previous node, so become the next node instead: copy its value and skip it.</div>
           <p><strong>Steal the successor.</strong> Copy <code>node.next.val</code> into <code>node</code>, then unlink <code>node.next</code>. The node that physically disappears is the successor, but the sequence of values is exactly the list without the deleted value.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — two assignments, independent of the length.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -251,11 +251,11 @@ public class DeleteNode {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-move-all-following-values/animation/index.html">v1</a></td><td>Move all following values</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-copy-the-next-node/animation/index.html">v2</a></td><td>Copy the next node</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Steal the successor.</strong> Copy <code>node.next.val</code> into <code>node</code>, then unlink <code>node.next</code>. The node that physically disappears is the successor, but the sequence of values is exactly the list without the deleted value.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — two assignments, independent of the length.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 237, "title": "Delete Node in a Linked List", "idea": "You cannot reach the previous node, so become the next node instead: copy its value and skip it.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 237, "title": "Delete Node in a Linked List", "idea": "You cannot reach the previous node, so become the next node instead: copy its value and skip it.", "time": "O(1)", "timeWhy": "two assignments, independent of the length.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

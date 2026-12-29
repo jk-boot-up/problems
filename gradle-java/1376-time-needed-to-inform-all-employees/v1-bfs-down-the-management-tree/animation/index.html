@@ -207,7 +207,7 @@ n = 7, headID = 6, manager = [1,2,3,4,5,6,-1], informTime = [0,6,5,4,3,2,1] → 
           <h3>💡 Key idea (v1 · BFS down the management tree)</h3>
           <div class="idea">The company is a tree rooted at the head; the answer is the slowest root-to-leaf chain of inform times.</div>
           <p><strong>Tree paths.</strong> Build child lists from <code>manager</code> (as linked arrays, so no per-node lists). Traverse from the head with a queue, carrying the time at which each employee hears the news: a child hears at <code>time[parent] + informTime[parent]</code>. The answer is the latest time. Iteration avoids deep recursion on a 10⁵-long chain.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — every employee enters the queue once.</li><li>Space: <strong>O(n)</strong> — the lists of direct reports and the queue.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -267,11 +267,11 @@ public class TimeToInform {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-bfs-down-the-management-tree/animation/index.html">v1</a></td><td>BFS down the management tree</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-climb-up-to-the-head/animation/index.html">v2</a></td><td>Climb up to the head</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Tree paths.</strong> Build child lists from <code>manager</code> (as linked arrays, so no per-node lists). Traverse from the head with a queue, carrying the time at which each employee hears the news: a child hears at <code>time[parent] + informTime[parent]</code>. The answer is the latest time. Iteration avoids deep recursion on a 10⁵-long chain.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — every employee enters the queue once.</li><li>Space: <strong>O(n)</strong> — the lists of direct reports and the queue.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1376, "title": "Time Needed to Inform All Employees", "idea": "The company is a tree rooted at the head; the answer is the slowest root-to-leaf chain of inform times.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1376, "title": "Time Needed to Inform All Employees", "idea": "The company is a tree rooted at the head; the answer is the slowest root-to-leaf chain of inform times.", "time": "O(n)", "timeWhy": "every employee enters the queue once.", "space": "O(n)", "spaceWhy": "the lists of direct reports and the queue.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

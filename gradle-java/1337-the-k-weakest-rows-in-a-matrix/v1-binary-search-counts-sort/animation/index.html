@@ -210,7 +210,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Binary search counts + sort)</h3>
           <div class="idea">Soldiers (1s) come first in each row, so binary search counts them; then sort rows by (count, index).</div>
           <p><strong>Count, then order.</strong> Binary search each row for the first <code>0</code>; its index is the soldier count. Encode each row as <code>count * m + index</code> so a plain integer sort orders by count, then by index, and take the first <code>k</code>.</p>
-<ul><li>Time: <strong>O(m log n + m log m)</strong>.</li><li>Space: <strong>O(m)</strong>.</li></ul>
+<ul><li>Time: <strong>O(m log n + m log m)</strong> — one binary search per row, then sorting the rows.</li><li>Space: <strong>O(m)</strong> — one entry per row.</li></ul>
           <div class="chips"><span class="chip">⏱ O(m log n + m log m)</span><span class="chip">🧠 O(m)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -269,11 +269,11 @@ public class KWeakestRows {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-binary-search-counts-sort/animation/index.html">v1</a></td><td>Binary search counts + sort</td><td><code>O(m log n + m log m)</code></td><td><code>O(m)</code></td></tr><tr class=""><td><a href="../../v2-column-by-column/animation/index.html">v2</a></td><td>Column by column</td><td><code>O(m · n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Count, then order.</strong> Binary search each row for the first <code>0</code>; its index is the soldier count. Encode each row as <code>count * m + index</code> so a plain integer sort orders by count, then by index, and take the first <code>k</code>.</p>
-<ul><li>Time: <strong>O(m log n + m log m)</strong>.</li><li>Space: <strong>O(m)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(m log n + m log m)</strong> — one binary search per row, then sorting the rows.</li><li>Space: <strong>O(m)</strong> — one entry per row.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1337, "title": "The K Weakest Rows in a Matrix", "idea": "Soldiers (1s) come first in each row, so binary search counts them; then sort rows by (count, index).", "time": "O(m log n + m log m)", "timeWhy": "", "space": "O(m)", "spaceWhy": "", "tc": "nlogn", "sc": "n"};
+window.PROBLEM = {"num": 1337, "title": "The K Weakest Rows in a Matrix", "idea": "Soldiers (1s) come first in each row, so binary search counts them; then sort rows by (count, index).", "time": "O(m log n + m log m)", "timeWhy": "one binary search per row, then sorting the rows.", "space": "O(m)", "spaceWhy": "one entry per row.", "tc": "nlogn", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

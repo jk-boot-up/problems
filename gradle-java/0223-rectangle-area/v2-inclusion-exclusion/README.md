@@ -23,7 +23,7 @@ ax1=-2, ay1=-2, ax2=2, ay2=2, bx1=-2, by1=-2, bx2=2, by2=2 → 16
 **Inclusion–exclusion.** The overlap is a rectangle from `max` of the left/bottom edges to `min` of the right/top edges. Its width and
 height are clamped at 0 when the rectangles do not meet. Answer: `areaA + areaB - overlap`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — a fixed number of comparisons and multiplications.
 * Space: **O(1)**.
 
 ## Project layout

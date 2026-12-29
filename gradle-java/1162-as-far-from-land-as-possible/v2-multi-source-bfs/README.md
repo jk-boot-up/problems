@@ -23,8 +23,8 @@ and return that distance. Return `-1` if there is no land or no water.
 **All sources at once.** Put every land cell in the queue at distance 0 and BFS outward in 4 directions. On a grid without obstacles the
 BFS distance equals the Manhattan distance to the nearest land. The number of BFS rounds needed to cover all water is the answer.
 
-* Time: **O(n²)**.
-* Space: **O(n²)**.
+* Time: **O(n²)** — each cell enters the queue at most once.
+* Space: **O(n²)** — the queue.
 
 ## Project layout
 

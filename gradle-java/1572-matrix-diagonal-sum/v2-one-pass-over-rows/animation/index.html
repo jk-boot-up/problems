@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · One pass over rows)</h3>
           <div class="idea">Add mat[i][i] and mat[i][n−1−i] for each row; the centre cell of an odd matrix is counted once.</div>
           <p><strong>Both diagonals per row.</strong> Row <code>i</code> contributes <code>mat[i][i]</code> and <code>mat[i][n-1-i]</code>; when those are the same cell (<code>i == n-1-i</code>), add it once.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — two cells per row.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -255,11 +255,11 @@ public class MatrixDiagonalSum {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-look-at-all-cells/animation/index.html">v1</a></td><td>Look at all cells</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-one-pass-over-rows/animation/index.html">v2</a></td><td>One pass over rows</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Both diagonals per row.</strong> Row <code>i</code> contributes <code>mat[i][i]</code> and <code>mat[i][n-1-i]</code>; when those are the same cell (<code>i == n-1-i</code>), add it once.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — two cells per row.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1572, "title": "Matrix Diagonal Sum", "idea": "Add mat[i][i] and mat[i][n\u22121\u2212i] for each row; the centre cell of an odd matrix is counted once.", "time": "O(n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 1572, "title": "Matrix Diagonal Sum", "idea": "Add mat[i][i] and mat[i][n\u22121\u2212i] for each row; the centre cell of an odd matrix is counted once.", "time": "O(n)", "timeWhy": "two cells per row.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

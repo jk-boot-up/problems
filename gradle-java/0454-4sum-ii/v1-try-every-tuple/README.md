@@ -21,7 +21,7 @@ nums1 = [0], nums2 = [0], nums3 = [0], nums4 = [0] → 1
 
 **Brute force.** Check every `(i, j, k, l)`.
 
-* Time: **O(n⁴)**.
+* Time: **O(n⁴)** — four nested loops.
 * Space: **O(1)**.
 
 ## Project layout

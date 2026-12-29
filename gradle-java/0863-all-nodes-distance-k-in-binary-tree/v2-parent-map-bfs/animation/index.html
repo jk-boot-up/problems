@@ -207,7 +207,7 @@ root = [1], target = 1, k = 3 → []</code></pre>
           <h3>💡 Key idea (v2 · Parent map + BFS)</h3>
           <div class="idea">Record each node&#x27;s parent, then the tree is an undirected graph; BFS k steps from the target.</div>
           <p><strong>Make it a graph.</strong> One DFS stores each node's parent in a <code>MyHashMap</code> (keyed by node identity). Now every node has up to three neighbours: left, right and parent. Run BFS from <code>target</code> for <code>k</code> levels, with a visited set so no node is used twice; the last level is the answer.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the parent map, visited set and queue.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one pass for the parents and one search, each visiting a node once.</li><li>Space: <strong>O(n)</strong> — the parent map, visited set and queue.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -272,11 +272,11 @@ public class DistanceK {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-recursion-with-distances/animation/index.html">v1</a></td><td>Recursion with distances</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-parent-map-bfs/animation/index.html">v2</a></td><td>Parent map + BFS</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Make it a graph.</strong> One DFS stores each node's parent in a <code>MyHashMap</code> (keyed by node identity). Now every node has up to three neighbours: left, right and parent. Run BFS from <code>target</code> for <code>k</code> levels, with a visited set so no node is used twice; the last level is the answer.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the parent map, visited set and queue.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one pass for the parents and one search, each visiting a node once.</li><li>Space: <strong>O(n)</strong> — the parent map, visited set and queue.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 863, "title": "All Nodes Distance K in Binary Tree", "idea": "Record each node's parent, then the tree is an undirected graph; BFS k steps from the target.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "the parent map, visited set and queue.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 863, "title": "All Nodes Distance K in Binary Tree", "idea": "Record each node's parent, then the tree is an undirected graph; BFS k steps from the target.", "time": "O(n)", "timeWhy": "one pass for the parents and one search, each visiting a node once.", "space": "O(n)", "spaceWhy": "the parent map, visited set and queue.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

@@ -208,7 +208,7 @@ n = 30, k = 30, target = 500 → 222616187</code></pre>
           <h3>💡 Key idea (v2 · DP over dice and sums)</h3>
           <div class="idea">ways[d][s] adds up ways[d − 1][s − f] over every face f of the last die.</div>
           <p><strong>Last die.</strong> With one fewer die, every sum <code>s - f</code> for a face <code>f</code> extends to <code>s</code>. Keep one row <code>ways[s]</code> for the dice so far and build the next row from it. Reduce modulo <code>10^9 + 7</code> as you add.</p>
-<ul><li>Time: <strong>O(n · target · k)</strong>.</li><li>Space: <strong>O(target)</strong> — two rows.</li></ul>
+<ul><li>Time: <strong>O(n · target · k)</strong> — <code>k</code> faces for each pair of dice and sum.</li><li>Space: <strong>O(target)</strong> — two rows.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n · target · k)</span><span class="chip">🧠 O(target)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -261,11 +261,11 @@ public class DiceRollsTargetSum {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-recursion-with-memory/animation/index.html">v1</a></td><td>Recursion with memory</td><td><code>O(n · target · k)</code></td><td><code>O(n · target)</code></td></tr><tr class="on"><td><a href="../../v2-dp-over-dice-and-sums/animation/index.html">v2</a></td><td>DP over dice and sums</td><td><code>O(n · target · k)</code></td><td><code>O(target)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Last die.</strong> With one fewer die, every sum <code>s - f</code> for a face <code>f</code> extends to <code>s</code>. Keep one row <code>ways[s]</code> for the dice so far and build the next row from it. Reduce modulo <code>10^9 + 7</code> as you add.</p>
-<ul><li>Time: <strong>O(n · target · k)</strong>.</li><li>Space: <strong>O(target)</strong> — two rows.</li></ul></div>
+<ul><li>Time: <strong>O(n · target · k)</strong> — <code>k</code> faces for each pair of dice and sum.</li><li>Space: <strong>O(target)</strong> — two rows.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1155, "title": "Number of Dice Rolls With Target Sum", "idea": "ways[d][s] adds up ways[d \u2212 1][s \u2212 f] over every face f of the last die.", "time": "O(n \u00b7 target \u00b7 k)", "timeWhy": "", "space": "O(target)", "spaceWhy": "two rows.", "tc": "n2", "sc": "n"};
+window.PROBLEM = {"num": 1155, "title": "Number of Dice Rolls With Target Sum", "idea": "ways[d][s] adds up ways[d \u2212 1][s \u2212 f] over every face f of the last die.", "time": "O(n \u00b7 target \u00b7 k)", "timeWhy": "`k` faces for each pair of dice and sum.", "space": "O(target)", "spaceWhy": "two rows.", "tc": "n2", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

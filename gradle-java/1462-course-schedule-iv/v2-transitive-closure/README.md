@@ -23,8 +23,8 @@ numCourses = 3, prerequisites = [[1,2],[1,0],[2,0]], queries = [[1,0],[1,2]] →
 **Closure.** `reach[a][b]` starts true for direct prerequisites. For every middle course `k`, if `a` reaches `k` and `k` reaches `b`, then `a`
 reaches `b`. After all `k`, each query is a lookup.
 
-* Time: **O(n³ + q)**.
-* Space: **O(n²)**.
+* Time: **O(n³ + q)** — three nested loops over the courses, then one lookup for each of the `q` queries.
+* Space: **O(n²)** — one entry for each pair of courses.
 
 ## Project layout
 

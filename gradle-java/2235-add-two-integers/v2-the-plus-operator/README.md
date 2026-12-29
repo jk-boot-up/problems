@@ -21,7 +21,7 @@ Return the sum of `num1` and `num2`.
 
 **Built-in addition.** Nothing to do but add; no overflow is possible in this range.
 
-* Time: **O(1)**
+* Time: **O(1)** — one addition.
 * Space: **O(1)**
 
 ## Project layout

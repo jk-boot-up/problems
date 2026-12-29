@@ -22,7 +22,7 @@ each city. Return the minimum total cost.
 **Relative cost.** Imagine everyone flies to B first; sending person `i` to A instead changes the total by `aCost - bCost`. Choose the `n`
 people with the smallest (most negative) changes. Sorting by `aCost - bCost` does exactly that.
 
-* Time: **O(n log n)**.
+* Time: **O(n log n)** — sorting; the sum is linear.
 * Space: **O(n)** — the sorted copy.
 
 ## Project layout

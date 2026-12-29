@@ -23,7 +23,7 @@ n = 6, edges = [[0,1],[0,2],[3,5],[5,4],[4,3]], source = 0, destination = 5 → 
 `find`). Afterwards, compare the roots of `source` and `destination`.
 
 * Time: **O((n + E) · α(n))** — practically linear.
-* Space: **O(n)**.
+* Space: **O(n)** — one parent per node.
 
 ## Project layout
 

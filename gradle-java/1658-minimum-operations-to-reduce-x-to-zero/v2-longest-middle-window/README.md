@@ -25,7 +25,7 @@ nums = [3,2,20,1,1,3], x = 10 → 5
 means the **longest** such block. All values are positive, so a sliding window finds it: grow the right end, shrink from the left while the
 sum is too big, and record the length when the sum is exactly right.
 
-* Time: **O(n)**.
+* Time: **O(n)** — both ends of the window only move to the right.
 * Space: **O(1)**.
 
 ## Project layout

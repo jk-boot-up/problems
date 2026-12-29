@@ -209,7 +209,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Divisor of 3^19)</h3>
           <div class="idea">3^19 is the largest power of three in an int, and its only divisors are smaller powers of three.</div>
           <p><strong>One modulo.</strong> <code>3^19 = 1162261467</code> is the biggest power of three that fits in an <code>int</code>. Since 3 is prime, the positive divisors of <code>3^19</code> are exactly <code>3^0 … 3^19</code>. So <code>n</code> is a power of three iff <code>n &gt; 0</code> and <code>1162261467 % n == 0</code>.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — one division with remainder.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -252,11 +252,11 @@ public class PowerOfThree {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-repeated-division/animation/index.html">v1</a></td><td>Repeated division</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-divisor-of-3-19/animation/index.html">v2</a></td><td>Divisor of 3^19</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>One modulo.</strong> <code>3^19 = 1162261467</code> is the biggest power of three that fits in an <code>int</code>. Since 3 is prime, the positive divisors of <code>3^19</code> are exactly <code>3^0 … 3^19</code>. So <code>n</code> is a power of three iff <code>n &gt; 0</code> and <code>1162261467 % n == 0</code>.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — one division with remainder.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 326, "title": "Power of Three", "idea": "3^19 is the largest power of three in an int, and its only divisors are smaller powers of three.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 326, "title": "Power of Three", "idea": "3^19 is the largest power of three in an int, and its only divisors are smaller powers of three.", "time": "O(1)", "timeWhy": "one division with remainder.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

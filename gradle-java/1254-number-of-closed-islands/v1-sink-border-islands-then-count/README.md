@@ -26,7 +26,7 @@ by water (it does not touch the grid border). Return the number of closed island
 **Two flood fills.** First sink (turn into water) every island reachable from a border land cell; those are not closed. Then every
 remaining island is closed: count them, sinking each as it is found. Work on a copy so the input is untouched.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell is sunk at most once.
 * Space: **O(mn)** — the copy and the fill stack.
 
 ## Project layout

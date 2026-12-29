@@ -22,7 +22,7 @@ Return the sum of all elements of all **odd-length** subarrays of `arr`.
 
 **Enumerate with prefix sums.** `prefix[j] - prefix[i]` is the sum of `arr[i..j-1]`. Loop over every start and every odd length.
 
-* Time: **O(n²)**.
+* Time: **O(n²)** — one subtraction for each start and odd length.
 * Space: **O(n)** — the prefix array.
 
 ## Project layout

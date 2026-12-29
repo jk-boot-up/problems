@@ -233,7 +233,7 @@ approach=r'''
 **Pattern.** With 1–3 stones you take them all. With 4, every move leaves 1–3 for your opponent. In general, if `n % 4 != 0` take
 `n % 4` stones to leave a multiple of 4; from a multiple of 4, whatever `k` you take, the opponent takes `4 - k`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one division with remainder.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",

@@ -47,7 +47,7 @@ approach=r'''
 **Reverse BFS.** Enqueue the right child before the left child. Then the last node dequeued is in the deepest level and is its leftmost
 node.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node enters the queue once.
 * Space: **O(w)** — the widest level.
 ''',
 tc="n", sc="n",
@@ -112,7 +112,7 @@ Return the largest value in each row of a binary tree, from top to bottom.
 approach=r'''
 **Level by level.** Process the queue one level at a time (its size at the start of the level) and track the maximum.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node enters the queue once.
 * Space: **O(w)** — the widest level.
 ''',
 tc="n", sc="n",
@@ -187,7 +187,7 @@ approach=r'''
 each remainder in a `MyHashMap` (remainder 0 at index -1, for subarrays starting at 0); if a remainder repeats at least two positions
 later, return `true`. Use `long` because the running value plus `nums[i]` can pass `2^31`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one map access per number.
 * Space: **O(min(n, k))** — distinct remainders.
 ''',
 tc="n", sc="n",
@@ -267,7 +267,7 @@ approach=r'''
 **Balance.** Add +1 for a 1 and -1 for a 0. A subarray is balanced exactly when the running balance is the same at both ends. The balance
 stays within `[-n, n]`, so a plain array (offset by `n`) stores the earliest index of each balance; no hash map is needed.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one map access per number.
 * Space: **O(n)** — the `2n + 1` slots.
 ''',
 tc="n", sc="n",
@@ -337,7 +337,7 @@ approach=r'''
 **Right, root, left.** A reverse in-order walk visits values in decreasing order. Keep `sum` of everything visited; add the current value
 to it and store `sum` in the node.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node is visited once.
 * Space: **O(h)** — recursion depth.
 ''',
 tc="n", sc="n",
@@ -592,7 +592,7 @@ approach=r'''
 length with the standard table (`dp[i][j] = dp[i-1][j-1] + 1` on a match, else the max of the two neighbours) using one row. Answer:
 `m + n - 2 · LCS`.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — one step for each pair of letters.
 * Space: **O(n)** — one row.
 ''',
 tc="n2", sc="n",
@@ -666,7 +666,7 @@ approach=r'''
 **Explicit stack.** Pop a node, record it, then push its children from right to left so the leftmost child is on top. This avoids deep
 recursion.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node is pushed and popped once.
 * Space: **O(n)** — the stack.
 ''',
 tc="n", sc="n",
@@ -738,7 +738,7 @@ The tree uses `NaryMaxDepth.Node`, which has `val` and `children`.
 approach=r'''
 **Recursion.** An empty tree has depth 0. Otherwise the depth is `1 + max(depth(child))` over the children (0 if there are none).
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 ''',
 tc="n", sc="n",

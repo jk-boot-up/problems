@@ -208,7 +208,7 @@ n = 1 → 1</code></pre>
           <h3>💡 Key idea (v2 · Count perfect squares)</h3>
           <div class="idea">Bulb i is toggled once per divisor; only perfect squares have an odd number of divisors.</div>
           <p><strong>Divisors pair up.</strong> Bulb <code>k</code> is toggled in every round <code>d</code> that divides <code>k</code>. Divisors come in pairs <code>d</code> and <code>k / d</code>, except when <code>d = √k</code>. So bulb <code>k</code> ends on exactly when <code>k</code> is a perfect square, and there are <code>⌊√n⌋</code> of those up to <code>n</code>.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — one square root.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -254,11 +254,11 @@ public class BulbSwitcher {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-count-the-squares-one-by-one/animation/index.html">v1</a></td><td>Count the squares one by one</td><td><code>O(√n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-count-perfect-squares/animation/index.html">v2</a></td><td>Count perfect squares</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Divisors pair up.</strong> Bulb <code>k</code> is toggled in every round <code>d</code> that divides <code>k</code>. Divisors come in pairs <code>d</code> and <code>k / d</code>, except when <code>d = √k</code>. So bulb <code>k</code> ends on exactly when <code>k</code> is a perfect square, and there are <code>⌊√n⌋</code> of those up to <code>n</code>.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — one square root.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 319, "title": "Bulb Switcher", "idea": "Bulb i is toggled once per divisor; only perfect squares have an odd number of divisors.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 319, "title": "Bulb Switcher", "idea": "Bulb i is toggled once per divisor; only perfect squares have an odd number of divisors.", "time": "O(1)", "timeWhy": "one square root.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

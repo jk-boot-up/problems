@@ -20,7 +20,7 @@ nums = [2,5,1,3,4,7], n = 3 → [2,3,5,4,1,7]
 
 **Direct placement.** `out[2i] = nums[i]` and `out[2i + 1] = nums[n + i]`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one step per number.
 * Space: **O(n)** — the output.
 
 ## Project layout

@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Prefix sums over every odd length)</h3>
           <div class="idea">Try every start and every odd length, reading each sum from prefix sums.</div>
           <p><strong>Enumerate with prefix sums.</strong> <code>prefix[j] - prefix[i]</code> is the sum of <code>arr[i..j-1]</code>. Loop over every start and every odd length.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n)</strong> — the prefix array.</li></ul>
+<ul><li>Time: <strong>O(n²)</strong> — one subtraction for each start and odd length.</li><li>Space: <strong>O(n)</strong> — the prefix array.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n²)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -256,11 +256,11 @@ public class SumOddLengthSubarrays {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-prefix-sums-over-every-odd-length/animation/index.html">v1</a></td><td>Prefix sums over every odd length</td><td><code>O(n²)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-contribution-counting/animation/index.html">v2</a></td><td>Contribution counting</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Enumerate with prefix sums.</strong> <code>prefix[j] - prefix[i]</code> is the sum of <code>arr[i..j-1]</code>. Loop over every start and every odd length.</p>
-<ul><li>Time: <strong>O(n²)</strong>.</li><li>Space: <strong>O(n)</strong> — the prefix array.</li></ul></div>
+<ul><li>Time: <strong>O(n²)</strong> — one subtraction for each start and odd length.</li><li>Space: <strong>O(n)</strong> — the prefix array.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1588, "title": "Sum of All Odd Length Subarrays", "idea": "Try every start and every odd length, reading each sum from prefix sums.", "time": "O(n\u00b2)", "timeWhy": "", "space": "O(n)", "spaceWhy": "the prefix array.", "tc": "n2", "sc": "n"};
+window.PROBLEM = {"num": 1588, "title": "Sum of All Odd Length Subarrays", "idea": "Try every start and every odd length, reading each sum from prefix sums.", "time": "O(n\u00b2)", "timeWhy": "one subtraction for each start and odd length.", "space": "O(n)", "spaceWhy": "the prefix array.", "tc": "n2", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

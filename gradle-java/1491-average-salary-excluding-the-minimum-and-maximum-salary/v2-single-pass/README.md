@@ -21,7 +21,7 @@ Given unique salaries, return the average excluding the minimum and the maximum 
 
 **Sum, min, max.** Add everything, then subtract the smallest and largest and divide by `n - 2`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass.
 * Space: **O(1)**.
 
 ## Project layout

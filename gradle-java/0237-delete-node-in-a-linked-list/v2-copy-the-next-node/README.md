@@ -23,7 +23,7 @@ head = [4,5,1,9], node = 1 → [4,5,9]
 **Steal the successor.** Copy `node.next.val` into `node`, then unlink `node.next`. The node that physically disappears is the successor,
 but the sequence of values is exactly the list without the deleted value.
 
-* Time: **O(1)**.
+* Time: **O(1)** — two assignments, independent of the length.
 * Space: **O(1)**.
 
 ## Project layout

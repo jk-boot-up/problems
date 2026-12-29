@@ -23,8 +23,8 @@ Return the number of **longest strictly increasing** subsequences of `nums`.
 `nums[j] < nums[i]`: a longer chain `len[j] + 1 > len[i]` replaces the count with `cnt[j]`; an equal one adds `cnt[j]`. Finally add up the
 counts of all positions whose length is the maximum.
 
-* Time: **O(n²)**.
-* Space: **O(n)**.
+* Time: **O(n²)** — each number is compared with all numbers before it.
+* Space: **O(n)** — a length and a counter per number.
 
 ## Project layout
 

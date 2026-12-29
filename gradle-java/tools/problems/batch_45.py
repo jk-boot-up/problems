@@ -239,8 +239,8 @@ approach=r'''
 `nums[j] < nums[i]`: a longer chain `len[j] + 1 > len[i]` replaces the count with `cnt[j]`; an equal one adds `cnt[j]`. Finally add up the
 counts of all positions whose length is the maximum.
 
-* Time: **O(n²)**.
-* Space: **O(n)**.
+* Time: **O(n²)** — each number is compared with all numbers before it.
+* Space: **O(n)** — a length and a counter per number.
 ''',
 tc="n2", sc="n",
 java=r'''
@@ -318,7 +318,7 @@ approach=r'''
 **Arms.** `arm(node)` is the longest downward path of equal values starting at `node`. A child's arm counts (plus one edge) only if the
 child has the same value. The best path bending at `node` uses both counted arms; record the maximum and return the longer arm.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 ''',
 tc="n", sc="n",
@@ -395,7 +395,7 @@ approach=r'''
 `dp[i-1][j-1]`. Otherwise delete one of them: `min(dp[i-1][j] + s1[i-1], dp[i][j-1] + s2[j-1])`. The first row and column delete
 everything.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — one step for each pair of letters.
 * Space: **O(n)** — one row.
 ''',
 tc="n2", sc="n",
@@ -557,7 +557,7 @@ approach=r'''
 positions `0, 2, 4, …`, then continue with every other letter, wrapping from the even positions to `1, 3, 5, …`. Equal letters are written
 two apart, and the only way a letter could meet itself after the wrap is ruled out because the most frequent letter went first.
 
-* Time: **O(n)**.
+* Time: **O(n)** — counting and one write per letter; the alphabet has a fixed size.
 * Space: **O(n)** — the output (26 counters otherwise).
 ''',
 tc="n", sc="n",
@@ -759,7 +759,7 @@ approach=r'''
 neighbours: left, right and parent. Run BFS from `target` for `k` levels, with a visited set so no node is used twice; the last level is
 the answer.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass for the parents and one search, each visiting a node once.
 * Space: **O(n)** — the parent map, visited set and queue.
 ''',
 tc="n", sc="n",
@@ -861,7 +861,7 @@ approach=r'''
 **DP.** `best[c]` is the cheapest path ending at column `c` of the current row. For the next row, each cell adds
 `min(best[c-1], best[c], best[c+1])` (where they exist). The answer is the minimum of the last row.
 
-* Time: **O(n²)**.
+* Time: **O(n²)** — each of the `n²` cells looks at three cells above.
 * Space: **O(n)** — two rows.
 ''',
 tc="n2", sc="n",

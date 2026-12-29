@@ -207,7 +207,7 @@ root = [1,2,4,null,3],  to_delete = [3]   → [[1,2,4]]</code></pre>
           <h3>💡 Key idea (v1 · Post-order with a delete set)</h3>
           <div class="idea">Post-order: when a node is deleted, its surviving children become new roots.</div>
           <p><strong>Children first.</strong> Put <code>to_delete</code> in a <code>MyHashSet</code>. Recurse with a flag saying whether the node's parent was deleted (or it is the root). A kept node with that flag set is a new root. Process children before deciding, and return <code>null</code> for a deleted node so its parent unlinks it.</p>
-<ul><li>Time: <strong>O(n + d)</strong>.</li><li>Space: <strong>O(h + d)</strong> — recursion and the set.</li></ul>
+<ul><li>Time: <strong>O(n + d)</strong> — every node is visited once, plus <code>d</code> values for the set.</li><li>Space: <strong>O(h + d)</strong> — recursion and the set.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n + d)</span><span class="chip">🧠 O(h + d)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -263,11 +263,11 @@ public class DeleteNodesForest {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-post-order-with-a-delete-set/animation/index.html">v1</a></td><td>Post-order with a delete set</td><td><code>O(n + d)</code></td><td><code>O(h + d)</code></td></tr><tr class=""><td><a href="../../v2-level-by-level/animation/index.html">v2</a></td><td>Level by level</td><td><code>O(n + d)</code></td><td><code>O(n + d)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Children first.</strong> Put <code>to_delete</code> in a <code>MyHashSet</code>. Recurse with a flag saying whether the node's parent was deleted (or it is the root). A kept node with that flag set is a new root. Process children before deciding, and return <code>null</code> for a deleted node so its parent unlinks it.</p>
-<ul><li>Time: <strong>O(n + d)</strong>.</li><li>Space: <strong>O(h + d)</strong> — recursion and the set.</li></ul></div>
+<ul><li>Time: <strong>O(n + d)</strong> — every node is visited once, plus <code>d</code> values for the set.</li><li>Space: <strong>O(h + d)</strong> — recursion and the set.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1110, "title": "Delete Nodes And Return Forest", "idea": "Post-order: when a node is deleted, its surviving children become new roots.", "time": "O(n + d)", "timeWhy": "", "space": "O(h + d)", "spaceWhy": "recursion and the set.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1110, "title": "Delete Nodes And Return Forest", "idea": "Post-order: when a node is deleted, its surviving children become new roots.", "time": "O(n + d)", "timeWhy": "every node is visited once, plus `d` values for the set.", "space": "O(h + d)", "spaceWhy": "recursion and the set.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

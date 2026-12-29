@@ -210,7 +210,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Lazy stack of iterators)</h3>
           <div class="idea">Keep a stack of iterators; dive into lists lazily and only stop when an integer is on top.</div>
           <p><strong>Stack of iterators.</strong> Push an iterator over the top-level list. <code>hasNext</code> does the real work: while no integer is ready, look at the top iterator. If it is exhausted, pop it; if its next item is a list, push that list's iterator; if it is an integer, keep it ready. Empty lists simply get popped. <code>next</code> returns the ready integer.</p>
-<ul><li>Time: <strong>O(1)</strong> amortised — each item and each list is visited once over the whole iteration.</li><li>Space: <strong>O(d)</strong> — one iterator per nesting level.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — amortised: each item and each list is visited once over the whole iteration.</li><li>Space: <strong>O(d)</strong> — one iterator per nesting level.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(d)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -305,11 +305,11 @@ public class NestedIterator implements Iterator&lt;Integer&gt; {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-flatten-up-front/animation/index.html">v1</a></td><td>Flatten up front</td><td><code>O(N)</code></td><td><code>O(N)</code></td></tr><tr class="on"><td><a href="../../v2-lazy-stack-of-iterators/animation/index.html">v2</a></td><td>Lazy stack of iterators</td><td><code>O(1)</code></td><td><code>O(d)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Stack of iterators.</strong> Push an iterator over the top-level list. <code>hasNext</code> does the real work: while no integer is ready, look at the top iterator. If it is exhausted, pop it; if its next item is a list, push that list's iterator; if it is an integer, keep it ready. Empty lists simply get popped. <code>next</code> returns the ready integer.</p>
-<ul><li>Time: <strong>O(1)</strong> amortised — each item and each list is visited once over the whole iteration.</li><li>Space: <strong>O(d)</strong> — one iterator per nesting level.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — amortised: each item and each list is visited once over the whole iteration.</li><li>Space: <strong>O(d)</strong> — one iterator per nesting level.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 341, "title": "Flatten Nested List Iterator", "idea": "Keep a stack of iterators; dive into lists lazily and only stop when an integer is on top.", "time": "O(1)", "timeWhy": "", "space": "O(d)", "spaceWhy": "one iterator per nesting level.", "tc": "1", "sc": "n"};
+window.PROBLEM = {"num": 341, "title": "Flatten Nested List Iterator", "idea": "Keep a stack of iterators; dive into lists lazily and only stop when an integer is on top.", "time": "O(1)", "timeWhy": "amortised: each item and each list is visited once over the whole iteration.", "space": "O(d)", "spaceWhy": "one iterator per nesting level.", "tc": "1", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

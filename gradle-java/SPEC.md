@@ -16,7 +16,7 @@ Each problem has its own folder, `NNNN-slug/`, with a README holding the stateme
 ### Approaches (v1, v2, v3 …)
 
 * Different solutions are separate variants, ordered from the simplest to the most efficient, at most five.
-* A second variant is added wherever a genuinely different approach exists. Variants are not invented just to have more of them.
+* Every problem has at least two variants, and further ones where a genuinely different approach exists. Variants are not invented just to have more of them.
 * Every variant is a standalone Gradle project: solution, tests, README, animation and its own Gradle wrapper.
 
 ### Code

@@ -23,7 +23,7 @@ Delete every leaf whose value is `target`. If deleting leaves turns a parent int
 **Bottom-up.** Recurse into both children first and replace them with the pruned results. Only then check the node itself: if it has no
 children left and its value is `target`, return `null`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 
 ## Project layout

@@ -22,7 +22,7 @@ root1 = [1,null,8], root2 = [8,1]  → [1,1,8,8]
 **Two sorted runs.** An in-order traversal of a BST yields its values in order. Collect both (iteratively, with a stack) and merge them
 like in merge sort.
 
-* Time: **O(m + n)**.
+* Time: **O(m + n)** — both traversals and the merge handle each node once.
 * Space: **O(m + n)** — the lists.
 
 ## Project layout

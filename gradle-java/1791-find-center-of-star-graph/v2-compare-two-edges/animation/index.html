@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Compare two edges)</h3>
           <div class="idea">The centre is in every edge, so it is the endpoint the first two edges share.</div>
           <p><strong>Shared endpoint.</strong> Every edge touches the centre and no other node appears twice, so the node common to <code>edges[0]</code> and <code>edges[1]</code> is the centre.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — only two edges are read.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -251,11 +251,11 @@ public class FindCenterOfStar {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-count-the-edges-of-each-node/animation/index.html">v1</a></td><td>Count the edges of each node</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-compare-two-edges/animation/index.html">v2</a></td><td>Compare two edges</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Shared endpoint.</strong> Every edge touches the centre and no other node appears twice, so the node common to <code>edges[0]</code> and <code>edges[1]</code> is the centre.</p>
-<ul><li>Time: <strong>O(1)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — only two edges are read.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1791, "title": "Find Center of Star Graph", "idea": "The centre is in every edge, so it is the endpoint the first two edges share.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 1791, "title": "Find Center of Star Graph", "idea": "The centre is in every edge, so it is the endpoint the first two edges share.", "time": "O(1)", "timeWhy": "only two edges are read.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

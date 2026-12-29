@@ -24,7 +24,7 @@ order, without reversing the input lists.
 **Stacks.** Push each list's digits onto a stack, so popping yields digits from least significant. Add with a carry, and **prepend** each
 result digit as a new head node, which builds the answer in the right order.
 
-* Time: **O(m + n)**.
+* Time: **O(m + n)** — each digit is pushed and popped once.
 * Space: **O(m + n)** — the stacks.
 
 ## Project layout

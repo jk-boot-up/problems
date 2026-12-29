@@ -23,7 +23,7 @@ boxTypes = [[5,10],[2,5],[4,7],[3,9]], truckSize = 10 → 91
 bucket the box counts by units (no comparison sort needed) and load from 1000 down until the truck is full.
 
 * Time: **O(n + U)** — `U = 1000`.
-* Space: **O(U)**.
+* Space: **O(U)** — one counter for each possible number of units.
 
 ## Project layout
 

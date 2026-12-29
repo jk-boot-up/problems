@@ -27,7 +27,7 @@ increment(5,100); increment(2,100); pop() → 103; pop() → 202; pop() → 201;
 When popping index `i`, return `stack[i] + inc[i]` and move `inc[i]` down to `inc[i - 1]`, since it also applies below.
 
 * Time: **O(1)** — every operation.
-* Space: **O(maxSize)**.
+* Space: **O(maxSize)** — one value and one pending increment per place.
 
 ## Project layout
 

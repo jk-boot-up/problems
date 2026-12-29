@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Run length DP)</h3>
           <div class="idea">If the slice ending at i − 1 extends to i, every one of those slices grows by one, plus one new 3-element slice.</div>
           <p><strong>Count slices ending here.</strong> Let <code>cur</code> be the number of arithmetic slices ending at <code>i</code>. If <code>nums[i] - nums[i-1] == nums[i-1] - nums[i-2]</code>, then <code>cur = previous cur + 1</code> (all earlier slices extend, plus the new three-element one); otherwise <code>cur = 0</code>. Sum <code>cur</code> over all <code>i</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one comparison per number.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -255,11 +255,11 @@ public class ArithmeticSlices {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-extend-from-every-start/animation/index.html">v1</a></td><td>Extend from every start</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-run-length-dp/animation/index.html">v2</a></td><td>Run length DP</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Count slices ending here.</strong> Let <code>cur</code> be the number of arithmetic slices ending at <code>i</code>. If <code>nums[i] - nums[i-1] == nums[i-1] - nums[i-2]</code>, then <code>cur = previous cur + 1</code> (all earlier slices extend, plus the new three-element one); otherwise <code>cur = 0</code>. Sum <code>cur</code> over all <code>i</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one comparison per number.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 413, "title": "Arithmetic Slices", "idea": "If the slice ending at i \u2212 1 extends to i, every one of those slices grows by one, plus one new 3-element slice.", "time": "O(n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 413, "title": "Arithmetic Slices", "idea": "If the slice ending at i \u2212 1 extends to i, every one of those slices grows by one, plus one new 3-element slice.", "time": "O(n)", "timeWhy": "one comparison per number.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

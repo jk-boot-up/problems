@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Digit-by-digit with carry)</h3>
           <div class="idea">Grade-school addition from the last digit, carrying as you go.</div>
           <p><strong>Column addition.</strong> Walk both strings from the right, adding digits and the carry. A missing digit counts as 0. Keep going while either string has digits or a carry is left, then reverse the built string.</p>
-<ul><li>Time: <strong>O(max(m, n))</strong>.</li><li>Space: <strong>O(max(m, n))</strong> — the result.</li></ul>
+<ul><li>Time: <strong>O(max(m, n))</strong> — one step per digit of the longer number.</li><li>Space: <strong>O(max(m, n))</strong> — the result.</li></ul>
           <div class="chips"><span class="chip">⏱ O(max(m, n))</span><span class="chip">🧠 O(max(m, n))</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -260,11 +260,11 @@ public class AddStrings {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-pad-with-zeros-first/animation/index.html">v1</a></td><td>Pad with zeros first</td><td><code>O(max(m, n))</code></td><td><code>O(max(m, n))</code></td></tr><tr class="on"><td><a href="../../v2-digit-by-digit-with-carry/animation/index.html">v2</a></td><td>Digit-by-digit with carry</td><td><code>O(max(m, n))</code></td><td><code>O(max(m, n))</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Column addition.</strong> Walk both strings from the right, adding digits and the carry. A missing digit counts as 0. Keep going while either string has digits or a carry is left, then reverse the built string.</p>
-<ul><li>Time: <strong>O(max(m, n))</strong>.</li><li>Space: <strong>O(max(m, n))</strong> — the result.</li></ul></div>
+<ul><li>Time: <strong>O(max(m, n))</strong> — one step per digit of the longer number.</li><li>Space: <strong>O(max(m, n))</strong> — the result.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 415, "title": "Add Strings", "idea": "Grade-school addition from the last digit, carrying as you go.", "time": "O(max(m, n))", "timeWhy": "", "space": "O(max(m, n))", "spaceWhy": "the result.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 415, "title": "Add Strings", "idea": "Grade-school addition from the last digit, carrying as you go.", "time": "O(max(m, n))", "timeWhy": "one step per digit of the longer number.", "space": "O(max(m, n))", "spaceWhy": "the result.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

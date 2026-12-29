@@ -23,7 +23,7 @@ Rearrange `s` so that no two adjacent characters are equal. Return any valid arr
 positions `0, 2, 4, …`, then continue with every other letter, wrapping from the even positions to `1, 3, 5, …`. Equal letters are written
 two apart, and the only way a letter could meet itself after the wrap is ruled out because the most frequent letter went first.
 
-* Time: **O(n)**.
+* Time: **O(n)** — counting and one write per letter; the alphabet has a fixed size.
 * Space: **O(n)** — the output (26 counters otherwise).
 
 ## Project layout

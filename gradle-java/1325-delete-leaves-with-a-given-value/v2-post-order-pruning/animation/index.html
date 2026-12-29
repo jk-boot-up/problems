@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Post-order pruning)</h3>
           <div class="idea">Clean the children first; a node that becomes a leaf with the target value is then removed too.</div>
           <p><strong>Bottom-up.</strong> Recurse into both children first and replace them with the pruned results. Only then check the node itself: if it has no children left and its value is <code>target</code>, return <code>null</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one call per node.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(h)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -254,11 +254,11 @@ public class DeleteLeavesWithValue {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-repeat-until-nothing-changes/animation/index.html">v1</a></td><td>Repeat until nothing changes</td><td><code>O(n · h)</code></td><td><code>O(h)</code></td></tr><tr class="on"><td><a href="../../v2-post-order-pruning/animation/index.html">v2</a></td><td>Post-order pruning</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Bottom-up.</strong> Recurse into both children first and replace them with the pruned results. Only then check the node itself: if it has no children left and its value is <code>target</code>, return <code>null</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one call per node.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1325, "title": "Delete Leaves With a Given Value", "idea": "Clean the children first; a node that becomes a leaf with the target value is then removed too.", "time": "O(n)", "timeWhy": "", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1325, "title": "Delete Leaves With a Given Value", "idea": "Clean the children first; a node that becomes a leaf with the target value is then removed too.", "time": "O(n)", "timeWhy": "one call per node.", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Reverse in-order with a running sum)</h3>
           <div class="idea">Visit nodes from largest to smallest (reverse in-order) and keep a running sum.</div>
           <p><strong>Right, root, left.</strong> A reverse in-order walk visits values in decreasing order. Keep <code>sum</code> of everything visited; add the current value to it and store <code>sum</code> in the node.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — every node is visited once.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(h)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -263,11 +263,11 @@ public class BSTToGreaterTree {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-collect-the-nodes-in-order/animation/index.html">v1</a></td><td>Collect the nodes in order</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v2-reverse-in-order-with-a-running-sum/animation/index.html">v2</a></td><td>Reverse in-order with a running sum</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Right, root, left.</strong> A reverse in-order walk visits values in decreasing order. Keep <code>sum</code> of everything visited; add the current value to it and store <code>sum</code> in the node.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — every node is visited once.</li><li>Space: <strong>O(h)</strong> — recursion depth.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 538, "title": "Convert BST to Greater Tree", "idea": "Visit nodes from largest to smallest (reverse in-order) and keep a running sum.", "time": "O(n)", "timeWhy": "", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 538, "title": "Convert BST to Greater Tree", "idea": "Visit nodes from largest to smallest (reverse in-order) and keep a running sum.", "time": "O(n)", "timeWhy": "every node is visited once.", "space": "O(h)", "spaceWhy": "recursion depth.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

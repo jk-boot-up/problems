@@ -23,7 +23,7 @@ n = 30, k = 30, target = 500 → 222616187
 **Last die.** With one fewer die, every sum `s - f` for a face `f` extends to `s`. Keep one row `ways[s]` for the dice so far and build the
 next row from it. Reduce modulo `10^9 + 7` as you add.
 
-* Time: **O(n · target · k)**.
+* Time: **O(n · target · k)** — `k` faces for each pair of dice and sum.
 * Space: **O(target)** — two rows.
 
 ## Project layout

@@ -25,8 +25,8 @@ nums = [9], target = 3 → 0
 `ways[t] = Σ ways[t - x]` over `x <= t`. Some unused intermediate values can overflow an `int`; Java's wrap-around arithmetic is exact
 modulo `2^32`, so the guaranteed-small final answer is still correct.
 
-* Time: **O(target · n)**.
-* Space: **O(target)**.
+* Time: **O(target · n)** — `n` choices for each sum up to the target.
+* Space: **O(target)** — one entry per sum.
 
 ## Project layout
 

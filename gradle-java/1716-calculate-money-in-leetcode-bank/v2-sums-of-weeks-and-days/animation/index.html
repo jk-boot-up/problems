@@ -208,7 +208,7 @@ n = 20 → 96</code></pre>
           <h3>💡 Key idea (v2 · Sums of weeks and days)</h3>
           <div class="idea">Full weeks form an arithmetic sequence, and so do the remaining days.</div>
           <p><strong>Two formulas.</strong> The first week gives 28, each further week 7 more: <code>w</code> weeks give <code>28w + 7 · w(w-1)/2</code>. The remaining <code>d</code> days begin with <code>w + 1</code> and give <code>d(w+1) + d(d-1)/2</code>.</p>
-<ul><li>Time: <strong>O(1)</strong></li><li>Space: <strong>O(1)</strong></li></ul>
+<ul><li>Time: <strong>O(1)</strong> — two arithmetic series with direct formulas.</li><li>Space: <strong>O(1)</strong></li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -252,11 +252,11 @@ public class LeetcodeBank {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-day-by-day/animation/index.html">v1</a></td><td>Day by day</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-sums-of-weeks-and-days/animation/index.html">v2</a></td><td>Sums of weeks and days</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two formulas.</strong> The first week gives 28, each further week 7 more: <code>w</code> weeks give <code>28w + 7 · w(w-1)/2</code>. The remaining <code>d</code> days begin with <code>w + 1</code> and give <code>d(w+1) + d(d-1)/2</code>.</p>
-<ul><li>Time: <strong>O(1)</strong></li><li>Space: <strong>O(1)</strong></li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — two arithmetic series with direct formulas.</li><li>Space: <strong>O(1)</strong></li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1716, "title": "Calculate Money in Leetcode Bank", "idea": "Full weeks form an arithmetic sequence, and so do the remaining days.", "time": "O(1)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
+window.PROBLEM = {"num": 1716, "title": "Calculate Money in Leetcode Bank", "idea": "Full weeks form an arithmetic sequence, and so do the remaining days.", "time": "O(1)", "timeWhy": "two arithmetic series with direct formulas.", "space": "O(1)", "spaceWhy": "", "tc": "1", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

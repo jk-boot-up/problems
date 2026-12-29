@@ -21,7 +21,7 @@ Return the largest value in each row of a binary tree, from top to bottom.
 
 **Level by level.** Process the queue one level at a time (its size at the start of the level) and track the maximum.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node enters the queue once.
 * Space: **O(w)** — the widest level.
 
 ## Project layout

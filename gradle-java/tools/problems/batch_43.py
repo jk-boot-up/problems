@@ -19,7 +19,7 @@ approach=r'''
 **Column addition.** Walk both strings from the right, adding digits and the carry. A missing digit counts as 0. Keep going while
 either string has digits or a carry is left, then reverse the built string.
 
-* Time: **O(max(m, n))**.
+* Time: **O(max(m, n))** — one step per digit of the longer number.
 * Space: **O(max(m, n))** — the result.
 ''',
 tc="n", sc="n",
@@ -89,7 +89,7 @@ approach=r'''
 **Heads only.** Every ship has exactly one cell with no ship cell directly above it or directly to its left: its top-left end. Count
 those cells.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell looks only at its upper and left neighbour.
 * Space: **O(1)**.
 ''',
 tc="n2", sc="1",
@@ -164,7 +164,7 @@ approach=r'''
 **Stacks.** Push each list's digits onto a stack, so popping yields digits from least significant. Add with a carry, and **prepend** each
 result digit as a new head node, which builds the answer in the right order.
 
-* Time: **O(m + n)**.
+* Time: **O(m + n)** — each digit is pushed and popped once.
 * Space: **O(m + n)** — the stacks.
 ''',
 tc="n", sc="n",
@@ -352,7 +352,7 @@ idea="Four nested loops over all n⁴ tuples.",
 approach=r'''
 **Brute force.** Check every `(i, j, k, l)`.
 
-* Time: **O(n⁴)**.
+* Time: **O(n⁴)** — four nested loops.
 * Space: **O(1)**.
 ''',
 tc="exp", sc="1",
@@ -521,7 +521,7 @@ idea="For each j, the best '1' is the minimum to its left; look for a k with tha
 approach=r'''
 **Fix the middle.** Track the smallest value before `j`. For each later `k`, check `min < nums[k] < nums[j]`.
 
-* Time: **O(n²)**.
+* Time: **O(n²)** — for each middle number, all numbers behind it are checked.
 * Space: **O(1)**.
 ''',
 tc="n2", sc="1",
@@ -738,7 +738,7 @@ approach=r'''
 **Edges.** Every land cell has 4 sides. Each shared side between two land cells is counted once by each and is not part of the
 perimeter. Count land cells and neighbours above and to the left: `4 · land - 2 · shared`.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell looks at a fixed number of neighbours.
 * Space: **O(1)**.
 ''',
 tc="n2", sc="1",

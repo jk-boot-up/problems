@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Earliest index of each balance)</h3>
           <div class="idea">Count 0 as −1; equal running balances mark a stretch with as many 0s as 1s.</div>
           <p><strong>Balance.</strong> Add +1 for a 1 and -1 for a 0. A subarray is balanced exactly when the running balance is the same at both ends. The balance stays within <code>[-n, n]</code>, so a plain array (offset by <code>n</code>) stores the earliest index of each balance; no hash map is needed.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the <code>2n + 1</code> slots.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one map access per number.</li><li>Space: <strong>O(n)</strong> — the <code>2n + 1</code> slots.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -260,11 +260,11 @@ public class ContiguousArray {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-test-all-parts/animation/index.html">v1</a></td><td>Test all parts</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-earliest-index-of-each-balance/animation/index.html">v2</a></td><td>Earliest index of each balance</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Balance.</strong> Add +1 for a 1 and -1 for a 0. A subarray is balanced exactly when the running balance is the same at both ends. The balance stays within <code>[-n, n]</code>, so a plain array (offset by <code>n</code>) stores the earliest index of each balance; no hash map is needed.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the <code>2n + 1</code> slots.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one map access per number.</li><li>Space: <strong>O(n)</strong> — the <code>2n + 1</code> slots.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 525, "title": "Contiguous Array", "idea": "Count 0 as \u22121; equal running balances mark a stretch with as many 0s as 1s.", "time": "O(n)", "timeWhy": "", "space": "O(n)", "spaceWhy": "the `2n + 1` slots.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 525, "title": "Contiguous Array", "idea": "Count 0 as \u22121; equal running balances mark a stretch with as many 0s as 1s.", "time": "O(n)", "timeWhy": "one map access per number.", "space": "O(n)", "spaceWhy": "the `2n + 1` slots.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

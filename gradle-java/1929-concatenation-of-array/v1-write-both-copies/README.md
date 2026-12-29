@@ -21,7 +21,7 @@ Return `ans` of length `2n` with `ans[i] = ans[i + n] = nums[i]`.
 
 **Two writes per element.** Fill `ans[i]` and `ans[i + n]` in one loop.
 
-* Time: **O(n)**.
+* Time: **O(n)** — two writes per number.
 * Space: **O(n)** — the output.
 
 ## Project layout

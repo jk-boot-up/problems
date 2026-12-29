@@ -23,8 +23,8 @@ height difference between two consecutive cells. Return the minimum effort.
 **Minimax Dijkstra.** Extending a path can only keep or raise its maximum step, so the greedy order of Dijkstra still holds. Store
 `effort[cell]`, pop the cell with the smallest effort, and relax each neighbour with `max(effort[cell], |height difference|)`.
 
-* Time: **O(mn log(mn))**.
-* Space: **O(mn)**.
+* Time: **O(mn log(mn))** — each cell can be added to the heap by each of its neighbours.
+* Space: **O(mn)** — the heap and one effort per cell.
 
 ## Project layout
 

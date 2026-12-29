@@ -159,7 +159,7 @@ approach=r'''
 positive, in if negative), and that is achievable. A post-order walk returns `node.val - 1 + left + right`, adding `|left| + |right|` to
 the move count.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 ''',
 tc="n", sc="n",
@@ -237,7 +237,7 @@ approach=r'''
 **Reverse the question.** A land cell can escape iff it is connected to a border land cell. Flood fill (iteratively, with a stack) from
 every border land cell, marking cells as visited. Count the land cells that were never reached.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell is sunk or counted at most once.
 * Space: **O(mn)** — the visited marks and stack.
 ''',
 tc="n2", sc="n2",
@@ -411,8 +411,8 @@ approach=r'''
 **All sources at once.** Put every land cell in the queue at distance 0 and BFS outward in 4 directions. On a grid without obstacles the
 BFS distance equals the Manhattan distance to the nearest land. The number of BFS rounds needed to cover all water is the answer.
 
-* Time: **O(n²)**.
-* Space: **O(n²)**.
+* Time: **O(n²)** — each cell enters the queue at most once.
+* Space: **O(n²)** — the queue.
 ''',
 tc="n2", sc="n2",
 java=r'''
@@ -586,7 +586,7 @@ approach=r'''
 **Two flood fills.** First sink (turn into water) every island reachable from a border land cell; those are not closed. Then every
 remaining island is closed: count them, sinking each as it is found. Work on a copy so the input is untouched.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell is sunk at most once.
 * Space: **O(mn)** — the copy and the fill stack.
 ''',
 tc="n2", sc="n2",

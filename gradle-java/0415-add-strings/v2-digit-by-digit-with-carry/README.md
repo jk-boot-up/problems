@@ -23,7 +23,7 @@ Given two non-negative integers as strings, return their sum as a string, withou
 **Column addition.** Walk both strings from the right, adding digits and the carry. A missing digit counts as 0. Keep going while
 either string has digits or a carry is left, then reverse the built string.
 
-* Time: **O(max(m, n))**.
+* Time: **O(max(m, n))** — one step per digit of the longer number.
 * Space: **O(max(m, n))** — the result.
 
 ## Project layout

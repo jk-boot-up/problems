@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v1 · Two stacks)</h3>
           <div class="idea">Digits are stored most-significant first, so push them on stacks to add from the end.</div>
           <p><strong>Stacks.</strong> Push each list's digits onto a stack, so popping yields digits from least significant. Add with a carry, and <strong>prepend</strong> each result digit as a new head node, which builds the answer in the right order.</p>
-<ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(m + n)</strong> — the stacks.</li></ul>
+<ul><li>Time: <strong>O(m + n)</strong> — each digit is pushed and popped once.</li><li>Space: <strong>O(m + n)</strong> — the stacks.</li></ul>
           <div class="chips"><span class="chip">⏱ O(m + n)</span><span class="chip">🧠 O(m + n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -261,11 +261,11 @@ public class AddTwoNumbersII {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-two-stacks/animation/index.html">v1</a></td><td>Two stacks</td><td><code>O(m + n)</code></td><td><code>O(m + n)</code></td></tr><tr class=""><td><a href="../../v2-reverse-the-lists/animation/index.html">v2</a></td><td>Reverse the lists</td><td><code>O(m + n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Stacks.</strong> Push each list's digits onto a stack, so popping yields digits from least significant. Add with a carry, and <strong>prepend</strong> each result digit as a new head node, which builds the answer in the right order.</p>
-<ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(m + n)</strong> — the stacks.</li></ul></div>
+<ul><li>Time: <strong>O(m + n)</strong> — each digit is pushed and popped once.</li><li>Space: <strong>O(m + n)</strong> — the stacks.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 445, "title": "Add Two Numbers II", "idea": "Digits are stored most-significant first, so push them on stacks to add from the end.", "time": "O(m + n)", "timeWhy": "", "space": "O(m + n)", "spaceWhy": "the stacks.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 445, "title": "Add Two Numbers II", "idea": "Digits are stored most-significant first, so push them on stacks to add from the end.", "time": "O(m + n)", "timeWhy": "each digit is pushed and popped once.", "space": "O(m + n)", "spaceWhy": "the stacks.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

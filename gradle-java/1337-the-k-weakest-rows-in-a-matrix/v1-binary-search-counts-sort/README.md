@@ -26,8 +26,8 @@ or the same number and `i < j`. Return the indices of the `k` weakest rows, weak
 **Count, then order.** Binary search each row for the first `0`; its index is the soldier count. Encode each row as `count * m + index`
 so a plain integer sort orders by count, then by index, and take the first `k`.
 
-* Time: **O(m log n + m log m)**.
-* Space: **O(m)**.
+* Time: **O(m log n + m log m)** — one binary search per row, then sorting the rows.
+* Space: **O(m)** — one entry per row.
 
 ## Project layout
 

@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Longest common subsequence)</h3>
           <div class="idea">Keep the longest common subsequence and delete everything else.</div>
           <p><strong>LCS.</strong> What survives in both strings is a common subsequence; to delete as little as possible, keep the longest one. Compute the LCS length with the standard table (<code>dp[i][j] = dp[i-1][j-1] + 1</code> on a match, else the max of the two neighbours) using one row. Answer: <code>m + n - 2 · LCS</code>.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(n)</strong> — one row.</li></ul>
+<ul><li>Time: <strong>O(mn)</strong> — one step for each pair of letters.</li><li>Space: <strong>O(n)</strong> — one row.</li></ul>
           <div class="chips"><span class="chip">⏱ O(mn)</span><span class="chip">🧠 O(n)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -260,11 +260,11 @@ public class DeleteOperationTwoStrings {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-table-of-deletions/animation/index.html">v1</a></td><td>Table of deletions</td><td><code>O(m · n)</code></td><td><code>O(m · n)</code></td></tr><tr class="on"><td><a href="../../v2-longest-common-subsequence/animation/index.html">v2</a></td><td>Longest common subsequence</td><td><code>O(mn)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>LCS.</strong> What survives in both strings is a common subsequence; to delete as little as possible, keep the longest one. Compute the LCS length with the standard table (<code>dp[i][j] = dp[i-1][j-1] + 1</code> on a match, else the max of the two neighbours) using one row. Answer: <code>m + n - 2 · LCS</code>.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(n)</strong> — one row.</li></ul></div>
+<ul><li>Time: <strong>O(mn)</strong> — one step for each pair of letters.</li><li>Space: <strong>O(n)</strong> — one row.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 583, "title": "Delete Operation for Two Strings", "idea": "Keep the longest common subsequence and delete everything else.", "time": "O(mn)", "timeWhy": "", "space": "O(n)", "spaceWhy": "one row.", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 583, "title": "Delete Operation for Two Strings", "idea": "Keep the longest common subsequence and delete everything else.", "time": "O(mn)", "timeWhy": "one step for each pair of letters.", "space": "O(n)", "spaceWhy": "one row.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

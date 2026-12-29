@@ -23,7 +23,7 @@ Return the sum of all elements of all **odd-length** subarrays of `arr`.
 **Contribution.** Element `i` is in `(i + 1) · (n - i)` subarrays (choose a start at or before it and an end at or after it). Of these,
 `((i + 1) · (n - i) + 1) / 2` have odd length. Add `arr[i]` times that count.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one multiplication per number.
 * Space: **O(1)**.
 
 ## Project layout

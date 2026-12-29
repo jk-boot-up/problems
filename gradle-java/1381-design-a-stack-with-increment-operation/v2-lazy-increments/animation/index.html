@@ -208,7 +208,7 @@ increment(5,100); increment(2,100); pop() → 103; pop() → 202; pop() → 201;
           <h3>💡 Key idea (v2 · Lazy increments)</h3>
           <div class="idea">Store pending increments lazily at the top affected index and pass them down when that element is popped.</div>
           <p><strong>Lazy tags.</strong> Keep <code>inc[i]</code>: an amount to be added to elements <code>0..i</code>. <code>increment(k, val)</code> adds <code>val</code> to <code>inc[min(k, size) - 1]</code> only. When popping index <code>i</code>, return <code>stack[i] + inc[i]</code> and move <code>inc[i]</code> down to <code>inc[i - 1]</code>, since it also applies below.</p>
-<ul><li>Time: <strong>O(1)</strong> — every operation.</li><li>Space: <strong>O(maxSize)</strong>.</li></ul>
+<ul><li>Time: <strong>O(1)</strong> — every operation.</li><li>Space: <strong>O(maxSize)</strong> — one value and one pending increment per place.</li></ul>
           <div class="chips"><span class="chip">⏱ O(1)</span><span class="chip">🧠 O(maxSize)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -272,11 +272,11 @@ public class CustomStack {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-change-the-values-directly/animation/index.html">v1</a></td><td>Change the values directly</td><td><code>O(k)</code></td><td><code>O(maxSize)</code></td></tr><tr class="on"><td><a href="../../v2-lazy-increments/animation/index.html">v2</a></td><td>Lazy increments</td><td><code>O(1)</code></td><td><code>O(maxSize)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Lazy tags.</strong> Keep <code>inc[i]</code>: an amount to be added to elements <code>0..i</code>. <code>increment(k, val)</code> adds <code>val</code> to <code>inc[min(k, size) - 1]</code> only. When popping index <code>i</code>, return <code>stack[i] + inc[i]</code> and move <code>inc[i]</code> down to <code>inc[i - 1]</code>, since it also applies below.</p>
-<ul><li>Time: <strong>O(1)</strong> — every operation.</li><li>Space: <strong>O(maxSize)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(1)</strong> — every operation.</li><li>Space: <strong>O(maxSize)</strong> — one value and one pending increment per place.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1381, "title": "Design a Stack With Increment Operation", "idea": "Store pending increments lazily at the top affected index and pass them down when that element is popped.", "time": "O(1)", "timeWhy": "every operation.", "space": "O(maxSize)", "spaceWhy": "", "tc": "1", "sc": "n"};
+window.PROBLEM = {"num": 1381, "title": "Design a Stack With Increment Operation", "idea": "Store pending increments lazily at the top affected index and pass them down when that element is popped.", "time": "O(1)", "timeWhy": "every operation.", "space": "O(maxSize)", "spaceWhy": "one value and one pending increment per place.", "tc": "1", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

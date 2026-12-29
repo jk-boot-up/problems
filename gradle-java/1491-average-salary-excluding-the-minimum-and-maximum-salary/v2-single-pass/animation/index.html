@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Single pass)</h3>
           <div class="idea">One pass for the sum, the minimum and the maximum.</div>
           <p><strong>Sum, min, max.</strong> Add everything, then subtract the smallest and largest and divide by <code>n - 2</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n)</strong> — one pass.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class AverageSalary {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-sort-first/animation/index.html">v1</a></td><td>Sort first</td><td><code>O(n log n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-single-pass/animation/index.html">v2</a></td><td>Single pass</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Sum, min, max.</strong> Add everything, then subtract the smallest and largest and divide by <code>n - 2</code>.</p>
-<ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n)</strong> — one pass.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1491, "title": "Average Salary Excluding the Minimum and Maximum Salary", "idea": "One pass for the sum, the minimum and the maximum.", "time": "O(n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 1491, "title": "Average Salary Excluding the Minimum and Maximum Salary", "idea": "One pass for the sum, the minimum and the maximum.", "time": "O(n)", "timeWhy": "one pass.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

@@ -23,7 +23,7 @@ through the root.
 **Arms.** `arm(node)` is the longest downward path of equal values starting at `node`. A child's arm counts (plus one edge) only if the
 child has the same value. The best path bending at `node` uses both counted arms; record the maximum and return the longer arm.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 
 ## Project layout

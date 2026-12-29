@@ -24,7 +24,7 @@ A grid of `1` (land) and `0` (water) contains exactly one island with no lakes. 
 **Edges.** Every land cell has 4 sides. Each shared side between two land cells is counted once by each and is not part of the
 perimeter. Count land cells and neighbours above and to the left: `4 · land - 2 · shared`.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell looks at a fixed number of neighbours.
 * Space: **O(1)**.
 
 ## Project layout

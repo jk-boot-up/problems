@@ -22,7 +22,7 @@ arr = [1,2,3,4],    k = 2 → 6
 **Missing counter.** Before `arr[i]` there are `arr[i] - (i + 1)` missing positives, and this count never decreases. Binary search for the
 first index `lo` whose count is at least `k`. Exactly `lo` array values are below the answer, so the answer is `lo + k`.
 
-* Time: **O(log n)**.
+* Time: **O(log n)** — every step halves the range.
 * Space: **O(1)**.
 
 ## Project layout

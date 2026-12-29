@@ -100,8 +100,8 @@ approach=r'''
 **Closure.** `reach[a][b]` starts true for direct prerequisites. For every middle course `k`, if `a` reaches `k` and `k` reaches `b`, then `a`
 reaches `b`. After all `k`, each query is a lookup.
 
-* Time: **O(n³ + q)**.
-* Space: **O(n²)**.
+* Time: **O(n³ + q)** — three nested loops over the courses, then one lookup for each of the `q` queries.
+* Space: **O(n²)** — one entry for each pair of courses.
 ''',
 tc="exp", sc="n2",
 java=r'''
@@ -167,7 +167,7 @@ nums = [2,5,1,3,4,7], n = 3 → [2,3,5,4,1,7]
 approach=r'''
 **Direct placement.** `out[2i] = nums[i]` and `out[2i + 1] = nums[n + i]`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one step per number.
 * Space: **O(n)** — the output.
 ''',
 tc="n", sc="n",
@@ -228,8 +228,8 @@ approach=r'''
 **Pending items.** Keep a stack of indices still waiting for their discount (their prices increase up the stack). When a new price is `<=`
 the price on top, that top item gets this discount: pop it and subtract. Then push the new index.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — each price is pushed and popped at most once.
+* Space: **O(n)** — the stack.
 ''',
 tc="n", sc="n",
 java=r'''
@@ -292,7 +292,7 @@ Given unique salaries, return the average excluding the minimum and the maximum 
 approach=r'''
 **Sum, min, max.** Add everything, then subtract the smallest and largest and divide by `n - 2`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -440,7 +440,7 @@ approach=r'''
 distance. So the node with the highest known probability is final when it is popped from a max-heap. Relax each neighbour with
 `best[u] * p`; skip stale heap entries.
 
-* Time: **O((V + E) log V)**.
+* Time: **O((V + E) log V)** — each edge can add a heap entry, and each heap operation is logarithmic.
 * Space: **O(V + E)** — adjacency and heap.
 ''',
 tc="nlogn", sc="n",
@@ -534,7 +534,7 @@ approach=r'''
 **Prefix counts.** The odd numbers in `[0, x]` number `(x + 1) / 2` (integer division), and those in `[0, low - 1]` number `low / 2`. The
 difference is the answer.
 
-* Time: **O(1)**.
+* Time: **O(1)** — two divisions.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",
@@ -590,7 +590,7 @@ approach=r'''
 **Missing counter.** Before `arr[i]` there are `arr[i] - (i + 1)` missing positives, and this count never decreases. Binary search for the
 first index `lo` whose count is at least `k`. Exactly `lo` array values are below the answer, so the answer is `lo + k`.
 
-* Time: **O(log n)**.
+* Time: **O(log n)** — every step halves the range.
 * Space: **O(1)**.
 ''',
 tc="log", sc="1",
@@ -657,8 +657,8 @@ approach=r'''
 **Stack.** Read characters left to right. If the next one and the top of the stack differ exactly by the case offset (`|a - b| == 32`),
 pop; otherwise push. Removing a pair can expose a new pair, which the stack handles automatically.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — each letter is pushed and popped at most once.
+* Space: **O(n)** — the stack.
 ''',
 tc="n", sc="n",
 java=r'''

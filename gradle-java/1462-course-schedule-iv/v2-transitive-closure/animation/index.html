@@ -207,7 +207,7 @@ numCourses = 3, prerequisites = [[1,2],[1,0],[2,0]], queries = [[1,0],[1,2]] →
           <h3>💡 Key idea (v2 · Transitive closure)</h3>
           <div class="idea">With at most 100 courses, precompute every reachable pair with Floyd–Warshall style closure.</div>
           <p><strong>Closure.</strong> <code>reach[a][b]</code> starts true for direct prerequisites. For every middle course <code>k</code>, if <code>a</code> reaches <code>k</code> and <code>k</code> reaches <code>b</code>, then <code>a</code> reaches <code>b</code>. After all <code>k</code>, each query is a lookup.</p>
-<ul><li>Time: <strong>O(n³ + q)</strong>.</li><li>Space: <strong>O(n²)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n³ + q)</strong> — three nested loops over the courses, then one lookup for each of the <code>q</code> queries.</li><li>Space: <strong>O(n²)</strong> — one entry for each pair of courses.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n³ + q)</span><span class="chip">🧠 O(n²)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -258,11 +258,11 @@ public class CourseScheduleIV {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-search-for-each-question/animation/index.html">v1</a></td><td>Search for each question</td><td><code>O(q · (n + E))</code></td><td><code>O(n + E)</code></td></tr><tr class="on"><td><a href="../../v2-transitive-closure/animation/index.html">v2</a></td><td>Transitive closure</td><td><code>O(n³ + q)</code></td><td><code>O(n²)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Closure.</strong> <code>reach[a][b]</code> starts true for direct prerequisites. For every middle course <code>k</code>, if <code>a</code> reaches <code>k</code> and <code>k</code> reaches <code>b</code>, then <code>a</code> reaches <code>b</code>. After all <code>k</code>, each query is a lookup.</p>
-<ul><li>Time: <strong>O(n³ + q)</strong>.</li><li>Space: <strong>O(n²)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n³ + q)</strong> — three nested loops over the courses, then one lookup for each of the <code>q</code> queries.</li><li>Space: <strong>O(n²)</strong> — one entry for each pair of courses.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1462, "title": "Course Schedule IV", "idea": "With at most 100 courses, precompute every reachable pair with Floyd\u2013Warshall style closure.", "time": "O(n\u00b3 + q)", "timeWhy": "", "space": "O(n\u00b2)", "spaceWhy": "", "tc": "n3", "sc": "n2"};
+window.PROBLEM = {"num": 1462, "title": "Course Schedule IV", "idea": "With at most 100 courses, precompute every reachable pair with Floyd\u2013Warshall style closure.", "time": "O(n\u00b3 + q)", "timeWhy": "three nested loops over the courses, then one lookup for each of the `q` queries.", "space": "O(n\u00b2)", "spaceWhy": "one entry for each pair of courses.", "tc": "n3", "sc": "n2"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

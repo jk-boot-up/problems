@@ -24,7 +24,7 @@ X . . X
 **Heads only.** Every ship has exactly one cell with no ship cell directly above it or directly to its left: its top-left end. Count
 those cells.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each cell looks only at its upper and left neighbour.
 * Space: **O(1)**.
 
 ## Project layout

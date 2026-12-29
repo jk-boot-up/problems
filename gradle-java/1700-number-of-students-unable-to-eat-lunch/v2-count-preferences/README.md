@@ -24,7 +24,7 @@ students = [1,1,1,0,0,1], sandwiches = [1,0,0,0,1,1] → 3
 **Counts suffice.** Students rotate freely, so the top sandwich is eventually taken if anyone still wants that type. Count students per
 preference. For each sandwich from the top, if its count is zero, everyone left is stuck; otherwise decrement it.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one pass to count and one over the sandwiches.
 * Space: **O(1)**.
 
 ## Project layout

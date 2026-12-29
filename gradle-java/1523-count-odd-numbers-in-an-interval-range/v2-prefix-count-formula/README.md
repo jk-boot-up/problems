@@ -22,7 +22,7 @@ low = 8, high = 10 → 1   (9)
 **Prefix counts.** The odd numbers in `[0, x]` number `(x + 1) / 2` (integer division), and those in `[0, low - 1]` number `low / 2`. The
 difference is the answer.
 
-* Time: **O(1)**.
+* Time: **O(1)** — two divisions.
 * Space: **O(1)**.
 
 ## Project layout

@@ -208,7 +208,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Count ship heads)</h3>
           <div class="idea">Count only the top-left cell of each ship: an X with no X above it and no X to its left.</div>
           <p><strong>Heads only.</strong> Every ship has exactly one cell with no ship cell directly above it or directly to its left: its top-left end. Count those cells.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(mn)</strong> — each cell looks only at its upper and left neighbour.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(mn)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -259,11 +259,11 @@ public class BattleshipsInBoard {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-sink-each-ship/animation/index.html">v1</a></td><td>Sink each ship</td><td><code>O(m · n)</code></td><td><code>O(m · n)</code></td></tr><tr class="on"><td><a href="../../v2-count-ship-heads/animation/index.html">v2</a></td><td>Count ship heads</td><td><code>O(mn)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Heads only.</strong> Every ship has exactly one cell with no ship cell directly above it or directly to its left: its top-left end. Count those cells.</p>
-<ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(mn)</strong> — each cell looks only at its upper and left neighbour.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 419, "title": "Battleships in a Board", "idea": "Count only the top-left cell of each ship: an X with no X above it and no X to its left.", "time": "O(mn)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
+window.PROBLEM = {"num": 419, "title": "Battleships in a Board", "idea": "Count only the top-left cell of each ship: an X with no X above it and no X to its left.", "time": "O(mn)", "timeWhy": "each cell looks only at its upper and left neighbour.", "space": "O(1)", "spaceWhy": "", "tc": "n", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

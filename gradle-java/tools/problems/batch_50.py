@@ -89,7 +89,7 @@ Return `ans` of length `2n` with `ans[i] = ans[i + n] = nums[i]`.
 approach=r'''
 **Two writes per element.** Fill `ans[i]` and `ans[i + n]` in one loop.
 
-* Time: **O(n)**.
+* Time: **O(n)** — two writes per number.
 * Space: **O(n)** — the output.
 ''',
 tc="n", sc="n",
@@ -147,7 +147,7 @@ approach=r'''
 `find`). Afterwards, compare the roots of `source` and `destination`.
 
 * Time: **O((n + E) · α(n))** — practically linear.
-* Space: **O(n)**.
+* Space: **O(n)** — one parent per node.
 ''',
 tc="n", sc="n",
 java=r'''
@@ -233,7 +233,7 @@ Return the first string in `words` that is a palindrome, or `""` if there is non
 approach=r'''
 **Scan.** For each word, compare characters from both ends moving inward; stop at the first mismatch. Return the first word with none.
 
-* Time: **O(total length)**.
+* Time: **O(total length)** — each letter is compared at most once.
 * Space: **O(1)**.
 ''',
 tc="n", sc="1",
@@ -299,7 +299,7 @@ approach=r'''
 **Relative cost.** Imagine everyone flies to B first; sending person `i` to A instead changes the total by `aCost - bCost`. Choose the `n`
 people with the smallest (most negative) changes. Sorting by `aCost - bCost` does exactly that.
 
-* Time: **O(n log n)**.
+* Time: **O(n log n)** — sorting; the sum is linear.
 * Space: **O(n)** — the sorted copy.
 ''',
 tc="nlogn", sc="n",
@@ -359,7 +359,7 @@ approach=r'''
 keeping a running sum; if it ever exceeds `capacity`, return `false`.
 
 * Time: **O(n + L)** — `L = 1001` positions.
-* Space: **O(L)**.
+* Space: **O(L)** — one entry per position of the road.
 ''',
 tc="n", sc="1",
 java=r'''
@@ -428,7 +428,7 @@ approach=r'''
 A kept node with that flag set is a new root. Process children before deciding, and return `null` for a deleted node so its parent
 unlinks it.
 
-* Time: **O(n + d)**.
+* Time: **O(n + d)** — every node is visited once, plus `d` values for the set.
 * Space: **O(h + d)** — recursion and the set.
 ''',
 tc="n", sc="n",
@@ -510,7 +510,7 @@ approach=r'''
 **Last die.** With one fewer die, every sum `s - f` for a face `f` extends to `s`. Keep one row `ways[s]` for the dice so far and build the
 next row from it. Reduce modulo `10^9 + 7` as you add.
 
-* Time: **O(n · target · k)**.
+* Time: **O(n · target · k)** — `k` faces for each pair of dice and sum.
 * Space: **O(target)** — two rows.
 ''',
 tc="n2", sc="n",
@@ -579,8 +579,8 @@ approach=r'''
 **Runs on a stack.** Push each letter: if it matches the top run, increase that run's count, else push a new run of 1. When a count hits
 `k`, pop the run; the runs on either side can now merge naturally on the next push. Rebuild the string from the remaining runs.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — each letter changes only the top of the stack.
+* Space: **O(n)** — the stack of runs.
 ''',
 tc="n", sc="n",
 java=r'''
@@ -653,8 +653,8 @@ approach=r'''
 pop its partner. Any `'('` left on the stack never closes: mark those. Each marked character must go and removing them suffices, so it is
 minimal.
 
-* Time: **O(n)**.
-* Space: **O(n)**.
+* Time: **O(n)** — one pass and one for the deletion.
+* Space: **O(n)** — the stack and the marked positions.
 ''',
 tc="n", sc="n",
 java=r'''

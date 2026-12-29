@@ -207,7 +207,7 @@ n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.3], start = 0, end = 2
           <h3>💡 Key idea (v2 · Dijkstra with a max-heap)</h3>
           <div class="idea">Dijkstra works for products of probabilities in [0, 1]: a path can only get less likely as it grows.</div>
           <p><strong>Dijkstra, maximising.</strong> Multiplying by a probability never increases a value, just as adding a non-negative weight never decreases a distance. So the node with the highest known probability is final when it is popped from a max-heap. Relax each neighbour with <code>best[u] * p</code>; skip stale heap entries.</p>
-<ul><li>Time: <strong>O((V + E) log V)</strong>.</li><li>Space: <strong>O(V + E)</strong> — adjacency and heap.</li></ul>
+<ul><li>Time: <strong>O((V + E) log V)</strong> — each edge can add a heap entry, and each heap operation is logarithmic.</li><li>Space: <strong>O(V + E)</strong> — adjacency and heap.</li></ul>
           <div class="chips"><span class="chip">⏱ O((V + E) log V)</span><span class="chip">🧠 O(V + E)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -279,11 +279,11 @@ public class MaxProbabilityPath {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-repeated-passes-over-the-edges/animation/index.html">v1</a></td><td>Repeated passes over the edges</td><td><code>O(V · E)</code></td><td><code>O(V)</code></td></tr><tr class="on"><td><a href="../../v2-dijkstra-with-a-max-heap/animation/index.html">v2</a></td><td>Dijkstra with a max-heap</td><td><code>O((V + E) log V)</code></td><td><code>O(V + E)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Dijkstra, maximising.</strong> Multiplying by a probability never increases a value, just as adding a non-negative weight never decreases a distance. So the node with the highest known probability is final when it is popped from a max-heap. Relax each neighbour with <code>best[u] * p</code>; skip stale heap entries.</p>
-<ul><li>Time: <strong>O((V + E) log V)</strong>.</li><li>Space: <strong>O(V + E)</strong> — adjacency and heap.</li></ul></div>
+<ul><li>Time: <strong>O((V + E) log V)</strong> — each edge can add a heap entry, and each heap operation is logarithmic.</li><li>Space: <strong>O(V + E)</strong> — adjacency and heap.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1514, "title": "Path with Maximum Probability", "idea": "Dijkstra works for products of probabilities in [0, 1]: a path can only get less likely as it grows.", "time": "O((V + E) log V)", "timeWhy": "", "space": "O(V + E)", "spaceWhy": "adjacency and heap.", "tc": "nlogn", "sc": "n"};
+window.PROBLEM = {"num": 1514, "title": "Path with Maximum Probability", "idea": "Dijkstra works for products of probabilities in [0, 1]: a path can only get less likely as it grows.", "time": "O((V + E) log V)", "timeWhy": "each edge can add a heap entry, and each heap operation is logarithmic.", "space": "O(V + E)", "spaceWhy": "adjacency and heap.", "tc": "nlogn", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

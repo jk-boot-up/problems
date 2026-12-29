@@ -22,7 +22,7 @@ The tree uses `NaryMaxDepth.Node`, which has `val` and `children`.
 
 **Recursion.** An empty tree has depth 0. Otherwise the depth is `1 + max(depth(child))` over the children (0 if there are none).
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 
 ## Project layout

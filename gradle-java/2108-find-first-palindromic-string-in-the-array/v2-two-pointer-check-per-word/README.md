@@ -22,7 +22,7 @@ Return the first string in `words` that is a palindrome, or `""` if there is non
 
 **Scan.** For each word, compare characters from both ends moving inward; stop at the first mismatch. Return the first word with none.
 
-* Time: **O(total length)**.
+* Time: **O(total length)** — each letter is compared at most once.
 * Space: **O(1)**.
 
 ## Project layout

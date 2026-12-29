@@ -207,7 +207,7 @@ trips = [[2,1,5],[3,3,7]], capacity = 5 → true</code></pre>
           <h3>💡 Key idea (v3 · Difference array sweep)</h3>
           <div class="idea">Record passenger changes at each pick-up and drop-off point, then sweep the road keeping a running load.</div>
           <p><strong>Difference array.</strong> Add <code>passengers</code> at <code>from</code> and subtract at <code>to</code> (they leave before anyone boards there). Sweep positions <code>0..1000</code> keeping a running sum; if it ever exceeds <code>capacity</code>, return <code>false</code>.</p>
-<ul><li>Time: <strong>O(n + L)</strong> — <code>L = 1001</code> positions.</li><li>Space: <strong>O(L)</strong>.</li></ul>
+<ul><li>Time: <strong>O(n + L)</strong> — <code>L = 1001</code> positions.</li><li>Space: <strong>O(L)</strong> — one entry per position of the road.</li></ul>
           <div class="chips"><span class="chip">⏱ O(n + L)</span><span class="chip">🧠 O(L)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class CarPooling {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-count-at-each-boarding/animation/index.html">v1</a></td><td>Count at each boarding</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-heap-of-running-trips/animation/index.html">v2</a></td><td>Heap of running trips</td><td><code>O(n log n)</code></td><td><code>O(n)</code></td></tr><tr class="on"><td><a href="../../v3-difference-array-sweep/animation/index.html">v3</a></td><td>Difference array sweep</td><td><code>O(n + L)</code></td><td><code>O(L)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Difference array.</strong> Add <code>passengers</code> at <code>from</code> and subtract at <code>to</code> (they leave before anyone boards there). Sweep positions <code>0..1000</code> keeping a running sum; if it ever exceeds <code>capacity</code>, return <code>false</code>.</p>
-<ul><li>Time: <strong>O(n + L)</strong> — <code>L = 1001</code> positions.</li><li>Space: <strong>O(L)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(n + L)</strong> — <code>L = 1001</code> positions.</li><li>Space: <strong>O(L)</strong> — one entry per position of the road.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 1094, "title": "Car Pooling", "idea": "Record passenger changes at each pick-up and drop-off point, then sweep the road keeping a running load.", "time": "O(n + L)", "timeWhy": "`L = 1001` positions.", "space": "O(L)", "spaceWhy": "", "tc": "n", "sc": "n"};
+window.PROBLEM = {"num": 1094, "title": "Car Pooling", "idea": "Record passenger changes at each pick-up and drop-off point, then sweep the road keeping a running load.", "time": "O(n + L)", "timeWhy": "`L = 1001` positions.", "space": "O(L)", "spaceWhy": "one entry per position of the road.", "tc": "n", "sc": "n"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

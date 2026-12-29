@@ -24,7 +24,7 @@ fewest moves so that every node has exactly one coin.
 positive, in if negative), and that is achievable. A post-order walk returns `node.val - 1 + left + right`, adding `|left| + |right|` to
 the move count.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one call per node.
 * Space: **O(h)** — recursion depth.
 
 ## Project layout

@@ -23,7 +23,7 @@ or diagonally left/right. Return the minimum sum of a falling path.
 **DP.** `best[c]` is the cheapest path ending at column `c` of the current row. For the next row, each cell adds
 `min(best[c-1], best[c], best[c+1])` (where they exist). The answer is the minimum of the last row.
 
-* Time: **O(n²)**.
+* Time: **O(n²)** — each of the `n²` cells looks at three cells above.
 * Space: **O(n)** — two rows.
 
 ## Project layout

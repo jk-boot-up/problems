@@ -207,7 +207,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
           <h3>💡 Key idea (v2 · Binary search on the root)</h3>
           <div class="idea">Binary search for an integer whose square is exactly num.</div>
           <p><strong>Search the root.</strong> The root, if any, is between 1 and 46340 (<code>46341² &gt; 2^31</code>). Binary search on that range, squaring <code>mid</code> as a <code>long</code> and comparing with <code>num</code>.</p>
-<ul><li>Time: <strong>O(log n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul>
+<ul><li>Time: <strong>O(log n)</strong> — every step halves the range.</li><li>Space: <strong>O(1)</strong>.</li></ul>
           <div class="chips"><span class="chip">⏱ O(log n)</span><span class="chip">🧠 O(1)</span><span class="chip">🎬 <span id="scount"></span>&nbsp;scenarios</span></div>
           <button class="cta" data-goto="walk">▶ Start the animated walkthrough</button>
         </div>
@@ -257,11 +257,11 @@ public class ValidPerfectSquare {
     <div class="cxgrid" id="cx-cards"></div>
     <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class=""><td><a href="../../v1-subtract-odd-numbers/animation/index.html">v1</a></td><td>Subtract odd numbers</td><td><code>O(√n)</code></td><td><code>O(1)</code></td></tr><tr class="on"><td><a href="../../v2-binary-search-on-the-root/animation/index.html">v2</a></td><td>Binary search on the root</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Search the root.</strong> The root, if any, is between 1 and 46340 (<code>46341² &gt; 2^31</code>). Binary search on that range, squaring <code>mid</code> as a <code>long</code> and comparing with <code>num</code>.</p>
-<ul><li>Time: <strong>O(log n)</strong>.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
+<ul><li>Time: <strong>O(log n)</strong> — every step halves the range.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>
 </main>
 <script>
-window.PROBLEM = {"num": 367, "title": "Valid Perfect Square", "idea": "Binary search for an integer whose square is exactly num.", "time": "O(log n)", "timeWhy": "", "space": "O(1)", "spaceWhy": "", "tc": "log", "sc": "1"};
+window.PROBLEM = {"num": 367, "title": "Valid Perfect Square", "idea": "Binary search for an integer whose square is exactly num.", "time": "O(log n)", "timeWhy": "every step halves the range.", "space": "O(1)", "spaceWhy": "", "tc": "log", "sc": "1"};
 /*
  * Step-by-step algorithm animator with spoken narration.
  *

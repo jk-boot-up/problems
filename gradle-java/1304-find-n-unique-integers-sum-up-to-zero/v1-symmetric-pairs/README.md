@@ -21,7 +21,7 @@ n = 1 → [0]
 
 **Mirror pairs.** Put `k` and `-k` for `k = 1..n/2`; each pair cancels. If `n` is odd, the remaining slot holds `0`.
 
-* Time: **O(n)**.
+* Time: **O(n)** — one step per pair.
 * Space: **O(1)** — besides the output.
 
 ## Project layout

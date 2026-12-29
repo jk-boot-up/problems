@@ -89,7 +89,7 @@ approach=r'''
 **Divisors pair up.** Bulb `k` is toggled in every round `d` that divides `k`. Divisors come in pairs `d` and `k / d`, except when
 `d = √k`. So bulb `k` ends on exactly when `k` is a perfect square, and there are `⌊√n⌋` of those up to `n`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one square root.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",
@@ -163,7 +163,7 @@ approach=r'''
 **One modulo.** `3^19 = 1162261467` is the biggest power of three that fits in an `int`. Since 3 is prime, the positive divisors of
 `3^19` are exactly `3^0 … 3^19`. So `n` is a power of three iff `n > 0` and `1162261467 % n == 0`.
 
-* Time: **O(1)**.
+* Time: **O(1)** — one division with remainder.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",
@@ -257,7 +257,7 @@ approach=r'''
 iterator. If it is exhausted, pop it; if its next item is a list, push that list's iterator; if it is an integer, keep it ready. Empty
 lists simply get popped. `next` returns the ready integer.
 
-* Time: **O(1)** amortised — each item and each list is visited once over the whole iteration.
+* Time: **O(1)** — amortised: each item and each list is visited once over the whole iteration.
 * Space: **O(d)** — one iterator per nesting level.
 ''',
 tc="1", sc="n",
@@ -458,7 +458,7 @@ approach=r'''
 **Two bit tests.** `n > 0 && (n & (n - 1)) == 0` checks for a single 1-bit. Powers of four have it at bit 0, 2, 4, …, so it must also
 overlap the mask `0x55555555` (binary `…0101`).
 
-* Time: **O(1)**.
+* Time: **O(1)** — a few bit operations.
 * Space: **O(1)**.
 ''',
 tc="1", sc="1",
@@ -616,7 +616,7 @@ approach=r'''
 **Search the root.** The root, if any, is between 1 and 46340 (`46341² > 2^31`). Binary search on that range, squaring `mid` as a
 `long` and comparing with `num`.
 
-* Time: **O(log n)**.
+* Time: **O(log n)** — every step halves the range.
 * Space: **O(1)**.
 ''',
 tc="log", sc="1",
@@ -757,8 +757,8 @@ approach=r'''
 `ways[t] = Σ ways[t - x]` over `x <= t`. Some unused intermediate values can overflow an `int`; Java's wrap-around arithmetic is exact
 modulo `2^32`, so the guaranteed-small final answer is still correct.
 
-* Time: **O(target · n)**.
-* Space: **O(target)**.
+* Time: **O(target · n)** — `n` choices for each sum up to the target.
+* Space: **O(target)** — one entry per sum.
 ''',
 tc="n2", sc="n",
 java=r'''

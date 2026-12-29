@@ -21,7 +21,7 @@
 
 **Row sums.** Add up each row and track the maximum.
 
-* Time: **O(mn)**.
+* Time: **O(mn)** — each account is read once.
 * Space: **O(1)**.
 
 ## Project layout

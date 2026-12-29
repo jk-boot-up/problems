@@ -580,7 +580,7 @@ n = 20 → 96
 approach=r'''
 **Two formulas.** The first week gives 28, each further week 7 more: `w` weeks give `28w + 7 · w(w-1)/2`. The remaining `d` days begin with `w + 1` and give `d(w+1) + d(d-1)/2`.
 
-* Time: **O(1)**
+* Time: **O(1)** — two arithmetic series with direct formulas.
 * Space: **O(1)**
 ''',
 tc="1", sc="1",

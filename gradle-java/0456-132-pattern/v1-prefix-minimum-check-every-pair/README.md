@@ -22,7 +22,7 @@ Return `true` if there are indices `i < j < k` with `nums[i] < nums[k] < nums[j]
 
 **Fix the middle.** Track the smallest value before `j`. For each later `k`, check `min < nums[k] < nums[j]`.
 
-* Time: **O(n²)**.
+* Time: **O(n²)** — for each middle number, all numbers behind it are checked.
 * Space: **O(1)**.
 
 ## Project layout

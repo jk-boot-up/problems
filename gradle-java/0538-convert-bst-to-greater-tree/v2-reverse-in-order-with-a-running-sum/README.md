@@ -23,7 +23,7 @@ Change every node's value in a BST to the sum of its original value and all valu
 **Right, root, left.** A reverse in-order walk visits values in decreasing order. Keep `sum` of everything visited; add the current value
 to it and store `sum` in the node.
 
-* Time: **O(n)**.
+* Time: **O(n)** — every node is visited once.
 * Space: **O(h)** — recursion depth.
 
 ## Project layout
