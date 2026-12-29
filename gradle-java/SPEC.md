@@ -47,7 +47,8 @@ Every variant has `animation/index.html`, a single file that works offline.
 * The default order is the **best order for learning**: stages that build on each other, from arrays to advanced structures; easy to hard
   within a stage; most asked by companies first within a difficulty.
 * `index.html` can also be sorted by number of companies or by LeetCode number.
-* Both files are generated, so they always match the projects.
+* `LEARNING_ORDER.md` is a checklist in that same order, with the five most asked problems of each stage starred for a first pass.
+* All three files are generated, so they always match the projects.
 
 ## 5. Generating and checking
 
@@ -59,7 +60,7 @@ Every variant has `animation/index.html`, a single file that works offline.
 | Animation player and themes | `tools/engine/` |
 
 ```bash
-python3 tools/generate.py              # rebuild every project, both indexes and the build files
+python3 tools/generate.py              # rebuild every project, the indexes and the build files
 ./gradlew testAll                      # run every test, in batches
 node tools/check_animations.js DIR...  # play every step of the animations (needs Playwright)
 ```

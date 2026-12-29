@@ -188,6 +188,7 @@ STAGES = [
     ("Design", "Combine the structures above into one class.", ["Design"]),
     ("Advanced range structures", "Fenwick and segment trees, sweeps over ordered sets.", ["Fenwick Tree", "Segment Tree"]),
 ]
+FIRST_PASS = 5  # most asked problems of each stage, starred in LEARNING_ORDER.md
 STAGE_OF = {t: i for i, (_, _, ts) in enumerate(STAGES) for t in ts}
 COMPANIES = {int(k): v for k, v in json.loads((TOOLS / "problems" / "companies.json").read_text()).items()}
 
@@ -616,6 +617,7 @@ org.gradle.workers.max=4
 """)
     shutil.copytree(TOOLS / "wrapper", ROOT, dirs_exist_ok=True)
     ordered = learning_order(probs)
+    learning_order_page(ordered)
     data = []
     for i, p in enumerate(ordered, 1):
         data.append({"i": i, "num": p["num"], "title": p["title"], "diff": p["diff"], "topic": p["topic"], "dir": dir_name(p),
@@ -672,6 +674,7 @@ a small hash table written from scratch (bucket array, hash spreading, chaining,
 
 Open [`index.html`](index.html) in a browser for a searchable, filterable index that links to every problem, every
 approach project and every animation. The table at the end of this file lists the same links.
+[`LEARNING_ORDER.md`](LEARNING_ORDER.md) is a short checklist of the problems in the best order for learning.
 
 ## Build
 
@@ -693,6 +696,37 @@ Work through the stages from top to bottom: each one builds on those before it. 
 the ones asked by the most companies come first. *Companies* is the number of companies known to ask the problem.
 {table}
 """)
+
+
+def learning_order_page(ordered):
+    """A compact checklist of every problem in learning order; the first pass is the most asked problems of each stage."""
+    stages = [(i, [(n, p) for n, p in enumerate(ordered, 1) if STAGE_OF[p["topic"]] == i]) for i in range(len(STAGES))]
+    starred = {p["num"] for _, ps in stages for _, p in sorted(ps, key=lambda x: -COMPANIES.get(x[1]["num"], 0))[:FIRST_PASS]}
+    contents, body = [], []
+    for i, ps in stages:
+        name, why, _ = STAGES[i]
+        contents.append(f"| {i + 1} | [{name}](#stage-{i + 1}-{name.lower().replace(' ', '-')}) | {len(ps)} | {why} |")
+        body.append(f"\n## Stage {i + 1}: {name}\n\n{why}\n")
+        for n, p in ps:
+            d, asked = dir_name(p), COMPANIES.get(p["num"], 0)
+            body.append(f"- [ ] {n}. {'⭐ ' if p['num'] in starred else ''}[{p['title']}]({d}/README.md) (LeetCode {p['num']}) · {p['diff']}"
+                        + (f" · {asked} {'company' if asked == 1 else 'companies'}" if asked else "")
+                        + f" · [▶ animation]({d}/{variants(p)[0]['dir']}/animation/index.html)")
+    write(ROOT / "LEARNING_ORDER.md", f"""# Best order to learn the {len(ordered)} problems
+
+Work through the stages from top to bottom: each one builds on those before it. Within a stage, problems go from easy to hard,
+and the ones asked by the most companies come first.
+
+1. **First pass:** solve only the ⭐ problems, the {FIRST_PASS} most asked of each stage ({len(starred)} in total).
+2. **Second pass:** come back for the other problems, stage by stage.
+
+For each problem, read the statement and try it yourself. Then play the animation of v1, the simplest approach, and follow its links to the
+better ones. Compare their time and space complexity, and write the last one again from memory. Change `[ ]` to `[x]` in your own copy to track progress
+(regenerating the projects clears the marks).
+
+| Stage | Topic | Problems | Why it comes here |
+|-------|-------|----------|-------------------|
+""" + "\n".join(contents) + "\n" + "\n".join(body) + "\n")
 
 
 def main():

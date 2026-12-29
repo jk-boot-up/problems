@@ -34,6 +34,7 @@ a small hash table written from scratch (bucket array, hash spreading, chaining,
 
 Open [`index.html`](index.html) in a browser for a searchable, filterable index that links to every problem, every
 approach project and every animation. The table at the end of this file lists the same links.
+[`LEARNING_ORDER.md`](LEARNING_ORDER.md) is a short checklist of the problems in the best order for learning.
 
 ## Build
 
