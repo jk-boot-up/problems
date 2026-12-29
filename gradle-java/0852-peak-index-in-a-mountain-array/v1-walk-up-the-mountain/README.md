@@ -1,0 +1,56 @@
+# 852. Peak Index in a Mountain Array — v1: Walk up the mountain
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Binary Search &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
+
+## Problem
+
+`arr` strictly increases then strictly decreases. Return the index of the peak in O(log n).
+
+**Example**
+```
+[0,1,0] → 1,   [0,2,1,0] → 1,   [0,10,5,2] → 1
+```
+
+**Constraints**
+* `3 <= arr.length <= 10^5`
+
+## Approach: Walk up the mountain
+
+> Go right until the next number is smaller.
+
+**Linear search.** The first number with a smaller successor is the top.
+
+* Time: **O(n)** — one pass.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0852/v1/PeakIndexInMountain.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0852/v1/PeakIndexInMountainTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-binary-search-on-the-slope](../v2-binary-search-on-the-slope/README.md): Binary search on the slope (`O(log n)` time, `O(1)` space)

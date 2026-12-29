@@ -19,9 +19,10 @@ Output: an internal node with four leaves 0, 1, 1, 0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-recursive-quadrants](v1-recursive-quadrants/README.md) | Recursive quadrants | `O(n²)` | `O(log n)` | [▶ animation](v1-recursive-quadrants/animation/index.html) |
+| [v1-test-each-square-first](v1-test-each-square-first/README.md) | Test each square first | `O(n² log n)` | `O(log n)` | [▶ animation](v1-test-each-square-first/animation/index.html) |
+| [v2-recursive-quadrants](v2-recursive-quadrants/README.md) | Recursive quadrants | `O(n²)` | `O(log n)` | [▶ animation](v2-recursive-quadrants/animation/index.html) |

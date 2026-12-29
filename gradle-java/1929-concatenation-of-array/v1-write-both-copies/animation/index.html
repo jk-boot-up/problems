@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-write-both-copies/animation/index.html">v1 · Write both copies</a><a class="" href="../../v2-copy-whole-blocks/animation/index.html">v2 · Copy whole blocks</a></nav>
   </nav>
 </header>
 <main>
@@ -251,7 +251,7 @@ public class ConcatenationOfArray {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-write-both-copies/animation/index.html">v1</a></td><td>Write both copies</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-copy-whole-blocks/animation/index.html">v2</a></td><td>Copy whole blocks</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two writes per element.</strong> Fill <code>ans[i]</code> and <code>ans[i + n]</code> in one loop.</p>
 <ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong> — the output.</li></ul></div>
   </section>

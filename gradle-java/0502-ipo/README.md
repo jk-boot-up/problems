@@ -18,9 +18,10 @@ Output: 4   (do project 0 → w = 1, then project 2 → w = 4)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-by-capital-max-heap-of-profits](v1-sort-by-capital-max-heap-of-profits/README.md) | Sort by capital + max-heap of profits | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-by-capital-max-heap-of-profits/animation/index.html) |
+| [v1-search-the-best-project-each-time](v1-search-the-best-project-each-time/README.md) | Search the best project each time | `O(n · k)` | `O(n)` | [▶ animation](v1-search-the-best-project-each-time/animation/index.html) |
+| [v2-sort-by-capital-max-heap-of-profits](v2-sort-by-capital-max-heap-of-profits/README.md) | Sort by capital + max-heap of profits | `O(n log n)` | `O(n)` | [▶ animation](v2-sort-by-capital-max-heap-of-profits/animation/index.html) |

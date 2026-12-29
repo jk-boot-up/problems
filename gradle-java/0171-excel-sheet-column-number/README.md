@@ -18,9 +18,10 @@ Given a column title as shown in a spreadsheet, return its column number (`A →
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-horner-s-rule-in-base-26](v1-horner-s-rule-in-base-26/README.md) | Horner's rule in base 26 | `O(n)` | `O(1)` | [▶ animation](v1-horner-s-rule-in-base-26/animation/index.html) |
+| [v1-place-values-from-the-right](v1-place-values-from-the-right/README.md) | Place values from the right | `O(n)` | `O(1)` | [▶ animation](v1-place-values-from-the-right/animation/index.html) |
+| [v2-horner-s-rule-in-base-26](v2-horner-s-rule-in-base-26/README.md) | Horner's rule in base 26 | `O(n)` | `O(1)` | [▶ animation](v2-horner-s-rule-in-base-26/animation/index.html) |

@@ -17,9 +17,10 @@ Exactly two nodes of a BST had their values swapped by mistake. Recover the tree
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-in-order-scan-for-inversions](v1-in-order-scan-for-inversions/README.md) | In-order scan for inversions | `O(n)` | `O(h)` | [▶ animation](v1-in-order-scan-for-inversions/animation/index.html) |
+| [v1-sort-the-values](v1-sort-the-values/README.md) | Sort the values | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-the-values/animation/index.html) |
+| [v2-in-order-scan-for-inversions](v2-in-order-scan-for-inversions/README.md) | In-order scan for inversions | `O(n)` | `O(h)` | [▶ animation](v2-in-order-scan-for-inversions/animation/index.html) |

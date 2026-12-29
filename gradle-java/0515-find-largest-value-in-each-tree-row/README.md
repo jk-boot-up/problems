@@ -17,9 +17,10 @@ Return the largest value in each row of a binary tree, from top to bottom.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-bfs-with-a-level-maximum](v1-bfs-with-a-level-maximum/README.md) | BFS with a level maximum | `O(n)` | `O(w)` | [▶ animation](v1-bfs-with-a-level-maximum/animation/index.html) |
+| [v2-depth-first-search](v2-depth-first-search/README.md) | Depth-first search | `O(n)` | `O(h)` | [▶ animation](v2-depth-first-search/animation/index.html) |

@@ -16,9 +16,10 @@ n = 4 → 4,   n = 25 → 1389537
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-three-rolling-values](v1-three-rolling-values/README.md) | Three rolling values | `O(n)` | `O(1)` | [▶ animation](v1-three-rolling-values/animation/index.html) |
+| [v1-memoized-recursion](v1-memoized-recursion/README.md) | Memoized recursion | `O(n)` | `O(n)` | [▶ animation](v1-memoized-recursion/animation/index.html) |
+| [v2-three-rolling-values](v2-three-rolling-values/README.md) | Three rolling values | `O(n)` | `O(1)` | [▶ animation](v2-three-rolling-values/animation/index.html) |

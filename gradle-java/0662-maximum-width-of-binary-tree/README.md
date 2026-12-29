@@ -18,9 +18,10 @@ as they would appear in a complete tree. Return the maximum width over all level
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-bfs-with-position-indices](v1-bfs-with-position-indices/README.md) | BFS with position indices | `O(n)` | `O(w)` | [▶ animation](v1-bfs-with-position-indices/animation/index.html) |
+| [v2-first-position-of-each-level](v2-first-position-of-each-level/README.md) | First position of each level | `O(n)` | `O(h)` | [▶ animation](v2-first-position-of-each-level/animation/index.html) |

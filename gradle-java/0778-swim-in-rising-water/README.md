@@ -17,9 +17,11 @@ elevations are both at most `t`. Return the least time to go from the top-left t
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-min-heap-on-path-maximum](v1-min-heap-on-path-maximum/README.md) | Min-heap on path maximum | `O(n² log n)` | `O(n²)` | [▶ animation](v1-min-heap-on-path-maximum/animation/index.html) |
+| [v1-try-every-water-level](v1-try-every-water-level/README.md) | Try every water level | `O(n⁴)` | `O(n²)` | [▶ animation](v1-try-every-water-level/animation/index.html) |
+| [v2-join-cells-as-the-water-rises](v2-join-cells-as-the-water-rises/README.md) | Join cells as the water rises | `O(n² · α(n))` | `O(n²)` | [▶ animation](v2-join-cells-as-the-water-rises/animation/index.html) |
+| [v3-min-heap-on-path-maximum](v3-min-heap-on-path-maximum/README.md) | Min-heap on path maximum | `O(n² log n)` | `O(n²)` | [▶ animation](v3-min-heap-on-path-maximum/animation/index.html) |

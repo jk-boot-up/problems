@@ -18,9 +18,10 @@ using O(1) extra space.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-xor-and-split-by-a-differing-bit](v1-xor-and-split-by-a-differing-bit/README.md) | XOR and split by a differing bit | `O(n)` | `O(1)` | [▶ animation](v1-xor-and-split-by-a-differing-bit/animation/index.html) |
+| [v1-set-of-open-numbers](v1-set-of-open-numbers/README.md) | Set of open numbers | `O(n)` | `O(n)` | [▶ animation](v1-set-of-open-numbers/animation/index.html) |
+| [v2-xor-and-split-by-a-differing-bit](v2-xor-and-split-by-a-differing-bit/README.md) | XOR and split by a differing bit | `O(n)` | `O(1)` | [▶ animation](v2-xor-and-split-by-a-differing-bit/animation/index.html) |

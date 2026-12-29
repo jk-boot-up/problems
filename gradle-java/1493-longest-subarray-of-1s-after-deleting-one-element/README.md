@@ -16,9 +16,10 @@ Delete exactly one element from a binary array. Return the length of the longest
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sliding-window-with-one-zero](v1-sliding-window-with-one-zero/README.md) | Sliding window with one zero | `O(n)` | `O(1)` | [▶ animation](v1-sliding-window-with-one-zero/animation/index.html) |
+| [v1-ones-on-both-sides](v1-ones-on-both-sides/README.md) | Ones on both sides | `O(n)` | `O(n)` | [▶ animation](v1-ones-on-both-sides/animation/index.html) |
+| [v2-sliding-window-with-one-zero](v2-sliding-window-with-one-zero/README.md) | Sliding window with one zero | `O(n)` | `O(1)` | [▶ animation](v2-sliding-window-with-one-zero/animation/index.html) |

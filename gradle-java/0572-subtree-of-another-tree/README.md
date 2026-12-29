@@ -18,9 +18,10 @@ root = [3,4,5,1,2,null,null,null,null,0], subRoot = [4,1,2] → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-same-tree-check-at-every-node](v1-same-tree-check-at-every-node/README.md) | Same-tree check at every node | `O(n·m)` | `O(h)` | [▶ animation](v1-same-tree-check-at-every-node/animation/index.html) |
+| [v2-search-in-the-text-of-the-tree](v2-search-in-the-text-of-the-tree/README.md) | Search in the text of the tree | `O(n · m)` | `O(n + m)` | [▶ animation](v2-search-in-the-text-of-the-tree/animation/index.html) |

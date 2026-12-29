@@ -19,9 +19,10 @@ n = 5 → true
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-multiples-of-four-lose](v1-multiples-of-four-lose/README.md) | Multiples of four lose | `O(1)` | `O(1)` | [▶ animation](v1-multiples-of-four-lose/animation/index.html) |
+| [v1-winning-positions-step-by-step](v1-winning-positions-step-by-step/README.md) | Winning positions step by step | `O(n)` | `O(1)` | [▶ animation](v1-winning-positions-step-by-step/animation/index.html) |
+| [v2-multiples-of-four-lose](v2-multiples-of-four-lose/README.md) | Multiples of four lose | `O(1)` | `O(1)` | [▶ animation](v2-multiples-of-four-lose/animation/index.html) |

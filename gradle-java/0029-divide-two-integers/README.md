@@ -17,9 +17,10 @@ return `2^31 - 1`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-exponential-subtraction](v1-exponential-subtraction/README.md) | Exponential subtraction | `O(log² n)` | `O(1)` | [▶ animation](v1-exponential-subtraction/animation/index.html) |
+| [v2-long-division-in-base-2](v2-long-division-in-base-2/README.md) | Long division in base 2 | `O(log n)` | `O(1)` | [▶ animation](v2-long-division-in-base-2/animation/index.html) |

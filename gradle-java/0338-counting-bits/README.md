@@ -18,9 +18,10 @@ n = 5 → [0,1,1,2,1,2]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-on-i-1](v1-dp-on-i-1/README.md) | DP on i >> 1 | `O(n)` | `O(1)` | [▶ animation](v1-dp-on-i-1/animation/index.html) |
+| [v1-count-each-number-alone](v1-count-each-number-alone/README.md) | Count each number alone | `O(n log n)` | `O(1)` | [▶ animation](v1-count-each-number-alone/animation/index.html) |
+| [v2-dp-on-i-1](v2-dp-on-i-1/README.md) | DP on i >> 1 | `O(n)` | `O(1)` | [▶ animation](v2-dp-on-i-1/animation/index.html) |

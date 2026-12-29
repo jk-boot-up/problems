@@ -17,9 +17,10 @@ Split `s` into as many parts as possible so that each letter appears in at most 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-last-occurrence-greedy](v1-last-occurrence-greedy/README.md) | Last-occurrence greedy | `O(n)` | `O(1)` | [▶ animation](v1-last-occurrence-greedy/animation/index.html) |
+| [v1-merge-the-areas-of-the-letters](v1-merge-the-areas-of-the-letters/README.md) | Merge the areas of the letters | `O(26 · n)` | `O(1)` | [▶ animation](v1-merge-the-areas-of-the-letters/animation/index.html) |
+| [v2-last-occurrence-greedy](v2-last-occurrence-greedy/README.md) | Last-occurrence greedy | `O(n)` | `O(1)` | [▶ animation](v2-last-occurrence-greedy/animation/index.html) |

@@ -23,9 +23,10 @@ Output: [-1]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-map-walk-postorder-backwards](v1-hash-map-walk-postorder-backwards/README.md) | Hash map, walk postorder backwards | `O(n)` | `O(n)` | [▶ animation](v1-hash-map-walk-postorder-backwards/animation/index.html) |
+| [v1-cut-the-arrays](v1-cut-the-arrays/README.md) | Cut the arrays | `O(n²)` | `O(n²)` | [▶ animation](v1-cut-the-arrays/animation/index.html) |
+| [v2-hash-map-walk-postorder-backwards](v2-hash-map-walk-postorder-backwards/README.md) | Hash map, walk postorder backwards | `O(n)` | `O(n)` | [▶ animation](v2-hash-map-walk-postorder-backwards/animation/index.html) |

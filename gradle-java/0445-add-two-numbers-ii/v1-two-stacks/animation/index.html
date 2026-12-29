@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-two-stacks/animation/index.html">v1 · Two stacks</a><a class="" href="../../v2-reverse-the-lists/animation/index.html">v2 · Reverse the lists</a></nav>
   </nav>
 </header>
 <main>
@@ -259,7 +259,7 @@ public class AddTwoNumbersII {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-two-stacks/animation/index.html">v1</a></td><td>Two stacks</td><td><code>O(m + n)</code></td><td><code>O(m + n)</code></td></tr><tr class=""><td><a href="../../v2-reverse-the-lists/animation/index.html">v2</a></td><td>Reverse the lists</td><td><code>O(m + n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Stacks.</strong> Push each list's digits onto a stack, so popping yields digits from least significant. Add with a carry, and <strong>prepend</strong> each result digit as a new head node, which builds the answer in the right order.</p>
 <ul><li>Time: <strong>O(m + n)</strong>.</li><li>Space: <strong>O(m + n)</strong> — the stacks.</li></ul></div>
   </section>

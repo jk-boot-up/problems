@@ -23,9 +23,10 @@ Output: false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-recursive-dfs](v1-recursive-dfs/README.md) | Recursive DFS | `O(n)` | `O(h)` | [▶ animation](v1-recursive-dfs/animation/index.html) |
+| [v1-stack-with-sums](v1-stack-with-sums/README.md) | Stack with sums | `O(n)` | `O(n)` | [▶ animation](v1-stack-with-sums/animation/index.html) |
+| [v2-recursive-dfs](v2-recursive-dfs/README.md) | Recursive DFS | `O(n)` | `O(h)` | [▶ animation](v2-recursive-dfs/animation/index.html) |

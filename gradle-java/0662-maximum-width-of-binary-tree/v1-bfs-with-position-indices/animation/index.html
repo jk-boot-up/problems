@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-bfs-with-position-indices/animation/index.html">v1 · BFS with position indices</a><a class="" href="../../v2-first-position-of-each-level/animation/index.html">v2 · First position of each level</a></nav>
   </nav>
 </header>
 <main>
@@ -264,7 +264,7 @@ public class MaximumWidth {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-bfs-with-position-indices/animation/index.html">v1</a></td><td>BFS with position indices</td><td><code>O(n)</code></td><td><code>O(w)</code></td></tr><tr class=""><td><a href="../../v2-first-position-of-each-level/animation/index.html">v2</a></td><td>First position of each level</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Positions.</strong> BFS with each node's position: children of <code>p</code> are <code>2p</code> and <code>2p + 1</code>. To avoid huge numbers, renumber each level relative to its first position before expanding. Width = last − first + 1.</p>
 <ul><li>Time: <strong>O(n)</strong> — each node once.</li><li>Space: <strong>O(w)</strong> — the widest level.</li></ul></div>
   </section>

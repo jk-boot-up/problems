@@ -17,9 +17,10 @@ one party has active senators, it wins. Return `"Radiant"` or `"Dire"`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-queues-by-turn-order](v1-two-queues-by-turn-order/README.md) | Two queues by turn order | `O(n)` | `O(n)` | [▶ animation](v1-two-queues-by-turn-order/animation/index.html) |
+| [v1-strike-out-the-next-opponent](v1-strike-out-the-next-opponent/README.md) | Strike out the next opponent | `O(n²)` | `O(n)` | [▶ animation](v1-strike-out-the-next-opponent/animation/index.html) |
+| [v2-two-queues-by-turn-order](v2-two-queues-by-turn-order/README.md) | Two queues by turn order | `O(n)` | `O(n)` | [▶ animation](v2-two-queues-by-turn-order/animation/index.html) |

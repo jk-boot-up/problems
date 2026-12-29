@@ -17,9 +17,10 @@ Return `true` if `num` is a perfect square, without using a built-in square root
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-on-the-root](v1-binary-search-on-the-root/README.md) | Binary search on the root | `O(log n)` | `O(1)` | [▶ animation](v1-binary-search-on-the-root/animation/index.html) |
+| [v1-subtract-odd-numbers](v1-subtract-odd-numbers/README.md) | Subtract odd numbers | `O(√n)` | `O(1)` | [▶ animation](v1-subtract-odd-numbers/animation/index.html) |
+| [v2-binary-search-on-the-root](v2-binary-search-on-the-root/README.md) | Binary search on the root | `O(log n)` | `O(1)` | [▶ animation](v2-binary-search-on-the-root/animation/index.html) |

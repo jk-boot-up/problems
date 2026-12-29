@@ -18,9 +18,10 @@ g = [1,2],   s = [1,2,3] → 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-and-two-pointers](v1-sort-and-two-pointers/README.md) | Sort and two pointers | `O(n log n + m log m)` | `O(1)` | [▶ animation](v1-sort-and-two-pointers/animation/index.html) |
+| [v1-smallest-fitting-cookie-by-search](v1-smallest-fitting-cookie-by-search/README.md) | Smallest fitting cookie by search | `O(n · m)` | `O(m)` | [▶ animation](v1-smallest-fitting-cookie-by-search/animation/index.html) |
+| [v2-sort-and-two-pointers](v2-sort-and-two-pointers/README.md) | Sort and two pointers | `O(n log n + m log m)` | `O(1)` | [▶ animation](v2-sort-and-two-pointers/animation/index.html) |

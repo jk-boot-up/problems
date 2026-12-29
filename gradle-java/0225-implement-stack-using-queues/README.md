@@ -16,9 +16,10 @@ push(1); push(2); top() → 2; pop() → 2; empty() → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-one-queue-with-rotation](v1-one-queue-with-rotation/README.md) | One queue with rotation | `O(n)` | `O(n)` | [▶ animation](v1-one-queue-with-rotation/animation/index.html) |
+| [v1-two-queues](v1-two-queues/README.md) | Two queues | `O(n)` | `O(n)` | [▶ animation](v1-two-queues/animation/index.html) |
+| [v2-one-queue-with-rotation](v2-one-queue-with-rotation/README.md) | One queue with rotation | `O(n)` | `O(n)` | [▶ animation](v2-one-queue-with-rotation/animation/index.html) |

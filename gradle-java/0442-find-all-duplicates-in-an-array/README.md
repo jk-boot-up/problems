@@ -16,9 +16,10 @@
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sign-marking-in-place](v1-sign-marking-in-place/README.md) | Sign marking in place | `O(n)` | `O(1)` | [▶ animation](v1-sign-marking-in-place/animation/index.html) |
+| [v1-hash-set](v1-hash-set/README.md) | Hash set | `O(n)` | `O(n)` | [▶ animation](v1-hash-set/animation/index.html) |
+| [v2-sign-marking-in-place](v2-sign-marking-in-place/README.md) | Sign marking in place | `O(n)` | `O(1)` | [▶ animation](v2-sign-marking-in-place/animation/index.html) |

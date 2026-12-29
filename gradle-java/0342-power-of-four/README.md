@@ -18,9 +18,10 @@ Return `true` if `n` is a power of four.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-single-bit-at-an-even-position](v1-single-bit-at-an-even-position/README.md) | Single bit at an even position | `O(1)` | `O(1)` | [▶ animation](v1-single-bit-at-an-even-position/animation/index.html) |
+| [v1-divide-by-four](v1-divide-by-four/README.md) | Divide by four | `O(log n)` | `O(1)` | [▶ animation](v1-divide-by-four/animation/index.html) |
+| [v2-single-bit-at-an-even-position](v2-single-bit-at-an-even-position/README.md) | Single bit at an even position | `O(1)` | `O(1)` | [▶ animation](v2-single-bit-at-an-even-position/animation/index.html) |

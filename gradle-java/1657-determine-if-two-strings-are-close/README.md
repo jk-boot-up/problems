@@ -17,9 +17,10 @@ existing letter into another existing letter and vice versa. Return `true` if `w
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-letter-set-sorted-counts](v1-letter-set-sorted-counts/README.md) | Letter set + sorted counts | `O(n)` | `O(1)` | [▶ animation](v1-letter-set-sorted-counts/animation/index.html) |
+| [v1-pair-up-the-counts](v1-pair-up-the-counts/README.md) | Pair up the counts | `O(n)` | `O(1)` | [▶ animation](v1-pair-up-the-counts/animation/index.html) |
+| [v2-letter-set-sorted-counts](v2-letter-set-sorted-counts/README.md) | Letter set + sorted counts | `O(n)` | `O(1)` | [▶ animation](v2-letter-set-sorted-counts/animation/index.html) |

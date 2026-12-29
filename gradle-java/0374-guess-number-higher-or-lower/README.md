@@ -17,9 +17,10 @@ n = 10, pick = 6 → 6,   n = 1, pick = 1 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-on-the-hint](v1-binary-search-on-the-hint/README.md) | Binary search on the hint | `O(log n)` | `O(1)` | [▶ animation](v1-binary-search-on-the-hint/animation/index.html) |
+| [v1-two-guesses-per-round](v1-two-guesses-per-round/README.md) | Two guesses per round | `O(log n)` | `O(1)` | [▶ animation](v1-two-guesses-per-round/animation/index.html) |
+| [v2-binary-search-on-the-hint](v2-binary-search-on-the-hint/README.md) | Binary search on the hint | `O(log n)` | `O(1)` | [▶ animation](v2-binary-search-on-the-hint/animation/index.html) |

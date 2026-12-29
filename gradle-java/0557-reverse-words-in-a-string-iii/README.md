@@ -16,9 +16,10 @@ Reverse the characters of every word in `s` while keeping the word order and the
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-reverse-each-word](v1-reverse-each-word/README.md) | Reverse each word | `O(n)` | `O(n)` | [▶ animation](v1-reverse-each-word/animation/index.html) |
+| [v1-split-and-join](v1-split-and-join/README.md) | Split and join | `O(n)` | `O(n)` | [▶ animation](v1-split-and-join/animation/index.html) |
+| [v2-reverse-each-word](v2-reverse-each-word/README.md) | Reverse each word | `O(n)` | `O(n)` | [▶ animation](v2-reverse-each-word/animation/index.html) |

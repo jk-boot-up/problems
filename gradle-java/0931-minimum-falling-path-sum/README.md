@@ -18,9 +18,10 @@ or diagonally left/right. Return the minimum sum of a falling path.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-row-by-row-dp](v1-row-by-row-dp/README.md) | Row-by-row DP | `O(n²)` | `O(n)` | [▶ animation](v1-row-by-row-dp/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(n · 3ⁿ)` | `O(n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-row-by-row-dp](v2-row-by-row-dp/README.md) | Row-by-row DP | `O(n²)` | `O(n)` | [▶ animation](v2-row-by-row-dp/animation/index.html) |

@@ -18,9 +18,10 @@ Return all values that appear **more than ⌊n/3⌋ times** in `nums`, in any or
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-candidate-voting](v1-two-candidate-voting/README.md) | Two-candidate voting | `O(n)` | `O(1)` | [▶ animation](v1-two-candidate-voting/animation/index.html) |
+| [v1-count-all-numbers](v1-count-all-numbers/README.md) | Count all numbers | `O(n)` | `O(n)` | [▶ animation](v1-count-all-numbers/animation/index.html) |
+| [v2-two-candidate-voting](v2-two-candidate-voting/README.md) | Two-candidate voting | `O(n)` | `O(1)` | [▶ animation](v2-two-candidate-voting/animation/index.html) |

@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-single-scan-with-flags/animation/index.html">v1 · Single scan with flags</a><a class="" href="../../v2-state-machine/animation/index.html">v2 · State machine</a></nav>
   </nav>
 </header>
 <main>
@@ -266,7 +266,7 @@ public class ValidNumber {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-single-scan-with-flags/animation/index.html">v1</a></td><td>Single scan with flags</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-state-machine/animation/index.html">v2</a></td><td>State machine</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Flags.</strong> Scan once with <code>digits</code>, <code>dot</code> and <code>exp</code> flags. A sign is allowed only at the start or right after <code>e</code>. A dot is allowed once and never after <code>e</code>. <code>e</code> needs digits before it and resets <code>digits</code> so that digits must follow. Anything else is invalid. Valid iff <code>digits</code> at the end.</p>
 <ul><li>Time: <strong>O(n)</strong> — one pass.</li><li>Space: <strong>O(1)</strong> — three flags.</li></ul></div>
   </section>

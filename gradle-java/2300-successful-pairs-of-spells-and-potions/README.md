@@ -16,9 +16,10 @@ spells = [5,1,3], potions = [1,2,3,4,5], success = 7 → [4,0,3]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-binary-search](v1-sort-binary-search/README.md) | Sort + binary search | `O((n + m) log m)` | `O(m)` | [▶ animation](v1-sort-binary-search/animation/index.html) |
+| [v1-test-all-pairs](v1-test-all-pairs/README.md) | Test all pairs | `O(n · m)` | `O(1)` | [▶ animation](v1-test-all-pairs/animation/index.html) |
+| [v2-sort-binary-search](v2-sort-binary-search/README.md) | Sort + binary search | `O((n + m) log m)` | `O(m)` | [▶ animation](v2-sort-binary-search/animation/index.html) |

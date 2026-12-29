@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-binary-search-for-the-boundary/animation/index.html">v1 · Binary search for the boundary</a><a class="" href="../../v2-jumps-by-powers-of-two/animation/index.html">v2 · Jumps by powers of two</a></nav>
   </nav>
 </header>
 <main>
@@ -261,7 +261,7 @@ public class FirstBadVersion {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-binary-search-for-the-boundary/animation/index.html">v1</a></td><td>Binary search for the boundary</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-jumps-by-powers-of-two/animation/index.html">v2</a></td><td>Jumps by powers of two</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Lower bound.</strong> Keep <code>lo..hi</code> containing the answer. Test the middle: if it is bad, the answer is at <code>mid</code> or to its left (<code>hi = mid</code>); otherwise it is to the right (<code>lo = mid + 1</code>). Compute <code>mid = lo + (hi - lo) / 2</code> so <code>lo + hi</code> cannot overflow.</p>
 <ul><li>Time: <strong>O(log n)</strong> — about 31 API calls at most.</li><li>Space: <strong>O(1)</strong>.</li></ul></div>
   </section>

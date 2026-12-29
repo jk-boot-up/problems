@@ -16,9 +16,10 @@
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-sorted-backtracking-with-used-flags](v1-sorted-backtracking-with-used-flags/README.md) | Sorted backtracking with used flags | `O(n · n!)` | `O(n)` | [▶ animation](v1-sorted-backtracking-with-used-flags/animation/index.html) |
+| [v2-next-permutation](v2-next-permutation/README.md) | Next permutation | `O(n · r)` | `O(1)` | [▶ animation](v2-next-permutation/animation/index.html) |

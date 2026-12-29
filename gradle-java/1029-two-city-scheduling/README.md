@@ -17,9 +17,10 @@ each city. Return the minimum total cost.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-by-cost-difference](v1-sort-by-cost-difference/README.md) | Sort by cost difference | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-by-cost-difference/animation/index.html) |
+| [v1-table-by-people-in-the-first-city](v1-table-by-people-in-the-first-city/README.md) | Table by people in the first city | `O(n²)` | `O(n)` | [▶ animation](v1-table-by-people-in-the-first-city/animation/index.html) |
+| [v2-sort-by-cost-difference](v2-sort-by-cost-difference/README.md) | Sort by cost difference | `O(n log n)` | `O(n)` | [▶ animation](v2-sort-by-cost-difference/animation/index.html) |

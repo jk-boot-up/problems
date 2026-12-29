@@ -18,9 +18,10 @@ invalid: "abc", "1a", "1e", "e3", "99e2.5", "--6", "-+3", "95a54e53", "."
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-single-scan-with-flags](v1-single-scan-with-flags/README.md) | Single scan with flags | `O(n)` | `O(1)` | [▶ animation](v1-single-scan-with-flags/animation/index.html) |
+| [v2-state-machine](v2-state-machine/README.md) | State machine | `O(n)` | `O(1)` | [▶ animation](v2-state-machine/animation/index.html) |

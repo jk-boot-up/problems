@@ -16,9 +16,10 @@ candies = [2,3,5,1,3], extraCandies = 3 → [true,true,true,false,true]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-compare-with-the-maximum](v1-compare-with-the-maximum/README.md) | Compare with the maximum | `O(n)` | `O(1)` | [▶ animation](v1-compare-with-the-maximum/animation/index.html) |
+| [v1-compare-with-every-other-kid](v1-compare-with-every-other-kid/README.md) | Compare with every other kid | `O(n²)` | `O(1)` | [▶ animation](v1-compare-with-every-other-kid/animation/index.html) |
+| [v2-compare-with-the-maximum](v2-compare-with-the-maximum/README.md) | Compare with the maximum | `O(n)` | `O(1)` | [▶ animation](v2-compare-with-the-maximum/animation/index.html) |

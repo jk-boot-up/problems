@@ -18,9 +18,10 @@ An **ugly number** is a positive integer whose only prime factors are 2, 3 and 5
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-divide-out-2-3-and-5](v1-divide-out-2-3-and-5/README.md) | Divide out 2, 3 and 5 | `O(log n)` | `O(1)` | [▶ animation](v1-divide-out-2-3-and-5/animation/index.html) |
+| [v1-find-all-prime-factors](v1-find-all-prime-factors/README.md) | Find all prime factors | `O(√n)` | `O(1)` | [▶ animation](v1-find-all-prime-factors/animation/index.html) |
+| [v2-divide-out-2-3-and-5](v2-divide-out-2-3-and-5/README.md) | Divide out 2, 3 and 5 | `O(log n)` | `O(1)` | [▶ animation](v2-divide-out-2-3-and-5/animation/index.html) |

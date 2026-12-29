@@ -17,9 +17,10 @@ ping(1) → 1, ping(100) → 2, ping(3001) → 3, ping(3002) → 3
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sliding-queue](v1-sliding-queue/README.md) | Sliding queue | `O(1)` | `O(W)` | [▶ animation](v1-sliding-queue/animation/index.html) |
+| [v1-list-and-binary-search](v1-list-and-binary-search/README.md) | List and binary search | `O(log n)` | `O(n)` | [▶ animation](v1-list-and-binary-search/animation/index.html) |
+| [v2-sliding-queue](v2-sliding-queue/README.md) | Sliding queue | `O(1)` | `O(W)` | [▶ animation](v2-sliding-queue/animation/index.html) |

@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-exponential-subtraction/animation/index.html">v1 · Exponential subtraction</a><a class="" href="../../v2-long-division-in-base-2/animation/index.html">v2 · Long division in base 2</a></nav>
   </nav>
 </header>
 <main>
@@ -260,7 +260,7 @@ public class DivideTwoIntegers {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-exponential-subtraction/animation/index.html">v1</a></td><td>Exponential subtraction</td><td><code>O(log² n)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-long-division-in-base-2/animation/index.html">v2</a></td><td>Long division in base 2</td><td><code>O(log n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Doubling.</strong> Work with negative numbers (they have the larger range). Repeatedly find the largest <code>divisor &lt;&lt; k</code> that still fits in the remaining dividend, subtract it and add <code>1 &lt;&lt; k</code> to the quotient. Handle the single overflow case <code>MIN / -1</code> first.</p>
 <ul><li>Time: <strong>O(log² n)</strong> — at most 31 outer rounds, each doubling up to 31 times.</li><li>Space: <strong>O(1)</strong> — a few ints.</li></ul></div>
   </section>

@@ -17,9 +17,10 @@ n = 3 → 5,   n = 1 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-linear-recurrence](v1-linear-recurrence/README.md) | Linear recurrence | `O(n)` | `O(n)` | [▶ animation](v1-linear-recurrence/animation/index.html) |
+| [v1-full-and-partial-boards](v1-full-and-partial-boards/README.md) | Full and partial boards | `O(n)` | `O(n)` | [▶ animation](v1-full-and-partial-boards/animation/index.html) |
+| [v2-linear-recurrence](v2-linear-recurrence/README.md) | Linear recurrence | `O(n)` | `O(n)` | [▶ animation](v2-linear-recurrence/animation/index.html) |

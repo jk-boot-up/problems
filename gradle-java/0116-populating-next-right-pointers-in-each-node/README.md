@@ -17,9 +17,10 @@ or `null` at the end of a level. Use O(1) extra space.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-use-the-level-above](v1-use-the-level-above/README.md) | Use the level above | `O(n)` | `O(1)` | [▶ animation](v1-use-the-level-above/animation/index.html) |
+| [v1-queue-by-levels](v1-queue-by-levels/README.md) | Queue by levels | `O(n)` | `O(n)` | [▶ animation](v1-queue-by-levels/animation/index.html) |
+| [v2-use-the-level-above](v2-use-the-level-above/README.md) | Use the level above | `O(n)` | `O(1)` | [▶ animation](v2-use-the-level-above/animation/index.html) |

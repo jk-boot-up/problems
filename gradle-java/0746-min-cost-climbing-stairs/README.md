@@ -17,9 +17,11 @@ to reach the top (just past the last stair).
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-rolling-values](v1-two-rolling-values/README.md) | Two rolling values | `O(n)` | `O(1)` | [▶ animation](v1-two-rolling-values/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-table](v2-table/README.md) | Table | `O(n)` | `O(n)` | [▶ animation](v2-table/animation/index.html) |
+| [v3-two-rolling-values](v3-two-rolling-values/README.md) | Two rolling values | `O(n)` | `O(1)` | [▶ animation](v3-two-rolling-values/animation/index.html) |

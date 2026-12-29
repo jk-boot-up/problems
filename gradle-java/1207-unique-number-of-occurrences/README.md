@@ -16,9 +16,10 @@ Return `true` if the number of occurrences of each value in `arr` is unique.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-counts-set-of-counts](v1-counts-set-of-counts/README.md) | Counts + set of counts | `O(n)` | `O(n)` | [▶ animation](v1-counts-set-of-counts/animation/index.html) |
+| [v1-sort-twice](v1-sort-twice/README.md) | Sort twice | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-twice/animation/index.html) |
+| [v2-counts-set-of-counts](v2-counts-set-of-counts/README.md) | Counts + set of counts | `O(n)` | `O(n)` | [▶ animation](v2-counts-set-of-counts/animation/index.html) |

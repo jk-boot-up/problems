@@ -17,9 +17,10 @@ Return `ans` of length `2n` with `ans[i] = ans[i + n] = nums[i]`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-write-both-copies](v1-write-both-copies/README.md) | Write both copies | `O(n)` | `O(n)` | [▶ animation](v1-write-both-copies/animation/index.html) |
+| [v2-copy-whole-blocks](v2-copy-whole-blocks/README.md) | Copy whole blocks | `O(n)` | `O(n)` | [▶ animation](v2-copy-whole-blocks/animation/index.html) |

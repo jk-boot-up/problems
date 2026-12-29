@@ -19,9 +19,10 @@ order, without reversing the input lists.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-two-stacks](v1-two-stacks/README.md) | Two stacks | `O(m + n)` | `O(m + n)` | [▶ animation](v1-two-stacks/animation/index.html) |
+| [v2-reverse-the-lists](v2-reverse-the-lists/README.md) | Reverse the lists | `O(m + n)` | `O(1)` | [▶ animation](v2-reverse-the-lists/animation/index.html) |

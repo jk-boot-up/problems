@@ -17,9 +17,11 @@ nums = [1], target = 1          → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-subset-count-dp](v1-subset-count-dp/README.md) | Subset-count DP | `O(n · S)` | `O(S)` | [▶ animation](v1-subset-count-dp/animation/index.html) |
+| [v1-try-both-signs](v1-try-both-signs/README.md) | Try both signs | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-try-both-signs/animation/index.html) |
+| [v2-map-of-reachable-sums](v2-map-of-reachable-sums/README.md) | Map of reachable sums | `O(n · S)` | `O(S)` | [▶ animation](v2-map-of-reachable-sums/animation/index.html) |
+| [v3-subset-count-dp](v3-subset-count-dp/README.md) | Subset-count DP | `O(n · S)` | `O(S)` | [▶ animation](v3-subset-count-dp/animation/index.html) |

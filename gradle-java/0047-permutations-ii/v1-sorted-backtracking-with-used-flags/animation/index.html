@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-sorted-backtracking-with-used-flags/animation/index.html">v1 · Sorted backtracking with used flags</a><a class="" href="../../v2-next-permutation/animation/index.html">v2 · Next permutation</a></nav>
   </nav>
 </header>
 <main>
@@ -266,7 +266,7 @@ public class PermutationsII {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-sorted-backtracking-with-used-flags/animation/index.html">v1</a></td><td>Sorted backtracking with used flags</td><td><code>O(n · n!)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-next-permutation/animation/index.html">v2</a></td><td>Next permutation</td><td><code>O(n · r)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Order equal values.</strong> Sort. Skip <code>nums[i]</code> if it is used, or if <code>nums[i] == nums[i-1]</code> and <code>nums[i-1]</code> is <strong>not</strong> used: that forces equal values to be placed left to right, so each distinct arrangement appears once.</p>
 <ul><li>Time: <strong>O(n · n!)</strong> — at most n! permutations, each copied in O(n).</li><li>Space: <strong>O(n)</strong> — flags and recursion.</li></ul></div>
   </section>

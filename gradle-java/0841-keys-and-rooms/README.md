@@ -17,9 +17,10 @@ There are `n` locked rooms except room 0. `rooms[i]` lists the keys found in roo
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-from-room-0](v1-dfs-from-room-0/README.md) | DFS from room 0 | `O(n + k)` | `O(n)` | [▶ animation](v1-dfs-from-room-0/animation/index.html) |
+| [v1-open-doors-until-nothing-changes](v1-open-doors-until-nothing-changes/README.md) | Open doors until nothing changes | `O(n · (n + k))` | `O(n)` | [▶ animation](v1-open-doors-until-nothing-changes/animation/index.html) |
+| [v2-dfs-from-room-0](v2-dfs-from-room-0/README.md) | DFS from room 0 | `O(n + k)` | `O(n)` | [▶ animation](v2-dfs-from-room-0/animation/index.html) |

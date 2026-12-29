@@ -17,9 +17,10 @@ hand = [1,2,3,4,5], groupSize = 4          → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-counts](v1-sort-counts/README.md) | Sort + counts | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-counts/animation/index.html) |
+| [v1-take-the-smallest-card-from-a-heap](v1-take-the-smallest-card-from-a-heap/README.md) | Take the smallest card from a heap | `O(n²)` | `O(n)` | [▶ animation](v1-take-the-smallest-card-from-a-heap/animation/index.html) |
+| [v2-sort-counts](v2-sort-counts/README.md) | Sort + counts | `O(n log n)` | `O(n)` | [▶ animation](v2-sort-counts/animation/index.html) |

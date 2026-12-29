@@ -16,9 +16,10 @@ root = [4,2,7,1,3], val = 2 → [2,1,3],   val = 5 → null
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-iterative-descent](v1-iterative-descent/README.md) | Iterative descent | `O(h)` | `O(1)` | [▶ animation](v1-iterative-descent/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(h)` | `O(h)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-iterative-descent](v2-iterative-descent/README.md) | Iterative descent | `O(h)` | `O(1)` | [▶ animation](v2-iterative-descent/animation/index.html) |

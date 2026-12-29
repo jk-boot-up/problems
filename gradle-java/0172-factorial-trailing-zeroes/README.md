@@ -18,9 +18,10 @@ Return the number of trailing zeroes in `n!`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-count-factors-of-five](v1-count-factors-of-five/README.md) | Count factors of five | `O(log n)` | `O(1)` | [▶ animation](v1-count-factors-of-five/animation/index.html) |
+| [v1-count-the-fives-of-each-number](v1-count-the-fives-of-each-number/README.md) | Count the fives of each number | `O(n)` | `O(1)` | [▶ animation](v1-count-the-fives-of-each-number/animation/index.html) |
+| [v2-count-factors-of-five](v2-count-factors-of-five/README.md) | Count factors of five | `O(log n)` | `O(1)` | [▶ animation](v2-count-factors-of-five/animation/index.html) |

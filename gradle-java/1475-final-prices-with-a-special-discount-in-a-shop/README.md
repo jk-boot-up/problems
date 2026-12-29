@@ -19,9 +19,10 @@ Return the final prices.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-next-smaller-or-equal-with-a-stack](v1-next-smaller-or-equal-with-a-stack/README.md) | Next smaller-or-equal with a stack | `O(n)` | `O(n)` | [▶ animation](v1-next-smaller-or-equal-with-a-stack/animation/index.html) |
+| [v1-look-ahead-for-each-price](v1-look-ahead-for-each-price/README.md) | Look ahead for each price | `O(n²)` | `O(1)` | [▶ animation](v1-look-ahead-for-each-price/animation/index.html) |
+| [v2-next-smaller-or-equal-with-a-stack](v2-next-smaller-or-equal-with-a-stack/README.md) | Next smaller-or-equal with a stack | `O(n)` | `O(n)` | [▶ animation](v2-next-smaller-or-equal-with-a-stack/animation/index.html) |

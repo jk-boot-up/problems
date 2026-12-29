@@ -16,9 +16,10 @@ root = [5,3,6,2,4,null,7], k = 9 → true,   k = 28 → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-with-a-seen-set](v1-dfs-with-a-seen-set/README.md) | DFS with a seen set | `O(n)` | `O(n)` | [▶ animation](v1-dfs-with-a-seen-set/animation/index.html) |
+| [v1-search-the-partner-in-the-tree](v1-search-the-partner-in-the-tree/README.md) | Search the partner in the tree | `O(n · h)` | `O(h)` | [▶ animation](v1-search-the-partner-in-the-tree/animation/index.html) |
+| [v2-dfs-with-a-seen-set](v2-dfs-with-a-seen-set/README.md) | DFS with a seen set | `O(n)` | `O(n)` | [▶ animation](v2-dfs-with-a-seen-set/animation/index.html) |

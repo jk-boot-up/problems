@@ -17,9 +17,10 @@ Return all root-to-leaf paths of a binary tree, in any order, written as `"a->b-
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-carrying-the-path](v1-dfs-carrying-the-path/README.md) | DFS carrying the path | `O(n · h)` | `O(h)` | [▶ animation](v1-dfs-carrying-the-path/animation/index.html) |
+| [v1-stack-with-texts](v1-stack-with-texts/README.md) | Stack with texts | `O(n · h)` | `O(n · h)` | [▶ animation](v1-stack-with-texts/animation/index.html) |
+| [v2-dfs-carrying-the-path](v2-dfs-carrying-the-path/README.md) | DFS carrying the path | `O(n · h)` | `O(h)` | [▶ animation](v2-dfs-carrying-the-path/animation/index.html) |

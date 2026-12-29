@@ -18,9 +18,10 @@ fewest moves so that every node has exactly one coin.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-post-order-surplus](v1-post-order-surplus/README.md) | Post-order surplus | `O(n)` | `O(h)` | [▶ animation](v1-post-order-surplus/animation/index.html) |
+| [v1-compute-each-subtree-again](v1-compute-each-subtree-again/README.md) | Compute each subtree again | `O(n · h)` | `O(h)` | [▶ animation](v1-compute-each-subtree-again/animation/index.html) |
+| [v2-post-order-surplus](v2-post-order-surplus/README.md) | Post-order surplus | `O(n)` | `O(h)` | [▶ animation](v2-post-order-surplus/animation/index.html) |

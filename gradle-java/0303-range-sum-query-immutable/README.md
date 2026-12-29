@@ -20,9 +20,10 @@ sumRange(0,2) → 1, sumRange(2,5) → -1, sumRange(0,5) → -3
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-prefix-sums](v1-prefix-sums/README.md) | Prefix sums | `O(1)` | `O(n)` | [▶ animation](v1-prefix-sums/animation/index.html) |
+| [v1-add-for-each-question](v1-add-for-each-question/README.md) | Add for each question | `O(n)` | `O(1)` | [▶ animation](v1-add-for-each-question/animation/index.html) |
+| [v2-prefix-sums](v2-prefix-sums/README.md) | Prefix sums | `O(1)` | `O(n)` | [▶ animation](v2-prefix-sums/animation/index.html) |

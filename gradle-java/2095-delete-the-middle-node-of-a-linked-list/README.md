@@ -16,9 +16,10 @@ Delete the middle node (index `⌊n/2⌋`, 0-based) of a linked list and return 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-slow-and-fast-pointers](v1-slow-and-fast-pointers/README.md) | Slow and fast pointers | `O(n)` | `O(1)` | [▶ animation](v1-slow-and-fast-pointers/animation/index.html) |
+| [v1-count-first](v1-count-first/README.md) | Count first | `O(n)` | `O(1)` | [▶ animation](v1-count-first/animation/index.html) |
+| [v2-slow-and-fast-pointers](v2-slow-and-fast-pointers/README.md) | Slow and fast pointers | `O(n)` | `O(1)` | [▶ animation](v2-slow-and-fast-pointers/animation/index.html) |

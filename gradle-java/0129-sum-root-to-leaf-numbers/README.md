@@ -24,9 +24,10 @@ Output: 1026   (495 + 491 + 40)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-carrying-the-number](v1-dfs-carrying-the-number/README.md) | DFS carrying the number | `O(n)` | `O(h)` | [▶ animation](v1-dfs-carrying-the-number/animation/index.html) |
+| [v1-collect-all-numbers-as-text](v1-collect-all-numbers-as-text/README.md) | Collect all numbers as text | `O(n · h)` | `O(n · h)` | [▶ animation](v1-collect-all-numbers-as-text/animation/index.html) |
+| [v2-dfs-carrying-the-number](v2-dfs-carrying-the-number/README.md) | DFS carrying the number | `O(n)` | `O(h)` | [▶ animation](v2-dfs-carrying-the-number/animation/index.html) |

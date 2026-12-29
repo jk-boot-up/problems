@@ -20,9 +20,10 @@ n = 1, first bad = 1 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-binary-search-for-the-boundary](v1-binary-search-for-the-boundary/README.md) | Binary search for the boundary | `O(log n)` | `O(1)` | [▶ animation](v1-binary-search-for-the-boundary/animation/index.html) |
+| [v2-jumps-by-powers-of-two](v2-jumps-by-powers-of-two/README.md) | Jumps by powers of two | `O(log n)` | `O(1)` | [▶ animation](v2-jumps-by-powers-of-two/animation/index.html) |

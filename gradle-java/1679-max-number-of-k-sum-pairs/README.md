@@ -17,9 +17,11 @@ nums = [3,1,3,4,3], k = 6 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-map-of-waiting-numbers](v1-hash-map-of-waiting-numbers/README.md) | Hash map of waiting numbers | `O(n)` | `O(n)` | [▶ animation](v1-hash-map-of-waiting-numbers/animation/index.html) |
+| [v1-search-a-partner-each-time](v1-search-a-partner-each-time/README.md) | Search a partner each time | `O(n²)` | `O(n)` | [▶ animation](v1-search-a-partner-each-time/animation/index.html) |
+| [v2-sort-and-close-in](v2-sort-and-close-in/README.md) | Sort and close in | `O(n log n)` | `O(1)` | [▶ animation](v2-sort-and-close-in/animation/index.html) |
+| [v3-hash-map-of-waiting-numbers](v3-hash-map-of-waiting-numbers/README.md) | Hash map of waiting numbers | `O(n)` | `O(n)` | [▶ animation](v3-hash-map-of-waiting-numbers/animation/index.html) |

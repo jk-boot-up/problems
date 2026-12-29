@@ -16,9 +16,10 @@ Return `a + b` without using the `+` or `-` operators.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-xor-and-carry](v1-xor-and-carry/README.md) | XOR and carry | `O(1)` | `O(1)` | [▶ animation](v1-xor-and-carry/animation/index.html) |
+| [v1-add-bit-by-bit](v1-add-bit-by-bit/README.md) | Add bit by bit | `O(1)` | `O(1)` | [▶ animation](v1-add-bit-by-bit/animation/index.html) |
+| [v2-xor-and-carry](v2-xor-and-carry/README.md) | XOR and carry | `O(1)` | `O(1)` | [▶ animation](v2-xor-and-carry/animation/index.html) |

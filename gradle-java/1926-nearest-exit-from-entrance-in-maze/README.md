@@ -18,9 +18,10 @@ maze = [["+","+","+"],[".",".","."],["+","+","+"]], entrance = [1,0]            
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bfs-from-the-entrance](v1-bfs-from-the-entrance/README.md) | BFS from the entrance | `O(m·n)` | `O(m·n)` | [▶ animation](v1-bfs-from-the-entrance/animation/index.html) |
+| [v1-search-from-all-exits](v1-search-from-all-exits/README.md) | Search from all exits | `O(m · n)` | `O(m · n)` | [▶ animation](v1-search-from-all-exits/animation/index.html) |
+| [v2-bfs-from-the-entrance](v2-bfs-from-the-entrance/README.md) | BFS from the entrance | `O(m·n)` | `O(m·n)` | [▶ animation](v2-bfs-from-the-entrance/animation/index.html) |

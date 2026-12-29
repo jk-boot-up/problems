@@ -18,9 +18,10 @@ Output: 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bfs-over-gene-strings](v1-bfs-over-gene-strings/README.md) | BFS over gene strings | `O(B·L·4)` | `O(B)` | [▶ animation](v1-bfs-over-gene-strings/animation/index.html) |
+| [v1-try-all-ways](v1-try-all-ways/README.md) | Try all ways | `O(B! · L)` | `O(B)` | [▶ animation](v1-try-all-ways/animation/index.html) |
+| [v2-bfs-over-gene-strings](v2-bfs-over-gene-strings/README.md) | BFS over gene strings | `O(B·L·4)` | `O(B)` | [▶ animation](v2-bfs-over-gene-strings/animation/index.html) |

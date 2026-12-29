@@ -17,9 +17,10 @@ nums1 = [1,2,3], nums2 = [2,4,6] → [[1,3],[4,6]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-hash-sets](v1-two-hash-sets/README.md) | Two hash sets | `O(m + n)` | `O(m + n)` | [▶ animation](v1-two-hash-sets/animation/index.html) |
+| [v1-search-in-the-other-array](v1-search-in-the-other-array/README.md) | Search in the other array | `O(m · n + m² + n²)` | `O(m + n)` | [▶ animation](v1-search-in-the-other-array/animation/index.html) |
+| [v2-two-hash-sets](v2-two-hash-sets/README.md) | Two hash sets | `O(m + n)` | `O(m + n)` | [▶ animation](v2-two-hash-sets/animation/index.html) |

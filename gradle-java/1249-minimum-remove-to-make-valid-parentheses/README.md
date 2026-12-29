@@ -18,9 +18,10 @@ Remove the minimum number of parentheses from `s` (letters stay) so that the res
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-stack-of-open-indices](v1-stack-of-open-indices/README.md) | Stack of open indices | `O(n)` | `O(n)` | [▶ animation](v1-stack-of-open-indices/animation/index.html) |
+| [v2-two-passes-with-counters](v2-two-passes-with-counters/README.md) | Two passes with counters | `O(n)` | `O(n)` | [▶ animation](v2-two-passes-with-counters/animation/index.html) |
