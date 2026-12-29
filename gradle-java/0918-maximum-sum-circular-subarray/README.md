@@ -24,9 +24,10 @@ Output: -2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-max-and-min-kadane](v1-max-and-min-kadane/README.md) | Max and min Kadane | `O(n)` | `O(1)` | [▶ animation](v1-max-and-min-kadane/animation/index.html) |
+| [v1-all-starts-and-lengths](v1-all-starts-and-lengths/README.md) | All starts and lengths | `O(n²)` | `O(1)` | [▶ animation](v1-all-starts-and-lengths/animation/index.html) |
+| [v2-max-and-min-kadane](v2-max-and-min-kadane/README.md) | Max and min Kadane | `O(n)` | `O(1)` | [▶ animation](v2-max-and-min-kadane/animation/index.html) |

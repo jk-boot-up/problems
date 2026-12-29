@@ -31,9 +31,10 @@ Output: 0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-daily-gains](v1-greedy-daily-gains/README.md) | Greedy daily gains | `O(n)` | `O(1)` | [▶ animation](v1-greedy-daily-gains/animation/index.html) |
+| [v1-with-and-without-a-share](v1-with-and-without-a-share/README.md) | With and without a share | `O(n)` | `O(1)` | [▶ animation](v1-with-and-without-a-share/animation/index.html) |
+| [v2-greedy-daily-gains](v2-greedy-daily-gains/README.md) | Greedy daily gains | `O(n)` | `O(1)` | [▶ animation](v2-greedy-daily-gains/animation/index.html) |

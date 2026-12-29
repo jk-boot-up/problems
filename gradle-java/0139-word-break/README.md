@@ -18,9 +18,10 @@ s = "catsandog", wordDict = ["cats","dog","sand","and","cat"] → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-over-prefixes](v1-dp-over-prefixes/README.md) | DP over prefixes | `O(n · L²)` | `O(n + D)` | [▶ animation](v1-dp-over-prefixes/animation/index.html) |
+| [v1-search-over-positions](v1-search-over-positions/README.md) | Search over positions | `O(n · W)` | `O(n)` | [▶ animation](v1-search-over-positions/animation/index.html) |
+| [v2-dp-over-prefixes](v2-dp-over-prefixes/README.md) | DP over prefixes | `O(n · L²)` | `O(n + D)` | [▶ animation](v2-dp-over-prefixes/animation/index.html) |

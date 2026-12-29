@@ -24,9 +24,10 @@ Output: ""
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-vertical-scan](v1-vertical-scan/README.md) | Vertical scan | `O(S)` | `O(1)` | [▶ animation](v1-vertical-scan/animation/index.html) |
+| [v1-compare-the-two-extremes](v1-compare-the-two-extremes/README.md) | Compare the two extremes | `O(L · n log n)` | `O(n)` | [▶ animation](v1-compare-the-two-extremes/animation/index.html) |
+| [v2-vertical-scan](v2-vertical-scan/README.md) | Vertical scan | `O(S)` | `O(1)` | [▶ animation](v2-vertical-scan/animation/index.html) |

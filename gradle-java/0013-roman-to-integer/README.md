@@ -25,9 +25,10 @@ Output: 1994   (M + CM + XC + IV)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-look-one-ahead](v1-look-one-ahead/README.md) | Look one ahead | `O(n)` | `O(1)` | [▶ animation](v1-look-one-ahead/animation/index.html) |
+| [v1-add-everything-then-correct](v1-add-everything-then-correct/README.md) | Add everything, then correct | `O(n)` | `O(1)` | [▶ animation](v1-add-everything-then-correct/animation/index.html) |
+| [v2-look-one-ahead](v2-look-one-ahead/README.md) | Look one ahead | `O(n)` | `O(1)` | [▶ animation](v2-look-one-ahead/animation/index.html) |

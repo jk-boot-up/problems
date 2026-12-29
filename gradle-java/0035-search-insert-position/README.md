@@ -17,9 +17,10 @@ nums = [1,3,5,6]:  target 5 → 2,  target 2 → 1,  target 7 → 4
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-lower-bound-binary-search](v1-lower-bound-binary-search/README.md) | Lower-bound binary search | `O(log n)` | `O(1)` | [▶ animation](v1-lower-bound-binary-search/animation/index.html) |
+| [v1-linear-search](v1-linear-search/README.md) | Linear search | `O(n)` | `O(1)` | [▶ animation](v1-linear-search/animation/index.html) |
+| [v2-lower-bound-binary-search](v2-lower-bound-binary-search/README.md) | Lower-bound binary search | `O(log n)` | `O(1)` | [▶ animation](v2-lower-bound-binary-search/animation/index.html) |

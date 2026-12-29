@@ -17,9 +17,10 @@ nums = [2,2,2,2,2], target = 8      → [[2,2,2,2]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-two-loops-two-pointers](v1-sort-two-loops-two-pointers/README.md) | Sort + two loops + two pointers | `O(n³)` | `O(log n)` | [▶ animation](v1-sort-two-loops-two-pointers/animation/index.html) |
+| [v1-four-loops-and-a-set](v1-four-loops-and-a-set/README.md) | Four loops and a set | `O(n⁴)` | `O(n + r)` | [▶ animation](v1-four-loops-and-a-set/animation/index.html) |
+| [v2-sort-two-loops-two-pointers](v2-sort-two-loops-two-pointers/README.md) | Sort + two loops + two pointers | `O(n³)` | `O(log n)` | [▶ animation](v2-sort-two-loops-two-pointers/animation/index.html) |

@@ -19,9 +19,10 @@ bottom-right moving in any of the 8 directions through open cells, or `-1`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-8-direction-bfs](v1-8-direction-bfs/README.md) | 8-direction BFS | `O(n²)` | `O(n²)` | [▶ animation](v1-8-direction-bfs/animation/index.html) |
+| [v2-prefer-cells-near-the-goal](v2-prefer-cells-near-the-goal/README.md) | Prefer cells near the goal | `O(n² log n)` | `O(n²)` | [▶ animation](v2-prefer-cells-near-the-goal/animation/index.html) |

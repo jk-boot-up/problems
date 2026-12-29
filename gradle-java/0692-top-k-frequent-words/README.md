@@ -17,9 +17,10 @@ Return the `k` most frequent words, sorted by frequency (highest first); equal f
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-counting-bounded-heap](v1-counting-bounded-heap/README.md) | Counting + bounded heap | `O(n log k)` | `O(n)` | [▶ animation](v1-counting-bounded-heap/animation/index.html) |
+| [v1-sort-all-words](v1-sort-all-words/README.md) | Sort all words | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-all-words/animation/index.html) |
+| [v2-counting-bounded-heap](v2-counting-bounded-heap/README.md) | Counting + bounded heap | `O(n log k)` | `O(n)` | [▶ animation](v2-counting-bounded-heap/animation/index.html) |

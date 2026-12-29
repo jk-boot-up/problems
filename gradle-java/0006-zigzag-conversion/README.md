@@ -30,9 +30,10 @@ Output: "A"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-row-simulation](v1-row-simulation/README.md) | Row simulation | `O(n)` | `O(n)` | [▶ animation](v1-row-simulation/animation/index.html) |
+| [v1-fill-a-real-grid](v1-fill-a-real-grid/README.md) | Fill a real grid | `O(n · r)` | `O(n · r)` | [▶ animation](v1-fill-a-real-grid/animation/index.html) |
+| [v2-row-simulation](v2-row-simulation/README.md) | Row simulation | `O(n)` | `O(n)` | [▶ animation](v2-row-simulation/animation/index.html) |

@@ -17,9 +17,10 @@ or `-1`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-total-minus-running-left-sum](v1-total-minus-running-left-sum/README.md) | Total minus running left sum | `O(n)` | `O(1)` | [▶ animation](v1-total-minus-running-left-sum/animation/index.html) |
+| [v1-sum-both-sides-each-time](v1-sum-both-sides-each-time/README.md) | Sum both sides each time | `O(n²)` | `O(1)` | [▶ animation](v1-sum-both-sides-each-time/animation/index.html) |
+| [v2-total-minus-running-left-sum](v2-total-minus-running-left-sum/README.md) | Total minus running left sum | `O(n)` | `O(1)` | [▶ animation](v2-total-minus-running-left-sum/animation/index.html) |

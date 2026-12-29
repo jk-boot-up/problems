@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-8-direction-bfs/animation/index.html">v1 · 8-direction BFS</a><a class="" href="../../v2-prefer-cells-near-the-goal/animation/index.html">v2 · Prefer cells near the goal</a></nav>
   </nav>
 </header>
 <main>
@@ -266,7 +266,7 @@ public class ShortestPathBinaryMatrix {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-8-direction-bfs/animation/index.html">v1</a></td><td>8-direction BFS</td><td><code>O(n²)</code></td><td><code>O(n²)</code></td></tr><tr class=""><td><a href="../../v2-prefer-cells-near-the-goal/animation/index.html">v2</a></td><td>Prefer cells near the goal</td><td><code>O(n² log n)</code></td><td><code>O(n²)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>BFS.</strong> Every move costs the same, so breadth-first search finds the shortest path. Start from <code>(0,0)</code> with length 1 (if it is open), mark cells when they are queued, and explore all 8 neighbours. The length when <code>(n-1, n-1)</code> is dequeued is the answer.</p>
 <ul><li>Time: <strong>O(n²)</strong> — each cell once, 8 neighbours.</li><li>Space: <strong>O(n²)</strong> — the queue and marks.</li></ul></div>
   </section>

@@ -23,9 +23,10 @@ Output: false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-recursive-comparison](v1-recursive-comparison/README.md) | Recursive comparison | `O(n)` | `O(h)` | [▶ animation](v1-recursive-comparison/animation/index.html) |
+| [v1-queue-of-pairs](v1-queue-of-pairs/README.md) | Queue of pairs | `O(n)` | `O(w)` | [▶ animation](v1-queue-of-pairs/animation/index.html) |
+| [v2-recursive-comparison](v2-recursive-comparison/README.md) | Recursive comparison | `O(n)` | `O(h)` | [▶ animation](v2-recursive-comparison/animation/index.html) |

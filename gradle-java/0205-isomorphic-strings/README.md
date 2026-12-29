@@ -30,9 +30,10 @@ Output: true
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-way-mapping](v1-two-way-mapping/README.md) | Two-way mapping | `O(n)` | `O(1)` | [▶ animation](v1-two-way-mapping/animation/index.html) |
+| [v1-compare-first-positions](v1-compare-first-positions/README.md) | Compare first positions | `O(n · a)` | `O(1)` | [▶ animation](v1-compare-first-positions/animation/index.html) |
+| [v2-two-way-mapping](v2-two-way-mapping/README.md) | Two-way mapping | `O(n)` | `O(1)` | [▶ animation](v2-two-way-mapping/animation/index.html) |

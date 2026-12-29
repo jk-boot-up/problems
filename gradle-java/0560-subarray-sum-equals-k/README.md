@@ -16,9 +16,10 @@ nums = [1,1,1], k = 2 → 2,   nums = [1,2,3], k = 3 → 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-prefix-sums-hash-map](v1-prefix-sums-hash-map/README.md) | Prefix sums + hash map | `O(n)` | `O(n)` | [▶ animation](v1-prefix-sums-hash-map/animation/index.html) |
+| [v1-extend-every-start](v1-extend-every-start/README.md) | Extend every start | `O(n²)` | `O(1)` | [▶ animation](v1-extend-every-start/animation/index.html) |
+| [v2-prefix-sums-hash-map](v2-prefix-sums-hash-map/README.md) | Prefix sums + hash map | `O(n)` | `O(n)` | [▶ animation](v2-prefix-sums-hash-map/animation/index.html) |

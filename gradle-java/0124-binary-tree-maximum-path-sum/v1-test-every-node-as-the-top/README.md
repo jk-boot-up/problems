@@ -1,0 +1,64 @@
+# 124. Binary Tree Maximum Path Sum — v1: Test every node as the top
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Binary Tree General &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
+
+## Problem
+
+A **path** is a sequence of nodes connected by edges, each node used at most once; it need not pass through the root. Return the
+maximum sum of node values over all non-empty paths.
+
+**Example 1**
+```
+Input:  [1,2,3]
+Output: 6   (2 → 1 → 3)
+```
+
+**Example 2**
+```
+Input:  [-10,9,20,null,null,15,7]
+Output: 42   (15 → 20 → 7)
+```
+
+**Constraints**
+* `1 <= n <= 3 * 10^4`; `-1000 <= Node.val <= 1000`
+
+## Approach: Test every node as the top
+
+> For each node, compute the best way down on both sides from the beginning.
+
+**Brute force.** Every path has a highest node. For each node, add its value and the best non-negative ways down to the left and to the right. The ways down are computed again for every node, although they were already visited.
+
+* Time: **O(n · h)** — each node is visited once for each of its ancestors; O(n²) for a chain.
+* Space: **O(h)** — recursion depth, `h` is the height.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0124/v1/MaximumPathSum.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0124/v1/MaximumPathSumTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-post-order-dfs-with-gains](../v2-post-order-dfs-with-gains/README.md): Post-order DFS with gains (`O(n)` time, `O(h)` space)

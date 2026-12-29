@@ -18,9 +18,11 @@ trips = [[2,1,5],[3,3,7]], capacity = 5 → true
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-difference-array-sweep](v1-difference-array-sweep/README.md) | Difference array sweep | `O(n + L)` | `O(L)` | [▶ animation](v1-difference-array-sweep/animation/index.html) |
+| [v1-count-at-each-boarding](v1-count-at-each-boarding/README.md) | Count at each boarding | `O(n²)` | `O(1)` | [▶ animation](v1-count-at-each-boarding/animation/index.html) |
+| [v2-heap-of-running-trips](v2-heap-of-running-trips/README.md) | Heap of running trips | `O(n log n)` | `O(n)` | [▶ animation](v2-heap-of-running-trips/animation/index.html) |
+| [v3-difference-array-sweep](v3-difference-array-sweep/README.md) | Difference array sweep | `O(n + L)` | `O(L)` | [▶ animation](v3-difference-array-sweep/animation/index.html) |

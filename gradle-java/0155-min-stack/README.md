@@ -21,9 +21,10 @@ getMin() → -2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-value-and-minimum-pairs](v1-value-and-minimum-pairs/README.md) | Value-and-minimum pairs | `O(1)` | `O(n)` | [▶ animation](v1-value-and-minimum-pairs/animation/index.html) |
+| [v1-search-the-minimum](v1-search-the-minimum/README.md) | Search the minimum | `O(n)` | `O(n)` | [▶ animation](v1-search-the-minimum/animation/index.html) |
+| [v2-value-and-minimum-pairs](v2-value-and-minimum-pairs/README.md) | Value-and-minimum pairs | `O(1)` | `O(n)` | [▶ animation](v2-value-and-minimum-pairs/animation/index.html) |

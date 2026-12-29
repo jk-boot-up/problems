@@ -1,0 +1,63 @@
+# 380. Insert Delete GetRandom O(1) — v1: Only a list
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Array / String &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/insert-delete-getrandom-o1/)
+
+## Problem
+
+Implement `RandomizedSet`:
+* `boolean insert(int val)`: inserts `val` if absent. Returns `true` if it was inserted.
+* `boolean remove(int val)`: removes `val` if present. Returns `true` if it was removed.
+* `int getRandom()`: returns a random element (the set is non-empty when called); each element must be equally likely.
+
+Every operation must run in **average O(1)** time.
+
+**Example**
+```
+insert(1) → true, remove(2) → false, insert(2) → true, getRandom() → 1 or 2,
+remove(1) → true, insert(2) → false, getRandom() → 2
+```
+
+**Constraints**
+* `-2^31 <= val <= 2^31 - 1`
+* At most `2 * 10^5` calls in total.
+
+## Approach: Only a list
+
+> Search the list before each insertion and removal.
+
+**Without an index.** `getRandom` is fast, because a list has direct access. But finding a value takes a complete search. The hash map of the next version removes exactly this weakness.
+
+* Time: **O(n)** — for `insert` and `remove`; `getRandom` takes O(1).
+* Space: **O(n)** — the list.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0380/v1/RandomizedSet.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0380/v1/RandomizedSetTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-array-plus-hash-map](../v2-array-plus-hash-map/README.md): Array plus hash map (`O(1)` time, `O(n)` space)

@@ -18,9 +18,10 @@ nums = [23,2,6,4,7], k = 13 → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-prefix-remainders-in-a-hash-map](v1-prefix-remainders-in-a-hash-map/README.md) | Prefix remainders in a hash map | `O(n)` | `O(min(n, k))` | [▶ animation](v1-prefix-remainders-in-a-hash-map/animation/index.html) |
+| [v1-test-all-parts](v1-test-all-parts/README.md) | Test all parts | `O(n²)` | `O(1)` | [▶ animation](v1-test-all-parts/animation/index.html) |
+| [v2-prefix-remainders-in-a-hash-map](v2-prefix-remainders-in-a-hash-map/README.md) | Prefix remainders in a hash map | `O(n)` | `O(min(n, k))` | [▶ animation](v2-prefix-remainders-in-a-hash-map/animation/index.html) |

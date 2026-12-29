@@ -16,9 +16,10 @@ Return `true` if `nums` can be split into two subsets with equal sums.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-0-1-knapsack-on-sums](v1-0-1-knapsack-on-sums/README.md) | 0/1 knapsack on sums | `O(n · S)` | `O(S)` | [▶ animation](v1-0-1-knapsack-on-sums/animation/index.html) |
+| [v1-take-or-leave](v1-take-or-leave/README.md) | Take or leave | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-take-or-leave/animation/index.html) |
+| [v2-0-1-knapsack-on-sums](v2-0-1-knapsack-on-sums/README.md) | 0/1 knapsack on sums | `O(n · S)` | `O(S)` | [▶ animation](v2-0-1-knapsack-on-sums/animation/index.html) |

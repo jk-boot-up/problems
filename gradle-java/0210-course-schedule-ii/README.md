@@ -24,9 +24,10 @@ Output: [0,1,2,3] or [0,2,1,3]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-kahn-s-topological-sort](v1-kahn-s-topological-sort/README.md) | Kahn's topological sort | `O(V + E)` | `O(V + E)` | [▶ animation](v1-kahn-s-topological-sort/animation/index.html) |
+| [v1-depth-first-search](v1-depth-first-search/README.md) | Depth-first search | `O(V + E)` | `O(V + E)` | [▶ animation](v1-depth-first-search/animation/index.html) |
+| [v2-kahn-s-topological-sort](v2-kahn-s-topological-sort/README.md) | Kahn's topological sort | `O(V + E)` | `O(V + E)` | [▶ animation](v2-kahn-s-topological-sort/animation/index.html) |

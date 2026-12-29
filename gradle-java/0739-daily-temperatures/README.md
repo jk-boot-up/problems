@@ -16,9 +16,10 @@ For each day, return how many days you must wait for a **warmer** temperature (0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-monotonic-stack](v1-monotonic-stack/README.md) | Monotonic stack | `O(n)` | `O(n)` | [▶ animation](v1-monotonic-stack/animation/index.html) |
+| [v1-look-ahead-from-each-day](v1-look-ahead-from-each-day/README.md) | Look ahead from each day | `O(n²)` | `O(1)` | [▶ animation](v1-look-ahead-from-each-day/animation/index.html) |
+| [v2-monotonic-stack](v2-monotonic-stack/README.md) | Monotonic stack | `O(n)` | `O(n)` | [▶ animation](v2-monotonic-stack/animation/index.html) |

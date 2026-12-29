@@ -17,9 +17,10 @@ Given an array of distinct `points[i] = [x, y]`, return the maximum number of po
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-slope-counting-per-anchor](v1-slope-counting-per-anchor/README.md) | Slope counting per anchor | `O(n² log C)` | `O(n)` | [▶ animation](v1-slope-counting-per-anchor/animation/index.html) |
+| [v1-test-every-line](v1-test-every-line/README.md) | Test every line | `O(n³)` | `O(1)` | [▶ animation](v1-test-every-line/animation/index.html) |
+| [v2-slope-counting-per-anchor](v2-slope-counting-per-anchor/README.md) | Slope counting per anchor | `O(n² log C)` | `O(n)` | [▶ animation](v2-slope-counting-per-anchor/animation/index.html) |

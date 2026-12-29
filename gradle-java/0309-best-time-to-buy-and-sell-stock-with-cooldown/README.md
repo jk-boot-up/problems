@@ -18,9 +18,10 @@ again. Return the maximum profit.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-three-state-machine](v1-three-state-machine/README.md) | Three-state machine | `O(n)` | `O(1)` | [▶ animation](v1-three-state-machine/animation/index.html) |
+| [v1-recursion-over-the-days](v1-recursion-over-the-days/README.md) | Recursion over the days | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-recursion-over-the-days/animation/index.html) |
+| [v2-three-state-machine](v2-three-state-machine/README.md) | Three-state machine | `O(n)` | `O(1)` | [▶ animation](v2-three-state-machine/animation/index.html) |

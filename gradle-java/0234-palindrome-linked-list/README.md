@@ -18,9 +18,10 @@ Return `true` if a singly linked list reads the same forward and backward.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-reverse-second-half](v1-reverse-second-half/README.md) | Reverse second half | `O(n)` | `O(1)` | [▶ animation](v1-reverse-second-half/animation/index.html) |
+| [v1-copy-the-values](v1-copy-the-values/README.md) | Copy the values | `O(n)` | `O(n)` | [▶ animation](v1-copy-the-values/animation/index.html) |
+| [v2-reverse-second-half](v2-reverse-second-half/README.md) | Reverse second half | `O(n)` | `O(1)` | [▶ animation](v2-reverse-second-half/animation/index.html) |

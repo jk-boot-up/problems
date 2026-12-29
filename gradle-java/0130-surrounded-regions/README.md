@@ -21,9 +21,10 @@ X O X X         X O X X
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-flood-fill-from-the-border](v1-flood-fill-from-the-border/README.md) | Flood fill from the border | `O(m·n)` | `O(m·n)` | [▶ animation](v1-flood-fill-from-the-border/animation/index.html) |
+| [v1-test-each-region](v1-test-each-region/README.md) | Test each region | `O(m · n)` | `O(m · n)` | [▶ animation](v1-test-each-region/animation/index.html) |
+| [v2-flood-fill-from-the-border](v2-flood-fill-from-the-border/README.md) | Flood fill from the border | `O(m·n)` | `O(m·n)` | [▶ animation](v2-flood-fill-from-the-border/animation/index.html) |

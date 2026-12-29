@@ -17,9 +17,10 @@ people = [1,2], limit = 3 → 1,   [3,2,2,1], limit = 3 → 3,   [3,5,3,4], limi
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-sort-two-pointers](v1-sort-two-pointers/README.md) | Sort + two pointers | `O(n log n)` | `O(log n)` | [▶ animation](v1-sort-two-pointers/animation/index.html) |
+| [v2-count-the-weights](v2-count-the-weights/README.md) | Count the weights | `O(n + limit)` | `O(limit)` | [▶ animation](v2-count-the-weights/animation/index.html) |

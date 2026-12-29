@@ -18,9 +18,10 @@ Return the minimum number of intervals to remove so the rest do not overlap (tou
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-by-end](v1-greedy-by-end/README.md) | Greedy by end | `O(n log n)` | `O(log n)` | [▶ animation](v1-greedy-by-end/animation/index.html) |
+| [v1-longest-chain-of-intervals](v1-longest-chain-of-intervals/README.md) | Longest chain of intervals | `O(n²)` | `O(n)` | [▶ animation](v1-longest-chain-of-intervals/animation/index.html) |
+| [v2-greedy-by-end](v2-greedy-by-end/README.md) | Greedy by end | `O(n log n)` | `O(log n)` | [▶ animation](v2-greedy-by-end/animation/index.html) |

@@ -16,9 +16,10 @@ Letters map to numbers `A=1 … Z=26`. Given a digit string `s`, return how many
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-rolling-variables](v1-two-rolling-variables/README.md) | Two rolling variables | `O(n)` | `O(1)` | [▶ animation](v1-two-rolling-variables/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-two-rolling-variables](v2-two-rolling-variables/README.md) | Two rolling variables | `O(n)` | `O(1)` | [▶ animation](v2-two-rolling-variables/animation/index.html) |

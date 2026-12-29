@@ -16,9 +16,10 @@ A sorted array of **unique** values was rotated between 1 and n times. Return it
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-against-the-right-end](v1-binary-search-against-the-right-end/README.md) | Binary search against the right end | `O(log n)` | `O(1)` | [▶ animation](v1-binary-search-against-the-right-end/animation/index.html) |
+| [v1-look-for-the-break](v1-look-for-the-break/README.md) | Look for the break | `O(n)` | `O(1)` | [▶ animation](v1-look-for-the-break/animation/index.html) |
+| [v2-binary-search-against-the-right-end](v2-binary-search-against-the-right-end/README.md) | Binary search against the right end | `O(log n)` | `O(1)` | [▶ animation](v2-binary-search-against-the-right-end/animation/index.html) |

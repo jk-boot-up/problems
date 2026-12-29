@@ -23,9 +23,10 @@ remove(1) → true, insert(2) → false, getRandom() → 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-array-plus-hash-map](v1-array-plus-hash-map/README.md) | Array plus hash map | `O(1)` | `O(n)` | [▶ animation](v1-array-plus-hash-map/animation/index.html) |
+| [v1-only-a-list](v1-only-a-list/README.md) | Only a list | `O(n)` | `O(n)` | [▶ animation](v1-only-a-list/animation/index.html) |
+| [v2-array-plus-hash-map](v2-array-plus-hash-map/README.md) | Array plus hash map | `O(1)` | `O(n)` | [▶ animation](v2-array-plus-hash-map/animation/index.html) |

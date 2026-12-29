@@ -16,9 +16,10 @@ Return the smallest **positive** integer that does not appear in the unsorted ar
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-cyclic-placement](v1-cyclic-placement/README.md) | Cyclic placement | `O(n)` | `O(1)` | [▶ animation](v1-cyclic-placement/animation/index.html) |
+| [v1-hash-set](v1-hash-set/README.md) | Hash set | `O(n)` | `O(n)` | [▶ animation](v1-hash-set/animation/index.html) |
+| [v2-cyclic-placement](v2-cyclic-placement/README.md) | Cyclic placement | `O(n)` | `O(1)` | [▶ animation](v2-cyclic-placement/animation/index.html) |

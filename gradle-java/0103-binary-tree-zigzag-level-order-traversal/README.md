@@ -17,9 +17,10 @@ Output: [[3],[20,9],[15,7]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bfs-with-alternating-direction](v1-bfs-with-alternating-direction/README.md) | BFS with alternating direction | `O(n)` | `O(w)` | [▶ animation](v1-bfs-with-alternating-direction/animation/index.html) |
+| [v1-normal-levels-then-reverse](v1-normal-levels-then-reverse/README.md) | Normal levels, then reverse | `O(n)` | `O(n)` | [▶ animation](v1-normal-levels-then-reverse/animation/index.html) |
+| [v2-bfs-with-alternating-direction](v2-bfs-with-alternating-direction/README.md) | BFS with alternating direction | `O(n)` | `O(w)` | [▶ animation](v2-bfs-with-alternating-direction/animation/index.html) |

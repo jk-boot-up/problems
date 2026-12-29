@@ -17,9 +17,10 @@ s = "catsandog", same dict → []
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-memoized-backtracking](v1-memoized-backtracking/README.md) | Memoized backtracking | `O(2ⁿ)` | `O(2ⁿ)` | [▶ animation](v1-memoized-backtracking/animation/index.html) |
+| [v1-backtracking-without-memory](v1-backtracking-without-memory/README.md) | Backtracking without memory | `O(2ⁿ · n)` | `O(n + W)` | [▶ animation](v1-backtracking-without-memory/animation/index.html) |
+| [v2-memoized-backtracking](v2-memoized-backtracking/README.md) | Memoized backtracking | `O(2ⁿ)` | `O(2ⁿ)` | [▶ animation](v2-memoized-backtracking/animation/index.html) |

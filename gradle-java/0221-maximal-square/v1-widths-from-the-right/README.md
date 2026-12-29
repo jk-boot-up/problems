@@ -1,0 +1,59 @@
+# 221. Maximal Square — v1: Widths from the right
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Multidimensional DP &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/maximal-square/)
+
+## Problem
+
+Given an `m × n` binary matrix of `'0'` and `'1'`, return the **area** of the largest square containing only `'1'`s.
+
+**Example**
+```
+1 0 1 0 0
+1 0 1 1 1
+1 1 1 1 1
+1 0 0 1 0   → 4
+```
+
+**Constraints**
+* `1 <= m, n <= 300`
+
+## Approach: Widths from the right
+
+> Know how many ones end at each cell, then go up row by row.
+
+**Lower right corners.** `width[r][c]` is the number of consecutive ones to the left, including the cell. For a square with its lower right corner at `(r, c)`, go up and keep the smallest width. With `h` rows, a square of side `h` is possible as long as this width is at least `h`.
+
+* Time: **O(m² · n)** — up to `m` steps upwards for each cell.
+* Space: **O(m · n)** — the widths.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0221/v1/MaximalSquare.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0221/v1/MaximalSquareTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-dp-on-square-sides](../v2-dp-on-square-sides/README.md): DP on square sides (`O(m·n)` time, `O(m·n)` space)

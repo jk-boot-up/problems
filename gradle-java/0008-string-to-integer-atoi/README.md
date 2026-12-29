@@ -18,9 +18,10 @@ Convert a string to a 32-bit signed integer:
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-single-pass-with-clamping](v1-single-pass-with-clamping/README.md) | Single pass with clamping | `O(n)` | `O(1)` | [▶ animation](v1-single-pass-with-clamping/animation/index.html) |
+| [v2-state-machine](v2-state-machine/README.md) | State machine | `O(n)` | `O(1)` | [▶ animation](v2-state-machine/animation/index.html) |

@@ -17,9 +17,10 @@ target 5 → true,  target 20 → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-staircase-from-the-top-right](v1-staircase-from-the-top-right/README.md) | Staircase from the top-right | `O(m + n)` | `O(1)` | [▶ animation](v1-staircase-from-the-top-right/animation/index.html) |
+| [v1-binary-search-in-each-row](v1-binary-search-in-each-row/README.md) | Binary search in each row | `O(m · log n)` | `O(1)` | [▶ animation](v1-binary-search-in-each-row/animation/index.html) |
+| [v2-staircase-from-the-top-right](v2-staircase-from-the-top-right/README.md) | Staircase from the top-right | `O(m + n)` | `O(1)` | [▶ animation](v2-staircase-from-the-top-right/animation/index.html) |

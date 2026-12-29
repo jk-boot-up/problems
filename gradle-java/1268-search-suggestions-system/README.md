@@ -18,9 +18,10 @@ products = ["mobile","mouse","moneypot","monitor","mousepad"], searchWord = "mou
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-binary-search-per-prefix](v1-sort-binary-search-per-prefix/README.md) | Sort + binary search per prefix | `O(n log n + L·(log n + 3))` | `O(n)` | [▶ animation](v1-sort-binary-search-per-prefix/animation/index.html) |
+| [v1-test-all-products](v1-test-all-products/README.md) | Test all products | `O(n log n + L · n)` | `O(n)` | [▶ animation](v1-test-all-products/animation/index.html) |
+| [v2-sort-binary-search-per-prefix](v2-sort-binary-search-per-prefix/README.md) | Sort + binary search per prefix | `O(n log n + L·(log n + 3))` | `O(n)` | [▶ animation](v2-sort-binary-search-per-prefix/animation/index.html) |

@@ -24,9 +24,10 @@ Output: 8 → 9 → 0 → 0 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-digit-by-digit-with-carry](v1-digit-by-digit-with-carry/README.md) | Digit-by-digit with carry | `O(max(m, n))` | `O(1)` | [▶ animation](v1-digit-by-digit-with-carry/animation/index.html) |
+| [v1-convert-to-large-integers](v1-convert-to-large-integers/README.md) | Convert to large integers | `O(n²)` | `O(n)` | [▶ animation](v1-convert-to-large-integers/animation/index.html) |
+| [v2-digit-by-digit-with-carry](v2-digit-by-digit-with-carry/README.md) | Digit-by-digit with carry | `O(max(m, n))` | `O(1)` | [▶ animation](v2-digit-by-digit-with-carry/animation/index.html) |

@@ -16,9 +16,10 @@ Return the length of the longest strictly increasing path in an integer matrix, 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-memoized-dfs](v1-memoized-dfs/README.md) | Memoized DFS | `O(m·n)` | `O(m·n)` | [▶ animation](v1-memoized-dfs/animation/index.html) |
+| [v1-search-without-memory](v1-search-without-memory/README.md) | Search without memory | `O(m · n · 2^(m+n))` | `O(m · n)` | [▶ animation](v1-search-without-memory/animation/index.html) |
+| [v2-memoized-dfs](v2-memoized-dfs/README.md) | Memoized DFS | `O(m·n)` | `O(m·n)` | [▶ animation](v2-memoized-dfs/animation/index.html) |

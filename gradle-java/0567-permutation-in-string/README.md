@@ -16,9 +16,10 @@ s1 = "ab", s2 = "eidbaooo" → true ("ba"),   s1 = "ab", s2 = "eidboaoo" → fal
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-fixed-window-with-counts](v1-fixed-window-with-counts/README.md) | Fixed window with counts | `O(n)` | `O(1)` | [▶ animation](v1-fixed-window-with-counts/animation/index.html) |
+| [v1-remove-found-letters](v1-remove-found-letters/README.md) | Remove found letters | `O(n · m²)` | `O(m)` | [▶ animation](v1-remove-found-letters/animation/index.html) |
+| [v2-fixed-window-with-counts](v2-fixed-window-with-counts/README.md) | Fixed window with counts | `O(n)` | `O(1)` | [▶ animation](v2-fixed-window-with-counts/animation/index.html) |

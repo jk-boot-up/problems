@@ -16,9 +16,10 @@ Return the index of the first character of `s` that does not repeat, or `-1`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-counting-array](v1-counting-array/README.md) | Counting array | `O(n)` | `O(1)` | [▶ animation](v1-counting-array/animation/index.html) |
+| [v1-first-equals-last](v1-first-equals-last/README.md) | First equals last | `O(n²)` | `O(1)` | [▶ animation](v1-first-equals-last/animation/index.html) |
+| [v2-counting-array](v2-counting-array/README.md) | Counting array | `O(n)` | `O(1)` | [▶ animation](v2-counting-array/animation/index.html) |

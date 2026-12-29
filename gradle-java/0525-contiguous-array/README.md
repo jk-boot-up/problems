@@ -18,9 +18,10 @@ Given a binary array, return the length of the longest contiguous subarray with 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-earliest-index-of-each-balance](v1-earliest-index-of-each-balance/README.md) | Earliest index of each balance | `O(n)` | `O(n)` | [▶ animation](v1-earliest-index-of-each-balance/animation/index.html) |
+| [v1-test-all-parts](v1-test-all-parts/README.md) | Test all parts | `O(n²)` | `O(1)` | [▶ animation](v1-test-all-parts/animation/index.html) |
+| [v2-earliest-index-of-each-balance](v2-earliest-index-of-each-balance/README.md) | Earliest index of each balance | `O(n)` | `O(n)` | [▶ animation](v2-earliest-index-of-each-balance/animation/index.html) |

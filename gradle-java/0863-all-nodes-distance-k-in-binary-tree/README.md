@@ -18,9 +18,10 @@ root = [1], target = 1, k = 3 → []
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-parent-map-bfs](v1-parent-map-bfs/README.md) | Parent map + BFS | `O(n)` | `O(n)` | [▶ animation](v1-parent-map-bfs/animation/index.html) |
+| [v1-recursion-with-distances](v1-recursion-with-distances/README.md) | Recursion with distances | `O(n)` | `O(n)` | [▶ animation](v1-recursion-with-distances/animation/index.html) |
+| [v2-parent-map-bfs](v2-parent-map-bfs/README.md) | Parent map + BFS | `O(n)` | `O(n)` | [▶ animation](v2-parent-map-bfs/animation/index.html) |

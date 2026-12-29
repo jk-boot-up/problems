@@ -19,9 +19,10 @@ become rotten. Return the minutes until no fresh orange remains, or `-1` if that
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-multi-source-bfs](v1-multi-source-bfs/README.md) | Multi-source BFS | `O(m·n)` | `O(m·n)` | [▶ animation](v1-multi-source-bfs/animation/index.html) |
+| [v1-scan-the-grid-every-minute](v1-scan-the-grid-every-minute/README.md) | Scan the grid every minute | `O((m · n)²)` | `O(1)` | [▶ animation](v1-scan-the-grid-every-minute/animation/index.html) |
+| [v2-multi-source-bfs](v2-multi-source-bfs/README.md) | Multi-source BFS | `O(m·n)` | `O(m·n)` | [▶ animation](v2-multi-source-bfs/animation/index.html) |

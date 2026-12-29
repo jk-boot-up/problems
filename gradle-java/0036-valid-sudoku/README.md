@@ -23,9 +23,10 @@ Changing the top-left 5 to 8 makes column 0 contain 8 twice → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-seen-sets-in-one-pass](v1-seen-sets-in-one-pass/README.md) | Seen sets in one pass | `O(1)` | `O(1)` | [▶ animation](v1-seen-sets-in-one-pass/animation/index.html) |
+| [v1-three-separate-checks](v1-three-separate-checks/README.md) | Three separate checks | `O(1)` | `O(1)` | [▶ animation](v1-three-separate-checks/animation/index.html) |
+| [v2-seen-sets-in-one-pass](v2-seen-sets-in-one-pass/README.md) | Seen sets in one pass | `O(1)` | `O(1)` | [▶ animation](v2-seen-sets-in-one-pass/animation/index.html) |

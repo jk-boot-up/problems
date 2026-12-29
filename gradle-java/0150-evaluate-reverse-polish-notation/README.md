@@ -24,9 +24,10 @@ Output: 6   (4 + 13 / 5)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-operand-stack](v1-operand-stack/README.md) | Operand stack | `O(n)` | `O(n)` | [▶ animation](v1-operand-stack/animation/index.html) |
+| [v1-replace-step-by-step](v1-replace-step-by-step/README.md) | Replace step by step | `O(n²)` | `O(n)` | [▶ animation](v1-replace-step-by-step/animation/index.html) |
+| [v2-operand-stack](v2-operand-stack/README.md) | Operand stack | `O(n)` | `O(n)` | [▶ animation](v2-operand-stack/animation/index.html) |

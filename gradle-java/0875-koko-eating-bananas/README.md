@@ -17,9 +17,10 @@ piles = [3,6,7,11], h = 8 → 4,   piles = [30,11,23,4,20], h = 5 → 30
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-on-the-answer](v1-binary-search-on-the-answer/README.md) | Binary search on the answer | `O(n log M)` | `O(1)` | [▶ animation](v1-binary-search-on-the-answer/animation/index.html) |
+| [v1-try-every-speed](v1-try-every-speed/README.md) | Try every speed | `O(n · M)` | `O(1)` | [▶ animation](v1-try-every-speed/animation/index.html) |
+| [v2-binary-search-on-the-answer](v2-binary-search-on-the-answer/README.md) | Binary search on the answer | `O(n log M)` | `O(1)` | [▶ animation](v2-binary-search-on-the-answer/animation/index.html) |

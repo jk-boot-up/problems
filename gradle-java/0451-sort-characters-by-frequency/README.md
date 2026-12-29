@@ -19,9 +19,10 @@ this project lists them in character-code order.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bucket-sort-by-count](v1-bucket-sort-by-count/README.md) | Bucket sort by count | `O(n)` | `O(n)` | [▶ animation](v1-bucket-sort-by-count/animation/index.html) |
+| [v1-sort-the-characters](v1-sort-the-characters/README.md) | Sort the characters | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-the-characters/animation/index.html) |
+| [v2-bucket-sort-by-count](v2-bucket-sort-by-count/README.md) | Bucket sort by count | `O(n)` | `O(n)` | [▶ animation](v2-bucket-sort-by-count/animation/index.html) |

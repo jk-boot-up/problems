@@ -18,9 +18,10 @@ Input:  board = [["A","B","C","E"],["S","F","C","S"],["A","D","E","E"]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-backtracking](v1-dfs-backtracking/README.md) | DFS backtracking | `O(m·n·3^L)` | `O(L)` | [▶ animation](v1-dfs-backtracking/animation/index.html) |
+| [v1-extend-all-paths-at-the-same-time](v1-extend-all-paths-at-the-same-time/README.md) | Extend all paths at the same time | `O(m · n · 3^L)` | `O(m · n · 3^L)` | [▶ animation](v1-extend-all-paths-at-the-same-time/animation/index.html) |
+| [v2-dfs-backtracking](v2-dfs-backtracking/README.md) | DFS backtracking | `O(m·n·3^L)` | `O(L)` | [▶ animation](v2-dfs-backtracking/animation/index.html) |

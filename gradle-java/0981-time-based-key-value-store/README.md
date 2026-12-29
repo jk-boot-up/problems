@@ -19,9 +19,10 @@ set("foo","bar2",4); get("foo",4) → "bar2"; get("foo",5) → "bar2"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-map-of-sorted-lists](v1-hash-map-of-sorted-lists/README.md) | Hash map of sorted lists | `O(log n)` | `O(n)` | [▶ animation](v1-hash-map-of-sorted-lists/animation/index.html) |
+| [v1-scan-the-entries-of-a-key](v1-scan-the-entries-of-a-key/README.md) | Scan the entries of a key | `O(n)` | `O(n)` | [▶ animation](v1-scan-the-entries-of-a-key/animation/index.html) |
+| [v2-hash-map-of-sorted-lists](v2-hash-map-of-sorted-lists/README.md) | Hash map of sorted lists | `O(log n)` | `O(n)` | [▶ animation](v2-hash-map-of-sorted-lists/animation/index.html) |

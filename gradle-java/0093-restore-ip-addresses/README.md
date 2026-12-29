@@ -19,9 +19,10 @@ is 0–255 with no leading zeros.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-backtracking-over-four-parts](v1-backtracking-over-four-parts/README.md) | Backtracking over four parts | `O(1)` | `O(1)` | [▶ animation](v1-backtracking-over-four-parts/animation/index.html) |
+| [v1-three-nested-loops](v1-three-nested-loops/README.md) | Three nested loops | `O(1)` | `O(1)` | [▶ animation](v1-three-nested-loops/animation/index.html) |
+| [v2-backtracking-over-four-parts](v2-backtracking-over-four-parts/README.md) | Backtracking over four parts | `O(1)` | `O(1)` | [▶ animation](v2-backtracking-over-four-parts/animation/index.html) |

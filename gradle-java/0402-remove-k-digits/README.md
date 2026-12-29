@@ -19,9 +19,10 @@ num = "10",      k = 2 → "0"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-monotonic-increasing-stack](v1-monotonic-increasing-stack/README.md) | Monotonic increasing stack | `O(n)` | `O(n)` | [▶ animation](v1-monotonic-increasing-stack/animation/index.html) |
+| [v1-remove-one-digit-at-a-time](v1-remove-one-digit-at-a-time/README.md) | Remove one digit at a time | `O(k · n)` | `O(n)` | [▶ animation](v1-remove-one-digit-at-a-time/animation/index.html) |
+| [v2-monotonic-increasing-stack](v2-monotonic-increasing-stack/README.md) | Monotonic increasing stack | `O(n)` | `O(n)` | [▶ animation](v2-monotonic-increasing-stack/animation/index.html) |

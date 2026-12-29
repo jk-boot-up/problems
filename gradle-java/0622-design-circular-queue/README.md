@@ -22,9 +22,10 @@ Rear() 3, isFull() true, deQueue() true, enQueue(4) true, Rear() 4
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-array-with-head-and-size](v1-array-with-head-and-size/README.md) | Array with head and size | `O(1)` | `O(k)` | [▶ animation](v1-array-with-head-and-size/animation/index.html) |
+| [v1-linked-nodes](v1-linked-nodes/README.md) | Linked nodes | `O(1)` | `O(k)` | [▶ animation](v1-linked-nodes/animation/index.html) |
+| [v2-array-with-head-and-size](v2-array-with-head-and-size/README.md) | Array with head and size | `O(1)` | `O(k)` | [▶ animation](v2-array-with-head-and-size/animation/index.html) |

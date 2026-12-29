@@ -16,9 +16,11 @@ Return the least number of perfect squares (`1, 4, 9, 16, …`) that sum to `n`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-over-amounts](v1-dp-over-amounts/README.md) | DP over amounts | `O(n·√n)` | `O(n)` | [▶ animation](v1-dp-over-amounts/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(√nⁿ)` | `O(n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-dp-over-amounts](v2-dp-over-amounts/README.md) | DP over amounts | `O(n·√n)` | `O(n)` | [▶ animation](v2-dp-over-amounts/animation/index.html) |
+| [v3-theorem-of-lagrange](v3-theorem-of-lagrange/README.md) | Theorem of Lagrange | `O(√n)` | `O(1)` | [▶ animation](v3-theorem-of-lagrange/animation/index.html) |

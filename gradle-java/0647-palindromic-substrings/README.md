@@ -16,9 +16,10 @@ Return how many substrings of `s` are palindromes (substrings at different posit
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-expand-around-centres](v1-expand-around-centres/README.md) | Expand around centres | `O(n²)` | `O(1)` | [▶ animation](v1-expand-around-centres/animation/index.html) |
+| [v1-table-of-all-substrings](v1-table-of-all-substrings/README.md) | Table of all substrings | `O(n²)` | `O(n²)` | [▶ animation](v1-table-of-all-substrings/animation/index.html) |
+| [v2-expand-around-centres](v2-expand-around-centres/README.md) | Expand around centres | `O(n²)` | `O(1)` | [▶ animation](v2-expand-around-centres/animation/index.html) |

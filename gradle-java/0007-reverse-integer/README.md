@@ -17,9 +17,10 @@ available.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-digit-popping-with-overflow-check](v1-digit-popping-with-overflow-check/README.md) | Digit popping with overflow check | `O(log x)` | `O(1)` | [▶ animation](v1-digit-popping-with-overflow-check/animation/index.html) |
+| [v1-reverse-the-text](v1-reverse-the-text/README.md) | Reverse the text | `O(log x)` | `O(log x)` | [▶ animation](v1-reverse-the-text/animation/index.html) |
+| [v2-digit-popping-with-overflow-check](v2-digit-popping-with-overflow-check/README.md) | Digit popping with overflow check | `O(log x)` | `O(1)` | [▶ animation](v2-digit-popping-with-overflow-check/animation/index.html) |

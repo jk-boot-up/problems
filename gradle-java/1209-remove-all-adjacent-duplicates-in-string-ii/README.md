@@ -18,9 +18,10 @@ s = "pbbcggttciiippooaais", k = 2 → "ps"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-stack-of-runs](v1-stack-of-runs/README.md) | Stack of runs | `O(n)` | `O(n)` | [▶ animation](v1-stack-of-runs/animation/index.html) |
+| [v1-search-the-next-group-again-and-again](v1-search-the-next-group-again-and-again/README.md) | Search the next group again and again | `O(n² / k)` | `O(n)` | [▶ animation](v1-search-the-next-group-again-and-again/animation/index.html) |
+| [v2-stack-of-runs](v2-stack-of-runs/README.md) | Stack of runs | `O(n)` | `O(n)` | [▶ animation](v2-stack-of-runs/animation/index.html) |

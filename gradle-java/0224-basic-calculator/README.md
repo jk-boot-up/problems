@@ -30,9 +30,10 @@ Output: 23
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sign-stack](v1-sign-stack/README.md) | Sign stack | `O(n)` | `O(n)` | [▶ animation](v1-sign-stack/animation/index.html) |
+| [v1-recursion-for-brackets](v1-recursion-for-brackets/README.md) | Recursion for brackets | `O(n)` | `O(n)` | [▶ animation](v1-recursion-for-brackets/animation/index.html) |
+| [v2-sign-stack](v2-sign-stack/README.md) | Sign stack | `O(n)` | `O(n)` | [▶ animation](v2-sign-stack/animation/index.html) |

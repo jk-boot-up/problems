@@ -23,9 +23,10 @@ Output: 2 → 0 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-ring-and-cut](v1-ring-and-cut/README.md) | Ring and cut | `O(n)` | `O(1)` | [▶ animation](v1-ring-and-cut/animation/index.html) |
+| [v1-one-step-at-a-time](v1-one-step-at-a-time/README.md) | One step at a time | `O(n²)` | `O(1)` | [▶ animation](v1-one-step-at-a-time/animation/index.html) |
+| [v2-ring-and-cut](v2-ring-and-cut/README.md) | Ring and cut | `O(n)` | `O(1)` | [▶ animation](v2-ring-and-cut/animation/index.html) |

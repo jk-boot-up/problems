@@ -19,9 +19,10 @@ Compress `chars` in place: each run of a repeated character becomes the characte
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-read-write-pointers](v1-read-write-pointers/README.md) | Read/write pointers | `O(n)` | `O(1)` | [▶ animation](v1-read-write-pointers/animation/index.html) |
+| [v1-build-a-second-string](v1-build-a-second-string/README.md) | Build a second string | `O(n)` | `O(n)` | [▶ animation](v1-build-a-second-string/animation/index.html) |
+| [v2-read-write-pointers](v2-read-write-pointers/README.md) | Read/write pointers | `O(n)` | `O(1)` | [▶ animation](v2-read-write-pointers/animation/index.html) |

@@ -19,9 +19,11 @@ nums = [4,2,2,2,4,4,2,2], limit = 0 → 3
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-window-with-max-min-deques](v1-window-with-max-min-deques/README.md) | Window with max/min deques | `O(n)` | `O(n)` | [▶ animation](v1-window-with-max-min-deques/animation/index.html) |
+| [v1-extend-from-each-start](v1-extend-from-each-start/README.md) | Extend from each start | `O(n²)` | `O(1)` | [▶ animation](v1-extend-from-each-start/animation/index.html) |
+| [v2-window-with-a-sorted-map](v2-window-with-a-sorted-map/README.md) | Window with a sorted map | `O(n log n)` | `O(n)` | [▶ animation](v2-window-with-a-sorted-map/animation/index.html) |
+| [v3-window-with-max-min-deques](v3-window-with-max-min-deques/README.md) | Window with max/min deques | `O(n)` | `O(n)` | [▶ animation](v3-window-with-max-min-deques/animation/index.html) |

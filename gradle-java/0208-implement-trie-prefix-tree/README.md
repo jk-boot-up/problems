@@ -20,9 +20,10 @@ startsWith("app") → true; insert("app"); search("app") → true
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-array-of-children-trie](v1-array-of-children-trie/README.md) | Array-of-children trie | `O(L)` | `O(total letters)` | [▶ animation](v1-array-of-children-trie/animation/index.html) |
+| [v1-sorted-set-of-words](v1-sorted-set-of-words/README.md) | Sorted set of words | `O(L · log n)` | `O(total letters)` | [▶ animation](v1-sorted-set-of-words/animation/index.html) |
+| [v2-array-of-children-trie](v2-array-of-children-trie/README.md) | Array-of-children trie | `O(L)` | `O(total letters)` | [▶ animation](v2-array-of-children-trie/animation/index.html) |

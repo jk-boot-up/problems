@@ -17,9 +17,10 @@ candidates = [10,1,2,7,6,1,5], target = 8 → [[1,1,6],[1,2,5],[1,7],[2,6]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sorted-backtracking-with-skips](v1-sorted-backtracking-with-skips/README.md) | Sorted backtracking with skips | `O(2ⁿ · n)` | `O(n)` | [▶ animation](v1-sorted-backtracking-with-skips/animation/index.html) |
+| [v1-all-selections-and-a-set](v1-all-selections-and-a-set/README.md) | All selections and a set | `O(2ⁿ · n)` | `O(2ⁿ · n)` | [▶ animation](v1-all-selections-and-a-set/animation/index.html) |
+| [v2-sorted-backtracking-with-skips](v2-sorted-backtracking-with-skips/README.md) | Sorted backtracking with skips | `O(2ⁿ · n)` | `O(n)` | [▶ animation](v2-sorted-backtracking-with-skips/animation/index.html) |

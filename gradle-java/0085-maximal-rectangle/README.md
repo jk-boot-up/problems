@@ -19,9 +19,10 @@ Given a binary matrix of `'0'` and `'1'`, return the area of the largest rectang
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-row-histograms-monotonic-stack](v1-row-histograms-monotonic-stack/README.md) | Row histograms + monotonic stack | `O(m·n)` | `O(n)` | [▶ animation](v1-row-histograms-monotonic-stack/animation/index.html) |
+| [v1-widths-from-the-right](v1-widths-from-the-right/README.md) | Widths from the right | `O(m² · n)` | `O(m · n)` | [▶ animation](v1-widths-from-the-right/animation/index.html) |
+| [v2-row-histograms-monotonic-stack](v2-row-histograms-monotonic-stack/README.md) | Row histograms + monotonic stack | `O(m·n)` | `O(n)` | [▶ animation](v2-row-histograms-monotonic-stack/animation/index.html) |

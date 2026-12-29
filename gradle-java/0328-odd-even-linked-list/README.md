@@ -18,9 +18,10 @@ Use O(1) extra space and O(n) time.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-interleaved-chains](v1-two-interleaved-chains/README.md) | Two interleaved chains | `O(n)` | `O(1)` | [▶ animation](v1-two-interleaved-chains/animation/index.html) |
+| [v1-collect-in-two-passes](v1-collect-in-two-passes/README.md) | Collect in two passes | `O(n)` | `O(n)` | [▶ animation](v1-collect-in-two-passes/animation/index.html) |
+| [v2-two-interleaved-chains](v2-two-interleaved-chains/README.md) | Two interleaved chains | `O(n)` | `O(1)` | [▶ animation](v2-two-interleaved-chains/animation/index.html) |

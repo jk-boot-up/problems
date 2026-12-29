@@ -16,9 +16,10 @@
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-range-of-open-counts](v1-range-of-open-counts/README.md) | Range of open counts | `O(n)` | `O(1)` | [▶ animation](v1-range-of-open-counts/animation/index.html) |
+| [v1-all-possible-balances](v1-all-possible-balances/README.md) | All possible balances | `O(n²)` | `O(n)` | [▶ animation](v1-all-possible-balances/animation/index.html) |
+| [v2-range-of-open-counts](v2-range-of-open-counts/README.md) | Range of open counts | `O(n)` | `O(1)` | [▶ animation](v2-range-of-open-counts/animation/index.html) |

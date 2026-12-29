@@ -1,0 +1,11 @@
+package com.jk.explore.problems.leetcode.p0035.v1;
+
+import java.util.*;
+
+public class SearchInsertPosition {
+
+    public int searchInsert(int[] nums, int target) {
+        for (int i = 0; i < nums.length; i++) if (nums[i] >= target) return i;
+        return nums.length;
+    }
+}

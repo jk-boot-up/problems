@@ -16,9 +16,11 @@ Return the distinct values present in both `nums1` and `nums2`, in any order.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-sets](v1-hash-sets/README.md) | Hash sets | `O(m + n)` | `O(m)` | [▶ animation](v1-hash-sets/animation/index.html) |
+| [v1-compare-everything](v1-compare-everything/README.md) | Compare everything | `O(m · n)` | `O(1)` | [▶ animation](v1-compare-everything/animation/index.html) |
+| [v2-sort-and-walk-together](v2-sort-and-walk-together/README.md) | Sort and walk together | `O(m log m + n log n)` | `O(m + n)` | [▶ animation](v2-sort-and-walk-together/animation/index.html) |
+| [v3-hash-sets](v3-hash-sets/README.md) | Hash sets | `O(m + n)` | `O(m)` | [▶ animation](v3-hash-sets/animation/index.html) |

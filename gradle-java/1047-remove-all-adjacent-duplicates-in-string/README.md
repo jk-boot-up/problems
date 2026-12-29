@@ -16,9 +16,10 @@ Repeatedly remove two adjacent equal letters from `s` until no such pair remains
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-stack-via-stringbuilder](v1-stack-via-stringbuilder/README.md) | Stack via StringBuilder | `O(n)` | `O(n)` | [▶ animation](v1-stack-via-stringbuilder/animation/index.html) |
+| [v1-delete-pairs-repeatedly](v1-delete-pairs-repeatedly/README.md) | Delete pairs repeatedly | `O(n²)` | `O(n)` | [▶ animation](v1-delete-pairs-repeatedly/animation/index.html) |
+| [v2-stack-via-stringbuilder](v2-stack-via-stringbuilder/README.md) | Stack via StringBuilder | `O(n)` | `O(n)` | [▶ animation](v2-stack-via-stringbuilder/animation/index.html) |

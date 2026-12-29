@@ -24,9 +24,10 @@ Output: [[1,2],[3,10],[12,16]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-three-phase-linear-scan](v1-three-phase-linear-scan/README.md) | Three-phase linear scan | `O(n)` | `O(n)` | [▶ animation](v1-three-phase-linear-scan/animation/index.html) |
+| [v1-append-sort-and-merge](v1-append-sort-and-merge/README.md) | Append, sort and merge | `O(n log n)` | `O(n)` | [▶ animation](v1-append-sort-and-merge/animation/index.html) |
+| [v2-three-phase-linear-scan](v2-three-phase-linear-scan/README.md) | Three-phase linear scan | `O(n)` | `O(n)` | [▶ animation](v2-three-phase-linear-scan/animation/index.html) |

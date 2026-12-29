@@ -17,9 +17,10 @@ n = 3, flights = [[0,1,100],[1,2,100],[0,2,500]], src = 0, dst = 2, k = 0 → 50
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bellman-ford-with-k-1-rounds](v1-bellman-ford-with-k-1-rounds/README.md) | Bellman–Ford with k + 1 rounds | `O(k · E)` | `O(n)` | [▶ animation](v1-bellman-ford-with-k-1-rounds/animation/index.html) |
+| [v1-follow-all-routes](v1-follow-all-routes/README.md) | Follow all routes | `O(E · d^k)` | `O(k)` | [▶ animation](v1-follow-all-routes/animation/index.html) |
+| [v2-bellman-ford-with-k-1-rounds](v2-bellman-ford-with-k-1-rounds/README.md) | Bellman–Ford with k + 1 rounds | `O(k · E)` | `O(n)` | [▶ animation](v2-bellman-ford-with-k-1-rounds/animation/index.html) |

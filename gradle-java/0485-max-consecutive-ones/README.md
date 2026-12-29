@@ -16,9 +16,10 @@ Return the maximum number of consecutive `1`s in a binary array.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-running-count](v1-running-count/README.md) | Running count | `O(n)` | `O(1)` | [▶ animation](v1-running-count/animation/index.html) |
+| [v1-count-from-each-index](v1-count-from-each-index/README.md) | Count from each index | `O(n²)` | `O(1)` | [▶ animation](v1-count-from-each-index/animation/index.html) |
+| [v2-running-count](v2-running-count/README.md) | Running count | `O(n)` | `O(1)` | [▶ animation](v2-running-count/animation/index.html) |

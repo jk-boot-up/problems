@@ -18,9 +18,10 @@ heights = [[1,2,2,3,5],[3,2,3,4,4],[2,4,5,3,1],[6,7,1,4,5],[5,1,1,2,4]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-reverse-bfs-from-both-oceans](v1-reverse-bfs-from-both-oceans/README.md) | Reverse BFS from both oceans | `O(m·n)` | `O(m·n)` | [▶ animation](v1-reverse-bfs-from-both-oceans/animation/index.html) |
+| [v1-search-from-every-cell](v1-search-from-every-cell/README.md) | Search from every cell | `O((m · n)²)` | `O(m · n)` | [▶ animation](v1-search-from-every-cell/animation/index.html) |
+| [v2-reverse-bfs-from-both-oceans](v2-reverse-bfs-from-both-oceans/README.md) | Reverse BFS from both oceans | `O(m·n)` | `O(m·n)` | [▶ animation](v2-reverse-bfs-from-both-oceans/animation/index.html) |

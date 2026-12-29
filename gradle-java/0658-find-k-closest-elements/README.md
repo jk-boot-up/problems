@@ -18,9 +18,11 @@ arr = [1,1,2,3,4,5], k = 4, x = -1 → [1,1,2,3]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-on-the-window-start](v1-binary-search-on-the-window-start/README.md) | Binary search on the window start | `O(log(n − k) + k)` | `O(1)` | [▶ animation](v1-binary-search-on-the-window-start/animation/index.html) |
+| [v1-sort-by-distance](v1-sort-by-distance/README.md) | Sort by distance | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-by-distance/animation/index.html) |
+| [v2-shrink-from-both-ends](v2-shrink-from-both-ends/README.md) | Shrink from both ends | `O(n)` | `O(1)` | [▶ animation](v2-shrink-from-both-ends/animation/index.html) |
+| [v3-binary-search-on-the-window-start](v3-binary-search-on-the-window-start/README.md) | Binary search on the window start | `O(log(n − k) + k)` | `O(1)` | [▶ animation](v3-binary-search-on-the-window-start/animation/index.html) |

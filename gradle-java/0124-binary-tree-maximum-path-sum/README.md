@@ -24,9 +24,10 @@ Output: 42   (15 → 20 → 7)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-post-order-dfs-with-gains](v1-post-order-dfs-with-gains/README.md) | Post-order DFS with gains | `O(n)` | `O(h)` | [▶ animation](v1-post-order-dfs-with-gains/animation/index.html) |
+| [v1-test-every-node-as-the-top](v1-test-every-node-as-the-top/README.md) | Test every node as the top | `O(n · h)` | `O(h)` | [▶ animation](v1-test-every-node-as-the-top/animation/index.html) |
+| [v2-post-order-dfs-with-gains](v2-post-order-dfs-with-gains/README.md) | Post-order DFS with gains | `O(n)` | `O(h)` | [▶ animation](v2-post-order-dfs-with-gains/animation/index.html) |

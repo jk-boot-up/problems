@@ -12,9 +12,10 @@ one solution; modify `board` in place.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-backtracking-with-bitmasks](v1-backtracking-with-bitmasks/README.md) | Backtracking with bitmasks | `O(9^E)` | `O(E)` | [▶ animation](v1-backtracking-with-bitmasks/animation/index.html) |
+| [v1-try-the-next-empty-cell](v1-try-the-next-empty-cell/README.md) | Try the next empty cell | `O(9^E · 27)` | `O(E)` | [▶ animation](v1-try-the-next-empty-cell/animation/index.html) |
+| [v2-backtracking-with-bitmasks](v2-backtracking-with-bitmasks/README.md) | Backtracking with bitmasks | `O(9^E)` | `O(E)` | [▶ animation](v2-backtracking-with-bitmasks/animation/index.html) |

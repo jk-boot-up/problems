@@ -23,9 +23,10 @@ Output: true
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-letter-counts](v1-letter-counts/README.md) | Letter counts | `O(m + n)` | `O(1)` | [▶ animation](v1-letter-counts/animation/index.html) |
+| [v1-strike-out-letters](v1-strike-out-letters/README.md) | Strike out letters | `O(m · n)` | `O(m)` | [▶ animation](v1-strike-out-letters/animation/index.html) |
+| [v2-letter-counts](v2-letter-counts/README.md) | Letter counts | `O(m + n)` | `O(1)` | [▶ animation](v2-letter-counts/animation/index.html) |

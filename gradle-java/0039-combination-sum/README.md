@@ -18,9 +18,10 @@ Output: [[2,2,3],[7]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sorted-backtracking](v1-sorted-backtracking/README.md) | Sorted backtracking | `O(N^(T/M))` | `O(T/M)` | [▶ animation](v1-sorted-backtracking/animation/index.html) |
+| [v1-build-up-by-sums](v1-build-up-by-sums/README.md) | Build up by sums | `O(T · C)` | `O(T · C)` | [▶ animation](v1-build-up-by-sums/animation/index.html) |
+| [v2-sorted-backtracking](v2-sorted-backtracking/README.md) | Sorted backtracking | `O(N^(T/M))` | `O(T/M)` | [▶ animation](v2-sorted-backtracking/animation/index.html) |

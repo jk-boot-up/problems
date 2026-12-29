@@ -24,9 +24,10 @@ Output: [[1,5]]   (touching intervals overlap)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-then-sweep](v1-sort-then-sweep/README.md) | Sort, then sweep | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-then-sweep/animation/index.html) |
+| [v1-insert-one-after-the-other](v1-insert-one-after-the-other/README.md) | Insert one after the other | `O(n²)` | `O(n)` | [▶ animation](v1-insert-one-after-the-other/animation/index.html) |
+| [v2-sort-then-sweep](v2-sort-then-sweep/README.md) | Sort, then sweep | `O(n log n)` | `O(n)` | [▶ animation](v2-sort-then-sweep/animation/index.html) |

@@ -16,9 +16,10 @@ Swap every two adjacent nodes of a linked list and return its head. Change the l
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-iterative-re-linking](v1-iterative-re-linking/README.md) | Iterative re-linking | `O(n)` | `O(1)` | [▶ animation](v1-iterative-re-linking/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(n)` | `O(n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-iterative-re-linking](v2-iterative-re-linking/README.md) | Iterative re-linking | `O(n)` | `O(1)` | [▶ animation](v2-iterative-re-linking/animation/index.html) |

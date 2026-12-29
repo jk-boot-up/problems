@@ -21,9 +21,11 @@ B: 5 → 6 → 1 ↗          → the node with value 8
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-switching-pointers](v1-switching-pointers/README.md) | Switching pointers | `O(m + n)` | `O(1)` | [▶ animation](v1-switching-pointers/animation/index.html) |
+| [v1-remember-the-nodes](v1-remember-the-nodes/README.md) | Remember the nodes | `O(m + n)` | `O(m)` | [▶ animation](v1-remember-the-nodes/animation/index.html) |
+| [v2-equal-rests](v2-equal-rests/README.md) | Equal rests | `O(m + n)` | `O(1)` | [▶ animation](v2-equal-rests/animation/index.html) |
+| [v3-switching-pointers](v3-switching-pointers/README.md) | Switching pointers | `O(m + n)` | `O(1)` | [▶ animation](v3-switching-pointers/animation/index.html) |

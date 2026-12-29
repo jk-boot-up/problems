@@ -16,9 +16,10 @@ amount = 5, coins = [1,2,5] → 4,   amount = 3, coins = [2] → 0,   amount = 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-unbounded-knapsack-counting](v1-unbounded-knapsack-counting/README.md) | Unbounded knapsack counting | `O(coins · amount)` | `O(amount)` | [▶ animation](v1-unbounded-knapsack-counting/animation/index.html) |
+| [v1-recursion-over-the-coins](v1-recursion-over-the-coins/README.md) | Recursion over the coins | `O(2^(c + a))` | `O(c + a)` | [▶ animation](v1-recursion-over-the-coins/animation/index.html) |
+| [v2-unbounded-knapsack-counting](v2-unbounded-knapsack-counting/README.md) | Unbounded knapsack counting | `O(coins · amount)` | `O(amount)` | [▶ animation](v2-unbounded-knapsack-counting/animation/index.html) |

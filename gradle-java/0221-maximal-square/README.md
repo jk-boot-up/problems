@@ -19,9 +19,10 @@ Given an `m × n` binary matrix of `'0'` and `'1'`, return the **area** of the l
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-on-square-sides](v1-dp-on-square-sides/README.md) | DP on square sides | `O(m·n)` | `O(m·n)` | [▶ animation](v1-dp-on-square-sides/animation/index.html) |
+| [v1-widths-from-the-right](v1-widths-from-the-right/README.md) | Widths from the right | `O(m² · n)` | `O(m · n)` | [▶ animation](v1-widths-from-the-right/animation/index.html) |
+| [v2-dp-on-square-sides](v2-dp-on-square-sides/README.md) | DP on square sides | `O(m·n)` | `O(m·n)` | [▶ animation](v2-dp-on-square-sides/animation/index.html) |

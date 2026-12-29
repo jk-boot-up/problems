@@ -16,9 +16,10 @@ A grid with islands of sizes 1, 3, 4 and 6 → 6
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-flood-fill](v1-dfs-flood-fill/README.md) | DFS flood fill | `O(m·n)` | `O(m·n)` | [▶ animation](v1-dfs-flood-fill/animation/index.html) |
+| [v1-breadth-first-search](v1-breadth-first-search/README.md) | Breadth-first search | `O(m · n)` | `O(m · n)` | [▶ animation](v1-breadth-first-search/animation/index.html) |
+| [v2-dfs-flood-fill](v2-dfs-flood-fill/README.md) | DFS flood fill | `O(m·n)` | `O(m·n)` | [▶ animation](v2-dfs-flood-fill/animation/index.html) |

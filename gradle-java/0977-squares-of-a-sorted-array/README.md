@@ -16,9 +16,10 @@ Given a sorted array (which may contain negatives), return the squares of its va
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-pointers-from-both-ends](v1-two-pointers-from-both-ends/README.md) | Two pointers from both ends | `O(n)` | `O(1)` | [▶ animation](v1-two-pointers-from-both-ends/animation/index.html) |
+| [v1-square-and-sort](v1-square-and-sort/README.md) | Square and sort | `O(n log n)` | `O(log n)` | [▶ animation](v1-square-and-sort/animation/index.html) |
+| [v2-two-pointers-from-both-ends](v2-two-pointers-from-both-ends/README.md) | Two pointers from both ends | `O(n)` | `O(1)` | [▶ animation](v2-two-pointers-from-both-ends/animation/index.html) |

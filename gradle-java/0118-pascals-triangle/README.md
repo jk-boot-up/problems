@@ -16,9 +16,10 @@ numRows = 5 → [[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-row-by-row](v1-row-by-row/README.md) | Row by row | `O(n²)` | `O(1)` | [▶ animation](v1-row-by-row/animation/index.html) |
+| [v2-direct-formula](v2-direct-formula/README.md) | Direct formula | `O(n²)` | `O(1)` | [▶ animation](v2-direct-formula/animation/index.html) |

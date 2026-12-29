@@ -18,9 +18,10 @@ deadends = ["8888"], target = "0009" → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-bfs-over-combinations](v1-bfs-over-combinations/README.md) | BFS over combinations | `O(10⁴ · 8 · 4)` | `O(10⁴)` | [▶ animation](v1-bfs-over-combinations/animation/index.html) |
+| [v2-search-from-both-ends](v2-search-from-both-ends/README.md) | Search from both ends | `O(10⁴ · 8 · 4)` | `O(10⁴)` | [▶ animation](v2-search-from-both-ends/animation/index.html) |

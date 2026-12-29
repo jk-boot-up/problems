@@ -19,9 +19,10 @@ search("pad") → false; search("bad") → true; search(".ad") → true; search(
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-trie-with-wildcard-dfs](v1-trie-with-wildcard-dfs/README.md) | Trie with wildcard DFS | `O(L)` | `O(total letters)` | [▶ animation](v1-trie-with-wildcard-dfs/animation/index.html) |
+| [v1-words-by-length](v1-words-by-length/README.md) | Words by length | `O(k · L)` | `O(total letters)` | [▶ animation](v1-words-by-length/animation/index.html) |
+| [v2-trie-with-wildcard-dfs](v2-trie-with-wildcard-dfs/README.md) | Trie with wildcard DFS | `O(L)` | `O(total letters)` | [▶ animation](v2-trie-with-wildcard-dfs/animation/index.html) |

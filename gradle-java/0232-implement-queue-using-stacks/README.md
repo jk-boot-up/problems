@@ -18,9 +18,10 @@ push(1); push(2); peek() → 1; pop() → 1; empty() → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-stacks-lazy-transfer](v1-two-stacks-lazy-transfer/README.md) | Two stacks, lazy transfer | `O(1)` | `O(n)` | [▶ animation](v1-two-stacks-lazy-transfer/animation/index.html) |
+| [v1-move-at-each-push](v1-move-at-each-push/README.md) | Move at each push | `O(n)` | `O(n)` | [▶ animation](v1-move-at-each-push/animation/index.html) |
+| [v2-two-stacks-lazy-transfer](v2-two-stacks-lazy-transfer/README.md) | Two stacks, lazy transfer | `O(1)` | `O(n)` | [▶ animation](v2-two-stacks-lazy-transfer/animation/index.html) |

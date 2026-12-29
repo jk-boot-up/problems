@@ -19,9 +19,10 @@ obstacles. Return the number of unique paths (it fits in 32 bits).
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-one-rolling-row](v1-one-rolling-row/README.md) | One rolling row | `O(m·n)` | `O(n)` | [▶ animation](v1-one-rolling-row/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(2^(m+n))` | `O(m + n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-one-rolling-row](v2-one-rolling-row/README.md) | One rolling row | `O(m·n)` | `O(n)` | [▶ animation](v2-one-rolling-row/animation/index.html) |

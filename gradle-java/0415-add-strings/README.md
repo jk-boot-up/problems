@@ -18,9 +18,10 @@ Given two non-negative integers as strings, return their sum as a string, withou
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-digit-by-digit-with-carry](v1-digit-by-digit-with-carry/README.md) | Digit-by-digit with carry | `O(max(m, n))` | `O(max(m, n))` | [▶ animation](v1-digit-by-digit-with-carry/animation/index.html) |
+| [v1-pad-with-zeros-first](v1-pad-with-zeros-first/README.md) | Pad with zeros first | `O(max(m, n))` | `O(max(m, n))` | [▶ animation](v1-pad-with-zeros-first/animation/index.html) |
+| [v2-digit-by-digit-with-carry](v2-digit-by-digit-with-carry/README.md) | Digit-by-digit with carry | `O(max(m, n))` | `O(max(m, n))` | [▶ animation](v2-digit-by-digit-with-carry/animation/index.html) |

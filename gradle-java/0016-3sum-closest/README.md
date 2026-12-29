@@ -17,9 +17,10 @@ nums = [0,0,0], target = 1     → 0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-two-pointers](v1-sort-two-pointers/README.md) | Sort + two pointers | `O(n²)` | `O(log n)` | [▶ animation](v1-sort-two-pointers/animation/index.html) |
+| [v1-test-all-triples](v1-test-all-triples/README.md) | Test all triples | `O(n³)` | `O(1)` | [▶ animation](v1-test-all-triples/animation/index.html) |
+| [v2-sort-two-pointers](v2-sort-two-pointers/README.md) | Sort + two pointers | `O(n²)` | `O(log n)` | [▶ animation](v2-sort-two-pointers/animation/index.html) |

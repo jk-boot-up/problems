@@ -17,9 +17,10 @@ nums = [5,7,7,8,8,10]:  target 8 → [3,4],  target 6 → [-1,-1]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-lower-bounds](v1-two-lower-bounds/README.md) | Two lower bounds | `O(log n)` | `O(1)` | [▶ animation](v1-two-lower-bounds/animation/index.html) |
+| [v1-one-pass](v1-one-pass/README.md) | One pass | `O(n)` | `O(1)` | [▶ animation](v1-one-pass/animation/index.html) |
+| [v2-two-lower-bounds](v2-two-lower-bounds/README.md) | Two lower bounds | `O(log n)` | `O(1)` | [▶ animation](v2-two-lower-bounds/animation/index.html) |

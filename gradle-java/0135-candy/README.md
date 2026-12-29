@@ -28,9 +28,10 @@ Output: 4   (1, 2, 1)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-passes](v1-two-passes/README.md) | Two passes | `O(n)` | `O(n)` | [▶ animation](v1-two-passes/animation/index.html) |
+| [v1-correct-until-nothing-changes](v1-correct-until-nothing-changes/README.md) | Correct until nothing changes | `O(n²)` | `O(n)` | [▶ animation](v1-correct-until-nothing-changes/animation/index.html) |
+| [v2-two-passes](v2-two-passes/README.md) | Two passes | `O(n)` | `O(n)` | [▶ animation](v2-two-passes/animation/index.html) |

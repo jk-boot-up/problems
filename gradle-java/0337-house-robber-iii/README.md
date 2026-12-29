@@ -17,9 +17,10 @@ Houses form a binary tree; robbing two directly-linked houses (parent and child)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-post-order-pair-dp](v1-post-order-pair-dp/README.md) | Post-order pair DP | `O(n)` | `O(h)` | [▶ animation](v1-post-order-pair-dp/animation/index.html) |
+| [v1-recursion-with-grandchildren](v1-recursion-with-grandchildren/README.md) | Recursion with grandchildren | `O(2ʰ · n)` | `O(h)` | [▶ animation](v1-recursion-with-grandchildren/animation/index.html) |
+| [v2-post-order-pair-dp](v2-post-order-pair-dp/README.md) | Post-order pair DP | `O(n)` | `O(h)` | [▶ animation](v2-post-order-pair-dp/animation/index.html) |

@@ -205,10 +205,11 @@ def P(**kw):
 
 
 def variants(p):
-    """Earlier, simpler variants first; the problem's own solution is the last (most efficient) version."""
+    """Earlier, simpler variants first; the most efficient one comes last."""
     main = {k: p[k] for k in ("idea", "approach", "java", "trace")}
     main["name"] = p["vname"]
-    vs = [dict(v) for v in p["variants"]] + [main]
+    # "after": later versions that improve on the problem's own solution
+    vs = [dict(v) for v in p["variants"]] + [main] + [dict(v) for v in p.get("after", [])]
     assert len(vs) <= MAX_VARIANTS, f"{p['num']}: at most {MAX_VARIANTS} variants"
     for i, v in enumerate(vs, 1):
         v["v"] = f"v{i}"

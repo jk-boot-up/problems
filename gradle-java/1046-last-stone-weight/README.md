@@ -17,9 +17,10 @@ the last stone, or 0 if none remain.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-max-heap-simulation](v1-max-heap-simulation/README.md) | Max-heap simulation | `O(n log n)` | `O(n)` | [▶ animation](v1-max-heap-simulation/animation/index.html) |
+| [v1-sort-again-each-time](v1-sort-again-each-time/README.md) | Sort again each time | `O(n² log n)` | `O(n)` | [▶ animation](v1-sort-again-each-time/animation/index.html) |
+| [v2-max-heap-simulation](v2-max-heap-simulation/README.md) | Max-heap simulation | `O(n log n)` | `O(n)` | [▶ animation](v2-max-heap-simulation/animation/index.html) |

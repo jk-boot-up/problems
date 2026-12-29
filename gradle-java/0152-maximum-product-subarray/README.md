@@ -16,9 +16,10 @@ Return the largest product of a contiguous non-empty subarray of `nums` (it fits
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-max-and-min-running-products](v1-max-and-min-running-products/README.md) | Max and min running products | `O(n)` | `O(1)` | [▶ animation](v1-max-and-min-running-products/animation/index.html) |
+| [v1-all-subarrays](v1-all-subarrays/README.md) | All subarrays | `O(n²)` | `O(1)` | [▶ animation](v1-all-subarrays/animation/index.html) |
+| [v2-max-and-min-running-products](v2-max-and-min-running-products/README.md) | Max and min running products | `O(n)` | `O(1)` | [▶ animation](v2-max-and-min-running-products/animation/index.html) |

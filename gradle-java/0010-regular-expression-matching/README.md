@@ -19,9 +19,10 @@ s = "aab", p = "c*a*b" → true
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bottom-up-dp](v1-bottom-up-dp/README.md) | Bottom-up DP | `O(m·n)` | `O(m·n)` | [▶ animation](v1-bottom-up-dp/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(2^(m+n))` | `O(m + n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-bottom-up-dp](v2-bottom-up-dp/README.md) | Bottom-up DP | `O(m·n)` | `O(m·n)` | [▶ animation](v2-bottom-up-dp/animation/index.html) |

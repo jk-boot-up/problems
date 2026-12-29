@@ -16,9 +16,10 @@ image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2 → [[2,2,2],[2,2,0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-iterative-dfs](v1-iterative-dfs/README.md) | Iterative DFS | `O(m·n)` | `O(m·n)` | [▶ animation](v1-iterative-dfs/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(m · n)` | `O(m · n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-iterative-dfs](v2-iterative-dfs/README.md) | Iterative DFS | `O(m·n)` | `O(m·n)` | [▶ animation](v2-iterative-dfs/animation/index.html) |

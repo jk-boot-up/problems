@@ -16,9 +16,10 @@ Reverse only the vowels (`a, e, i, o, u` in either case) of `s`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-pointers](v1-two-pointers/README.md) | Two pointers | `O(n)` | `O(n)` | [▶ animation](v1-two-pointers/animation/index.html) |
+| [v1-collect-the-vowels](v1-collect-the-vowels/README.md) | Collect the vowels | `O(n)` | `O(n)` | [▶ animation](v1-collect-the-vowels/animation/index.html) |
+| [v2-two-pointers](v2-two-pointers/README.md) | Two pointers | `O(n)` | `O(n)` | [▶ animation](v2-two-pointers/animation/index.html) |

@@ -18,9 +18,10 @@ Given non-negative integers `nums`, arrange them so they form the largest possib
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-by-concatenation-order](v1-sort-by-concatenation-order/README.md) | Sort by concatenation order | `O(n log n · L)` | `O(n · L)` | [▶ animation](v1-sort-by-concatenation-order/animation/index.html) |
+| [v1-select-the-best-number-each-time](v1-select-the-best-number-each-time/README.md) | Select the best number each time | `O(n² · L)` | `O(n · L)` | [▶ animation](v1-select-the-best-number-each-time/animation/index.html) |
+| [v2-sort-by-concatenation-order](v2-sort-by-concatenation-order/README.md) | Sort by concatenation order | `O(n log n · L)` | `O(n · L)` | [▶ animation](v2-sort-by-concatenation-order/animation/index.html) |

@@ -18,9 +18,10 @@ return the lexicographically smallest. At least one valid itinerary exists.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hierholzer-with-sorted-destinations](v1-hierholzer-with-sorted-destinations/README.md) | Hierholzer with sorted destinations | `O(E log E)` | `O(E)` | [▶ animation](v1-hierholzer-with-sorted-destinations/animation/index.html) |
+| [v1-try-the-tickets-in-order](v1-try-the-tickets-in-order/README.md) | Try the tickets in order | `O(d^E)` | `O(E)` | [▶ animation](v1-try-the-tickets-in-order/animation/index.html) |
+| [v2-hierholzer-with-sorted-destinations](v2-hierholzer-with-sorted-destinations/README.md) | Hierholzer with sorted destinations | `O(E log E)` | `O(E)` | [▶ animation](v2-hierholzer-with-sorted-destinations/animation/index.html) |

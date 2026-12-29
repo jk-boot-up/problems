@@ -26,9 +26,10 @@ Output: 3 → 2 → 1 → 4 → 5
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-iterative-group-reversal](v1-iterative-group-reversal/README.md) | Iterative group reversal | `O(n)` | `O(1)` | [▶ animation](v1-iterative-group-reversal/animation/index.html) |
+| [v1-nodes-in-an-array](v1-nodes-in-an-array/README.md) | Nodes in an array | `O(n)` | `O(n)` | [▶ animation](v1-nodes-in-an-array/animation/index.html) |
+| [v2-iterative-group-reversal](v2-iterative-group-reversal/README.md) | Iterative group reversal | `O(n)` | `O(1)` | [▶ animation](v2-iterative-group-reversal/animation/index.html) |

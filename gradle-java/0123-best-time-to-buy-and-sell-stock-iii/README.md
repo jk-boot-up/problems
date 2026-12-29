@@ -19,9 +19,11 @@ again. Return the maximum profit.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-four-state-machine](v1-four-state-machine/README.md) | Four-state machine | `O(n)` | `O(1)` | [▶ animation](v1-four-state-machine/animation/index.html) |
+| [v1-split-the-time](v1-split-the-time/README.md) | Split the time | `O(n²)` | `O(1)` | [▶ animation](v1-split-the-time/animation/index.html) |
+| [v2-best-trade-before-and-after](v2-best-trade-before-and-after/README.md) | Best trade before and after | `O(n)` | `O(n)` | [▶ animation](v2-best-trade-before-and-after/animation/index.html) |
+| [v3-four-state-machine](v3-four-state-machine/README.md) | Four-state machine | `O(n)` | `O(1)` | [▶ animation](v3-four-state-machine/animation/index.html) |

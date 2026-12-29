@@ -17,9 +17,10 @@ flowerbed = [1,0,0,0,1], n = 2 → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-left-to-right](v1-greedy-left-to-right/README.md) | Greedy left to right | `O(n)` | `O(1)` | [▶ animation](v1-greedy-left-to-right/animation/index.html) |
+| [v1-count-the-gaps](v1-count-the-gaps/README.md) | Count the gaps | `O(n)` | `O(1)` | [▶ animation](v1-count-the-gaps/animation/index.html) |
+| [v2-greedy-left-to-right](v2-greedy-left-to-right/README.md) | Greedy left to right | `O(n)` | `O(1)` | [▶ animation](v2-greedy-left-to-right/animation/index.html) |

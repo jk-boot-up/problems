@@ -16,9 +16,10 @@ A large integer is given as an array of `digits` (most significant first, no lea
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-carry-from-the-right](v1-carry-from-the-right/README.md) | Carry from the right | `O(n)` | `O(1)` | [▶ animation](v1-carry-from-the-right/animation/index.html) |
+| [v1-convert-to-a-large-integer](v1-convert-to-a-large-integer/README.md) | Convert to a large integer | `O(n²)` | `O(n)` | [▶ animation](v1-convert-to-a-large-integer/animation/index.html) |
+| [v2-carry-from-the-right](v2-carry-from-the-right/README.md) | Carry from the right | `O(n)` | `O(1)` | [▶ animation](v2-carry-from-the-right/animation/index.html) |

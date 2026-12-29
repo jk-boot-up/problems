@@ -17,9 +17,11 @@ points = [[3,3],[5,-1],[-2,4]], k = 2   → [[3,3],[-2,4]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-max-heap-of-size-k](v1-max-heap-of-size-k/README.md) | Max-heap of size k | `O(n log k)` | `O(k)` | [▶ animation](v1-max-heap-of-size-k/animation/index.html) |
+| [v1-sort-all-points](v1-sort-all-points/README.md) | Sort all points | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-all-points/animation/index.html) |
+| [v2-max-heap-of-size-k](v2-max-heap-of-size-k/README.md) | Max-heap of size k | `O(n log k)` | `O(k)` | [▶ animation](v2-max-heap-of-size-k/animation/index.html) |
+| [v3-quickselect](v3-quickselect/README.md) | Quickselect | `O(n)` | `O(1)` | [▶ animation](v3-quickselect/animation/index.html) |

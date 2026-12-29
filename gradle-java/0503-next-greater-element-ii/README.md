@@ -16,9 +16,10 @@
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-monotonic-stack-over-two-passes](v1-monotonic-stack-over-two-passes/README.md) | Monotonic stack over two passes | `O(n)` | `O(n)` | [▶ animation](v1-monotonic-stack-over-two-passes/animation/index.html) |
+| [v1-walk-around-for-each-number](v1-walk-around-for-each-number/README.md) | Walk around for each number | `O(n²)` | `O(1)` | [▶ animation](v1-walk-around-for-each-number/animation/index.html) |
+| [v2-monotonic-stack-over-two-passes](v2-monotonic-stack-over-two-passes/README.md) | Monotonic stack over two passes | `O(n)` | `O(n)` | [▶ animation](v2-monotonic-stack-over-two-passes/animation/index.html) |

@@ -1,0 +1,57 @@
+# 16. 3Sum Closest — v1: Test all triples
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Two Pointers &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/3sum-closest/)
+
+## Problem
+
+Find three numbers in `nums` whose sum is closest to `target` and return that sum. Exactly one answer exists.
+
+**Example**
+```
+nums = [-1,2,1,-4], target = 1 → 2   (-1 + 2 + 1)
+nums = [0,0,0], target = 1     → 0
+```
+
+**Constraints**
+* `3 <= nums.length <= 500`
+
+## Approach: Test all triples
+
+> Compute every sum of three numbers and keep the closest one.
+
+**Brute force.** No order is needed, and an exact hit cannot be improved.
+
+* Time: **O(n³)** — all groups of three.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0016/v1/ThreeSumClosest.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0016/v1/ThreeSumClosestTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-sort-two-pointers](../v2-sort-two-pointers/README.md): Sort + two pointers (`O(n²)` time, `O(log n)` space)

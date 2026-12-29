@@ -17,9 +17,10 @@ s = "babgbag", t = "bag"    → 5
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-1d-dp](v1-1d-dp/README.md) | 1D DP | `O(m·n)` | `O(n)` | [▶ animation](v1-1d-dp/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(2^m)` | `O(m)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-1d-dp](v2-1d-dp/README.md) | 1D DP | `O(m·n)` | `O(n)` | [▶ animation](v2-1d-dp/animation/index.html) |

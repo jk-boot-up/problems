@@ -16,9 +16,10 @@ root = [5,3,6,2,4,null,7], key = 3 → [5,4,6,2,null,null,7]  (or [5,2,6,null,4,
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-recursive-delete-with-successor](v1-recursive-delete-with-successor/README.md) | Recursive delete with successor | `O(h)` | `O(h)` | [▶ animation](v1-recursive-delete-with-successor/animation/index.html) |
+| [v1-rebuild-from-the-values](v1-rebuild-from-the-values/README.md) | Rebuild from the values | `O(n)` | `O(n)` | [▶ animation](v1-rebuild-from-the-values/animation/index.html) |
+| [v2-recursive-delete-with-successor](v2-recursive-delete-with-successor/README.md) | Recursive delete with successor | `O(h)` | `O(h)` | [▶ animation](v2-recursive-delete-with-successor/animation/index.html) |

@@ -23,9 +23,10 @@ Output: ["This    is    an",
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-line-packing](v1-greedy-line-packing/README.md) | Greedy line packing | `O(L)` | `O(maxWidth)` | [▶ animation](v1-greedy-line-packing/animation/index.html) |
+| [v1-hand-out-spaces-one-by-one](v1-hand-out-spaces-one-by-one/README.md) | Hand out spaces one by one | `O(L)` | `O(maxWidth)` | [▶ animation](v1-hand-out-spaces-one-by-one/animation/index.html) |
+| [v2-greedy-line-packing](v2-greedy-line-packing/README.md) | Greedy line packing | `O(L)` | `O(maxWidth)` | [▶ animation](v2-greedy-line-packing/animation/index.html) |

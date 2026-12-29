@@ -17,9 +17,10 @@ s = "abab", p = "ab"        → [0,1,2]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-fixed-sliding-window-with-counts](v1-fixed-sliding-window-with-counts/README.md) | Fixed sliding window with counts | `O(n)` | `O(1)` | [▶ animation](v1-fixed-sliding-window-with-counts/animation/index.html) |
+| [v1-sort-each-part](v1-sort-each-part/README.md) | Sort each part | `O(n · m log m)` | `O(m)` | [▶ animation](v1-sort-each-part/animation/index.html) |
+| [v2-fixed-sliding-window-with-counts](v2-fixed-sliding-window-with-counts/README.md) | Fixed sliding window with counts | `O(n)` | `O(1)` | [▶ animation](v2-fixed-sliding-window-with-counts/animation/index.html) |

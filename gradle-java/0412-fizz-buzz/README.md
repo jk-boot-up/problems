@@ -16,9 +16,10 @@ n = 5 → ["1","2","Fizz","4","Buzz"]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-direct-checks](v1-direct-checks/README.md) | Direct checks | `O(n)` | `O(1)` | [▶ animation](v1-direct-checks/animation/index.html) |
+| [v2-append-the-words](v2-append-the-words/README.md) | Append the words | `O(n)` | `O(1)` | [▶ animation](v2-append-the-words/animation/index.html) |

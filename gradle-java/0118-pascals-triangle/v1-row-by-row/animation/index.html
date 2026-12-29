@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-row-by-row/animation/index.html">v1 · Row by row</a><a class="" href="../../v2-direct-formula/animation/index.html">v2 · Direct formula</a></nav>
   </nav>
 </header>
 <main>
@@ -255,7 +255,7 @@ public class PascalsTriangle {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-row-by-row/animation/index.html">v1</a></td><td>Row by row</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-direct-formula/animation/index.html">v2</a></td><td>Direct formula</td><td><code>O(n²)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Build from the previous row.</strong> Row <code>i</code> has <code>i + 1</code> values: 1 at both ends, <code>prev[j-1] + prev[j]</code> in between.</p>
 <ul><li>Time: <strong>O(n²)</strong> — n rows of up to n values.</li><li>Space: <strong>O(1)</strong> — apart from the output.</li></ul></div>
   </section>

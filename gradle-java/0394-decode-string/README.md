@@ -16,9 +16,10 @@ Decode a string encoded as `k[encoded]`, meaning `encoded` repeated `k` times. E
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-stacks](v1-two-stacks/README.md) | Two stacks | `O(output)` | `O(output)` | [▶ animation](v1-two-stacks/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(output)` | `O(output)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-two-stacks](v2-two-stacks/README.md) | Two stacks | `O(output)` | `O(output)` | [▶ animation](v2-two-stacks/animation/index.html) |

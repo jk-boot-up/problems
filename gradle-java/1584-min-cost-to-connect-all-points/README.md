@@ -18,9 +18,10 @@ Connect all `points` (2-D, integer coordinates) so every pair is linked by some 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-prim-s-algorithm-dense-o-n](v1-prim-s-algorithm-dense-o-n/README.md) | Prim's algorithm (dense O(n²)) | `O(n²)` | `O(n)` | [▶ animation](v1-prim-s-algorithm-dense-o-n/animation/index.html) |
+| [v1-sort-all-connections](v1-sort-all-connections/README.md) | Sort all connections | `O(n² log n)` | `O(n²)` | [▶ animation](v1-sort-all-connections/animation/index.html) |
+| [v2-prim-s-algorithm-dense-o-n](v2-prim-s-algorithm-dense-o-n/README.md) | Prim's algorithm (dense O(n²)) | `O(n²)` | `O(n)` | [▶ animation](v2-prim-s-algorithm-dense-o-n/animation/index.html) |

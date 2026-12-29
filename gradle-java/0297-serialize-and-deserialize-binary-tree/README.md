@@ -17,9 +17,10 @@ exactly. Any format is allowed.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-preorder-with-null-markers](v1-preorder-with-null-markers/README.md) | Preorder with null markers | `O(n)` | `O(n)` | [▶ animation](v1-preorder-with-null-markers/animation/index.html) |
+| [v1-explicit-stack](v1-explicit-stack/README.md) | Explicit stack | `O(n)` | `O(n)` | [▶ animation](v1-explicit-stack/animation/index.html) |
+| [v2-preorder-with-null-markers](v2-preorder-with-null-markers/README.md) | Preorder with null markers | `O(n)` | `O(n)` | [▶ animation](v2-preorder-with-null-markers/animation/index.html) |

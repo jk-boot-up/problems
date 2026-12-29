@@ -16,9 +16,10 @@ Return the length of the longest **palindromic subsequence** of `s`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-interval-dp](v1-interval-dp/README.md) | Interval DP | `O(n²)` | `O(n²)` | [▶ animation](v1-interval-dp/animation/index.html) |
+| [v1-recursion-from-both-ends](v1-recursion-from-both-ends/README.md) | Recursion from both ends | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-recursion-from-both-ends/animation/index.html) |
+| [v2-interval-dp](v2-interval-dp/README.md) | Interval DP | `O(n²)` | `O(n²)` | [▶ animation](v2-interval-dp/animation/index.html) |

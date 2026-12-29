@@ -16,9 +16,10 @@ Multiply two non-negative integers given as strings and return the product as a 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-grade-school-multiplication](v1-grade-school-multiplication/README.md) | Grade-school multiplication | `O(m·n)` | `O(m + n)` | [▶ animation](v1-grade-school-multiplication/animation/index.html) |
+| [v1-add-shifted-partial-products](v1-add-shifted-partial-products/README.md) | Add shifted partial products | `O(n · (m + n))` | `O(m + n)` | [▶ animation](v1-add-shifted-partial-products/animation/index.html) |
+| [v2-grade-school-multiplication](v2-grade-school-multiplication/README.md) | Grade-school multiplication | `O(m·n)` | `O(m + n)` | [▶ animation](v2-grade-school-multiplication/animation/index.html) |

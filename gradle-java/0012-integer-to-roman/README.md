@@ -24,9 +24,10 @@ Output: "LVIII"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-value-table](v1-greedy-value-table/README.md) | Greedy value table | `O(1)` | `O(1)` | [▶ animation](v1-greedy-value-table/animation/index.html) |
+| [v1-one-table-per-decimal-place](v1-one-table-per-decimal-place/README.md) | One table per decimal place | `O(1)` | `O(1)` | [▶ animation](v1-one-table-per-decimal-place/animation/index.html) |
+| [v2-greedy-value-table](v2-greedy-value-table/README.md) | Greedy value table | `O(1)` | `O(1)` | [▶ animation](v2-greedy-value-table/animation/index.html) |

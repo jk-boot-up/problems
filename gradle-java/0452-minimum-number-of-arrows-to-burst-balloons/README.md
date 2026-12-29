@@ -30,9 +30,10 @@ Output: 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-by-end-point](v1-greedy-by-end-point/README.md) | Greedy by end point | `O(n log n)` | `O(log n)` | [▶ animation](v1-greedy-by-end-point/animation/index.html) |
+| [v1-shrink-the-common-part](v1-shrink-the-common-part/README.md) | Shrink the common part | `O(n log n)` | `O(log n)` | [▶ animation](v1-shrink-the-common-part/animation/index.html) |
+| [v2-greedy-by-end-point](v2-greedy-by-end-point/README.md) | Greedy by end point | `O(n log n)` | `O(log n)` | [▶ animation](v2-greedy-by-end-point/animation/index.html) |

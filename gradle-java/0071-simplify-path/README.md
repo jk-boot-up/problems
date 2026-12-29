@@ -32,9 +32,10 @@ Output: "/.../b/d"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-stack-of-directories](v1-stack-of-directories/README.md) | Stack of directories | `O(n)` | `O(n)` | [▶ animation](v1-stack-of-directories/animation/index.html) |
+| [v1-from-the-right](v1-from-the-right/README.md) | From the right | `O(n)` | `O(n)` | [▶ animation](v1-from-the-right/animation/index.html) |
+| [v2-stack-of-directories](v2-stack-of-directories/README.md) | Stack of directories | `O(n)` | `O(n)` | [▶ animation](v2-stack-of-directories/animation/index.html) |

@@ -17,9 +17,10 @@ Reorder `L0 → L1 → … → Ln` into `L0 → Ln → L1 → Ln-1 → L2 → �
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-split-reverse-merge](v1-split-reverse-merge/README.md) | Split, reverse, merge | `O(n)` | `O(1)` | [▶ animation](v1-split-reverse-merge/animation/index.html) |
+| [v1-nodes-in-an-array](v1-nodes-in-an-array/README.md) | Nodes in an array | `O(n)` | `O(n)` | [▶ animation](v1-nodes-in-an-array/animation/index.html) |
+| [v2-split-reverse-merge](v2-split-reverse-merge/README.md) | Split, reverse, merge | `O(n)` | `O(1)` | [▶ animation](v2-split-reverse-merge/animation/index.html) |

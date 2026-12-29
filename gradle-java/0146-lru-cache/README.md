@@ -21,9 +21,10 @@ put(4,4) evicts 1; get(1) → -1; get(3) → 3; get(4) → 4
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-map-doubly-linked-list](v1-hash-map-doubly-linked-list/README.md) | Hash map + doubly linked list | `O(1)` | `O(capacity)` | [▶ animation](v1-hash-map-doubly-linked-list/animation/index.html) |
+| [v1-list-in-order-of-use](v1-list-in-order-of-use/README.md) | List in order of use | `O(capacity)` | `O(capacity)` | [▶ animation](v1-list-in-order-of-use/animation/index.html) |
+| [v2-hash-map-doubly-linked-list](v2-hash-map-doubly-linked-list/README.md) | Hash map + doubly linked list | `O(1)` | `O(capacity)` | [▶ animation](v2-hash-map-doubly-linked-list/animation/index.html) |

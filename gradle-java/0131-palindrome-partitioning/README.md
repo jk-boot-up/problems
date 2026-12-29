@@ -16,9 +16,10 @@ Partition `s` so that every piece is a palindrome. Return all such partitions.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-backtracking-over-prefixes](v1-backtracking-over-prefixes/README.md) | Backtracking over prefixes | `O(n · 2ⁿ)` | `O(n)` | [▶ animation](v1-backtracking-over-prefixes/animation/index.html) |
+| [v1-all-cuts-as-bits](v1-all-cuts-as-bits/README.md) | All cuts as bits | `O(n · 2ⁿ)` | `O(n)` | [▶ animation](v1-all-cuts-as-bits/animation/index.html) |
+| [v2-backtracking-over-prefixes](v2-backtracking-over-prefixes/README.md) | Backtracking over prefixes | `O(n · 2ⁿ)` | `O(n)` | [▶ animation](v2-backtracking-over-prefixes/animation/index.html) |

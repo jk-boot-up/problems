@@ -18,9 +18,10 @@ as 1). Burst all balloons to collect the maximum total.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-interval-dp-on-the-last-balloon](v1-interval-dp-on-the-last-balloon/README.md) | Interval DP on the last balloon | `O(n³)` | `O(n²)` | [▶ animation](v1-interval-dp-on-the-last-balloon/animation/index.html) |
+| [v1-try-all-orders](v1-try-all-orders/README.md) | Try all orders | `O(n! · n)` | `O(n²)` | [▶ animation](v1-try-all-orders/animation/index.html) |
+| [v2-interval-dp-on-the-last-balloon](v2-interval-dp-on-the-last-balloon/README.md) | Interval DP on the last balloon | `O(n³)` | `O(n²)` | [▶ animation](v2-interval-dp-on-the-last-balloon/animation/index.html) |

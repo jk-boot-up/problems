@@ -18,9 +18,10 @@ nums1 = [2,4],   nums2 = [1,2,3,4] → [3,-1]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-monotonic-stack-hash-map](v1-monotonic-stack-hash-map/README.md) | Monotonic stack + hash map | `O(m + n)` | `O(n)` | [▶ animation](v1-monotonic-stack-hash-map/animation/index.html) |
+| [v1-search-and-look-right](v1-search-and-look-right/README.md) | Search and look right | `O(m · n)` | `O(1)` | [▶ animation](v1-search-and-look-right/animation/index.html) |
+| [v2-monotonic-stack-hash-map](v2-monotonic-stack-hash-map/README.md) | Monotonic stack + hash map | `O(m + n)` | `O(n)` | [▶ animation](v2-monotonic-stack-hash-map/animation/index.html) |

@@ -17,9 +17,10 @@ explodes; equal sizes both explode. Return the asteroids left after all collisio
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-stack-of-survivors](v1-stack-of-survivors/README.md) | Stack of survivors | `O(n)` | `O(n)` | [▶ animation](v1-stack-of-survivors/animation/index.html) |
+| [v1-search-the-next-collision](v1-search-the-next-collision/README.md) | Search the next collision | `O(n²)` | `O(n)` | [▶ animation](v1-search-the-next-collision/animation/index.html) |
+| [v2-stack-of-survivors](v2-stack-of-survivors/README.md) | Stack of survivors | `O(n)` | `O(n)` | [▶ animation](v2-stack-of-survivors/animation/index.html) |
