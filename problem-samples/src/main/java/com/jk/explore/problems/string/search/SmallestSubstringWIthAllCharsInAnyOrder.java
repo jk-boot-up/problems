@@ -25,7 +25,7 @@ public class SmallestSubstringWIthAllCharsInAnyOrder {
             char current = text.charAt(rightIndex);
             int charCount = charMatchTracker.getOrDefault(current, 0);
             charMatchTracker.put(current, charCount + 1);
-            if(patternCharCountMap.containsKey(current) && patternCharCountMap.get(current) == charMatchTracker.get(current)) {
+            if(patternCharCountMap.containsKey(current) && patternCharCountMap.get(current).equals(charMatchTracker.get(current))) {
                 charMatchCount ++;
             }
             while (leftIndex <= rightIndex && charMatchCount == charMatchCountRequired) {

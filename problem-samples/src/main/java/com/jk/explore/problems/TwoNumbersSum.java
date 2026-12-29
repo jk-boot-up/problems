@@ -67,6 +67,9 @@ public class TwoNumbersSum {
         public DigitLinkedList getLinkedList(Integer number) {
             DigitLinkedList linkedList = new DigitLinkedList();
             Integer temp = number;
+            if(temp == 0) {
+                linkedList.addLast(0);
+            }
             while(temp > 0) {
                 int digit = temp % 10;
                 temp = temp / 10;

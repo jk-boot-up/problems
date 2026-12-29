@@ -41,6 +41,9 @@ public class PalindromeProblems {
 
     public String longestPalindrome(String string) {
         List<String> allSubStrings = getAllSubStrings(string);
+        if(allSubStrings == null) {
+            return null;
+        }
         Map<String, Integer> palindromes = new HashMap<>();
         String largestPalindrome = null;
         for(String subString : allSubStrings) {

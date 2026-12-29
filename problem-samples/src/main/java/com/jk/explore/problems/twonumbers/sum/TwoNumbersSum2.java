@@ -13,13 +13,13 @@ public class TwoNumbersSum2 {
         while(firstList != null || secondList != null) {
             digit1 =  firstList != null ? firstList.value : 0;
             digit2 = secondList != null ? secondList.value : 0;
-            sum = digit1 + digit2;
-            digit = (digit1 + digit2 + carrier) % 10;
+            sum = digit1 + digit2 + carrier;
+            digit = sum % 10;
             carrier = sum / 10;
             currentNode.next = new Node(digit, null);
             currentNode = currentNode.next;
-            firstList = firstList.next;
-            secondList = secondList.next;
+            firstList = firstList != null ? firstList.next : null;
+            secondList = secondList != null ? secondList.next : null;
         }
         if(carrier != 0) {
             currentNode.next = new Node(carrier, null);

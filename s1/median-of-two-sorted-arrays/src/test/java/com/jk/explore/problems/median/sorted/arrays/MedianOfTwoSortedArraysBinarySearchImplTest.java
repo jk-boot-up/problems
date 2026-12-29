@@ -57,7 +57,9 @@ public class MedianOfTwoSortedArraysBinarySearchImplTest {
         Stream.of(input.split(":|")).collect(Collectors.toList());
     }
 
-
-
-
+    @Test
+    public void largeNumbersDoNotOverflow() {
+        org.junit.jupiter.api.Assertions.assertEquals(2_000_000_000.5,
+                new MedianOfTwoSortedArraysBinarySearchImpl().median(new int[] {2_000_000_000}, new int[] {2_000_000_001}));
+    }
 }

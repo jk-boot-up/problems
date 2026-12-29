@@ -51,7 +51,7 @@ public class MedianOfTwoSortedArraysBinarySearchImpl implements MedianOfTwoSorte
             printPartitions(arrayA, sizeOfLeftPartitionOfA, sizeOfRightPartitionOfA, arrayB, sizeOfLeftPartitionOfB, sizeOfRightPartitionOfB);
             if(maxInLeftPartitionOfA <= minInRightPartitionOfB && maxInLeftPartitionOfB <= minInRightPartitionOfA) {
                 if((bLength + aLength) % 2 == 0) {
-                    return (max(maxInLeftPartitionOfA, maxInLeftPartitionOfB) + Math.min(minInRightPartitionOfA, minInRightPartitionOfB))/2.0;
+                    return ((long) max(maxInLeftPartitionOfA, maxInLeftPartitionOfB) + Math.min(minInRightPartitionOfA, minInRightPartitionOfB))/2.0;
                 } else {
                     return max(maxInLeftPartitionOfA, maxInLeftPartitionOfB);
                 }

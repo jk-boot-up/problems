@@ -76,4 +76,9 @@ public class TwoNumbersSumTest {
         Assertions.assertEquals(21, sum);
     }
 
+    @Test
+    public void zeroPlusZero() {
+        TwoNumbersSum.Util util = new TwoNumbersSum.Util();
+        org.junit.jupiter.api.Assertions.assertEquals(0, util.getNumber(util.add(util.getLinkedList(0), util.getLinkedList(0))).intValue());
+    }
 }

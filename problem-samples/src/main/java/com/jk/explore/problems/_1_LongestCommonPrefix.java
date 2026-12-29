@@ -8,15 +8,16 @@ import java.util.stream.IntStream;
 public class _1_LongestCommonPrefix {
 
     public String lcp(String[] strings) {
-        if (strings == null || strings.length == 0 || strings.length == 1) {
-            return null;
+        if (strings == null || strings.length == 0) {
+            return "";
         }
+        String prefix = strings[0];
         for(String string : strings) {
-
+            while(!string.startsWith(prefix)) {
+                prefix = prefix.substring(0, prefix.length() - 1);
+            }
         }
-
-        return null;
-
+        return prefix;
     }
 
     public List<String> getAllPrefixStrings(String string) {

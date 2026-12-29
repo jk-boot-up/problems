@@ -84,4 +84,12 @@ public class SumImplTest {
         assertEquals(expected, actual);
     }
 
+    @Test
+    public void carryIsAppliedOnceAndSumOfTenCarries() {
+        java.util.function.Function<Integer[], java.util.LinkedList<Integer>> list = d -> new java.util.LinkedList<>(java.util.Arrays.asList(d));
+        org.junit.jupiter.api.Assertions.assertEquals(list.apply(new Integer[] {0, 1}),
+                new SumImpl().add(list.apply(new Integer[] {5}), list.apply(new Integer[] {5})));
+        org.junit.jupiter.api.Assertions.assertEquals(list.apply(new Integer[] {1, 3, 2}),
+                new SumImpl().add(list.apply(new Integer[] {6, 1, 1}), list.apply(new Integer[] {5, 1, 1})));
+    }
 }

@@ -28,6 +28,7 @@ public class LongestSubString {
             if (characterSet.contains(currentChar)) {
                 return false;
             }
+            characterSet.add(currentChar);
         }
         return true;
     }
@@ -45,6 +46,6 @@ public class LongestSubString {
                 }
             }
         }
-        return 0;
+        return maxUniqueSubStringLength;
     }
 }

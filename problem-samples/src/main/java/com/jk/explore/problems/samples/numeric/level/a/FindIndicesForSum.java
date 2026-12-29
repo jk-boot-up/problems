@@ -29,10 +29,9 @@ public class FindIndicesForSum {
         IntStream.range(0, nums.length).forEach(index -> inputMapWithIndex.put(nums[index], index));
 
         OptionalInt firstIndex = IntStream.range(0, nums.length).filter(value -> {
-            if (inputMapWithIndex.containsKey(target - nums[value])) {
-                return true;
-            }
-            return false;}).findFirst();
+            // the same element must not be used twice
+            Integer otherIndex = inputMapWithIndex.get(target - nums[value]);
+            return otherIndex != null && otherIndex != value;}).findFirst();
 
 
         if (firstIndex.isPresent()) {
@@ -43,14 +42,17 @@ public class FindIndicesForSum {
 
 
     public int[] getIndicesForSum(List<Integer> numbers, Integer sum) {
+        if(numbers == null || sum == null) {
+            return null;
+        }
         final Map<Integer, Integer> numberIndexMap = new HashMap<>();
-        numbers.stream().forEach(i-> {
-            int number1 = i;
-            int number2 = sum - i;
-            numberIndexMap.containsKey(number2) ;
-
-        });
-
+        for(int index=0; index < numbers.size(); index++) {
+            Integer otherIndex = numberIndexMap.get(sum - numbers.get(index));
+            if(otherIndex != null) {
+                return new int[] {otherIndex, index};
+            }
+            numberIndexMap.put(numbers.get(index), index);
+        }
         return null;
 
     }

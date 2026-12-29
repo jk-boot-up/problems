@@ -25,16 +25,8 @@ public class SumImpl implements Sum {
     }
 
     private int updateSumAndGetCarry(int digit1, int digit2, int carry, LinkedList<Integer> sum) {
-        int digit;
-        int digitsSum;
-        digitsSum = digit1 + digit2 + carry;
-        if(digitsSum > 10) {
-            digit = digitsSum % 10;
-            carry = digitsSum / 10;
-        } else {
-            digit = digitsSum;
-        }
-        sum.add(digit);
-        return carry;
+        int digitsSum = digit1 + digit2 + carry;
+        sum.add(digitsSum % 10);
+        return digitsSum / 10;
     }
 }

@@ -13,4 +13,11 @@ public class ZigzagConversionTest {
         String expected = "PAHNAPLSIIGYIR";
         Assertions.assertEquals(results, expected);
     }
+
+    @Test
+    public void otherRowCounts() {
+        ZigzagConversion cut = new ZigzagConversion();
+        Assertions.assertEquals("PINALSIGYAHRPI", cut.zigzag("PAYPALISHIRING", 4));
+        Assertions.assertEquals("AB", cut.zigzag("AB", 1));
+    }
 }

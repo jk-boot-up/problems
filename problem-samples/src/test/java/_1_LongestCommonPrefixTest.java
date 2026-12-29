@@ -15,4 +15,14 @@ public class _1_LongestCommonPrefixTest {
         Assertions.assertEquals(expected.size(), prefixes.size());
         Assertions.assertTrue(prefixes.containsAll(expected));
     }
+
+    @Test
+    public void lcp() {
+        _1_LongestCommonPrefix cut = new _1_LongestCommonPrefix();
+        Assertions.assertEquals("fl", cut.lcp(new String[] {"flower", "flow", "flight"}));
+        Assertions.assertEquals("", cut.lcp(new String[] {"dog", "racecar", "car"}));
+        Assertions.assertEquals("a", cut.lcp(new String[] {"a"}));
+        Assertions.assertEquals("", cut.lcp(new String[] {}));
+        Assertions.assertEquals("", cut.lcp(null));
+    }
 }

@@ -47,7 +47,7 @@ public class MedianOfTwoSortedArraysBruteForceImpl implements MedianOfTwoSortedA
         int length = elements.length;
         int index = length / 2;
         if(length % 2 == 0) {
-            return (double) (elements[index] + elements[index - 1]) / 2;
+            return ((double) elements[index] + elements[index - 1]) / 2;
         } else {
             return  elements[index];
         }

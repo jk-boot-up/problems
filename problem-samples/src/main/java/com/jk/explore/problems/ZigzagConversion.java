@@ -5,6 +5,9 @@ import java.util.stream.IntStream;
 public class ZigzagConversion {
 
     public String zigzag(String text, int rows) {
+        if(rows == 1) {
+            return text;
+        }
         StringBuffer[] buffers = new StringBuffer[rows];
         IntStream.range(0, buffers.length).forEach(index -> buffers[index] = new StringBuffer());
         int currentRow = 0;

@@ -41,4 +41,12 @@ public class FindIndicesForSumTest {
         Assertions.assertNull(indices);
     }
 
+    @Test
+    public void sameElementIsNotUsedTwice() {
+        FindIndicesForSum cut = new FindIndicesForSum();
+        org.junit.jupiter.api.Assertions.assertArrayEquals(new int[] {1, 2}, cut.getIndicesWhoseElementsSumsToTargetWithMap(new int[] {3, 2, 4}, 6));
+        org.junit.jupiter.api.Assertions.assertArrayEquals(new int[] {1, 2}, cut.getIndicesForSum(java.util.Arrays.asList(3, 2, 4), 6));
+        org.junit.jupiter.api.Assertions.assertArrayEquals(new int[] {0, 1}, cut.getIndicesForSum(java.util.Arrays.asList(3, 3), 6));
+        org.junit.jupiter.api.Assertions.assertNull(cut.getIndicesForSum(java.util.Arrays.asList(1, 2), 6));
+    }
 }
