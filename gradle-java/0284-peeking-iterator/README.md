@@ -20,9 +20,10 @@ next() → 1, peek() → 2, next() → 2, next() → 3, hasNext() → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-cache-the-next-element](v1-cache-the-next-element/README.md) | Cache the next element | `O(1)` | `O(1)` | [▶ animation](v1-cache-the-next-element/animation/index.html) |
+| [v1-copy-everything](v1-copy-everything/README.md) | Copy everything | `O(n)` | `O(n)` | [▶ animation](v1-copy-everything/animation/index.html) |
+| [v2-cache-the-next-element](v2-cache-the-next-element/README.md) | Cache the next element | `O(1)` | `O(1)` | [▶ animation](v2-cache-the-next-element/animation/index.html) |

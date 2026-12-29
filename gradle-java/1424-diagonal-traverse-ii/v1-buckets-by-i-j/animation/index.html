@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-buckets-by-i-j/animation/index.html">v1 · Buckets by i + j</a><a class="" href="../../v2-breadth-first-search/animation/index.html">v2 · Breadth-first search</a></nav>
   </nav>
 </header>
 <main>
@@ -261,7 +261,7 @@ public class DiagonalTraverseII {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-buckets-by-i-j/animation/index.html">v1</a></td><td>Buckets by i + j</td><td><code>O(N)</code></td><td><code>O(N)</code></td></tr><tr class=""><td><a href="../../v2-breadth-first-search/animation/index.html">v2</a></td><td>Breadth-first search</td><td><code>O(N)</code></td><td><code>O(d)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Group by diagonal.</strong> Element <code>(i, j)</code> belongs to diagonal <code>i + j</code>. Walk the rows from the <strong>last</strong> to the first and append each element to its diagonal's bucket: within a bucket the larger <code>i</code> comes first, which is the bottom-left-to-top-right order. Concatenate the buckets. Only existing cells are touched, which matters for very jagged input.</p>
 <ul><li>Time: <strong>O(N)</strong> — <code>N</code> elements.</li><li>Space: <strong>O(N)</strong> — the buckets.</li></ul></div>
   </section>

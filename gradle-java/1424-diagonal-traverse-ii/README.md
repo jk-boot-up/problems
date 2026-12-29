@@ -18,9 +18,10 @@ Given a jagged 2-D list `nums` (rows may have different lengths), return all ele
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-buckets-by-i-j](v1-buckets-by-i-j/README.md) | Buckets by i + j | `O(N)` | `O(N)` | [▶ animation](v1-buckets-by-i-j/animation/index.html) |
+| [v2-breadth-first-search](v2-breadth-first-search/README.md) | Breadth-first search | `O(N)` | `O(d)` | [▶ animation](v2-breadth-first-search/animation/index.html) |

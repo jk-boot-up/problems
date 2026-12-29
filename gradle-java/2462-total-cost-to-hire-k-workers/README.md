@@ -18,9 +18,10 @@ costs = [1,2,4,1], k = 3, candidates = 3               → 4
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-heaps-from-both-ends](v1-two-heaps-from-both-ends/README.md) | Two heaps from both ends | `O((k + candidates) log candidates)` | `O(candidates)` | [▶ animation](v1-two-heaps-from-both-ends/animation/index.html) |
+| [v1-search-the-candidates-each-time](v1-search-the-candidates-each-time/README.md) | Search the candidates each time | `O(k · n)` | `O(n)` | [▶ animation](v1-search-the-candidates-each-time/animation/index.html) |
+| [v2-two-heaps-from-both-ends](v2-two-heaps-from-both-ends/README.md) | Two heaps from both ends | `O((k + candidates) log candidates)` | `O(candidates)` | [▶ animation](v2-two-heaps-from-both-ends/animation/index.html) |

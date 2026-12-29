@@ -17,9 +17,10 @@ Given unique salaries, return the average excluding the minimum and the maximum 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-single-pass](v1-single-pass/README.md) | Single pass | `O(n)` | `O(1)` | [▶ animation](v1-single-pass/animation/index.html) |
+| [v1-sort-first](v1-sort-first/README.md) | Sort first | `O(n log n)` | `O(1)` | [▶ animation](v1-sort-first/animation/index.html) |
+| [v2-single-pass](v2-single-pass/README.md) | Single pass | `O(n)` | `O(1)` | [▶ animation](v2-single-pass/animation/index.html) |

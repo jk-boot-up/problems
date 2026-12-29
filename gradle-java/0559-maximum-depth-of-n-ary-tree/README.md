@@ -18,9 +18,10 @@ The tree uses `NaryMaxDepth.Node`, which has `val` and `children`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-recursive-depth](v1-recursive-depth/README.md) | Recursive depth | `O(n)` | `O(h)` | [▶ animation](v1-recursive-depth/animation/index.html) |
+| [v2-level-by-level](v2-level-by-level/README.md) | Level by level | `O(n)` | `O(w)` | [▶ animation](v2-level-by-level/animation/index.html) |

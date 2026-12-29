@@ -19,9 +19,10 @@ elements, also count). Return the length of the longest wiggle **subsequence** o
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-up-down-greedy](v1-up-down-greedy/README.md) | Up/down greedy | `O(n)` | `O(1)` | [▶ animation](v1-up-down-greedy/animation/index.html) |
+| [v1-best-subsequence-ending-here](v1-best-subsequence-ending-here/README.md) | Best subsequence ending here | `O(n²)` | `O(n)` | [▶ animation](v1-best-subsequence-ending-here/animation/index.html) |
+| [v2-up-down-greedy](v2-up-down-greedy/README.md) | Up/down greedy | `O(n)` | `O(1)` | [▶ animation](v2-up-down-greedy/animation/index.html) |

@@ -18,9 +18,10 @@ the largest `s[k]`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-walk-each-cycle-once](v1-walk-each-cycle-once/README.md) | Walk each cycle once | `O(n)` | `O(n)` | [▶ animation](v1-walk-each-cycle-once/animation/index.html) |
+| [v1-walk-from-every-start](v1-walk-from-every-start/README.md) | Walk from every start | `O(n²)` | `O(1)` | [▶ animation](v1-walk-from-every-start/animation/index.html) |
+| [v2-walk-each-cycle-once](v2-walk-each-cycle-once/README.md) | Walk each cycle once | `O(n)` | `O(n)` | [▶ animation](v2-walk-each-cycle-once/animation/index.html) |

@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-per-bit-counting/animation/index.html">v1 · Per-bit counting</a><a class="" href="../../v2-handle-all-bits-at-once/animation/index.html">v2 · Handle all bits at once</a></nav>
   </nav>
 </header>
 <main>
@@ -253,7 +253,7 @@ public class MinimumFlips {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-per-bit-counting/animation/index.html">v1</a></td><td>Per-bit counting</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-handle-all-bits-at-once/animation/index.html">v2</a></td><td>Handle all bits at once</td><td><code>O(1)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Independent bits.</strong> For each of 31 bits: if <code>c</code>'s bit is 1 and both <code>a</code>, <code>b</code> bits are 0, one flip; if <code>c</code>'s bit is 0, flip every 1 bit in <code>a</code> and <code>b</code> there.</p>
 <ul><li>Time: <strong>O(1)</strong> — 31 bits.</li><li>Space: <strong>O(1)</strong> — a counter.</li></ul></div>
   </section>

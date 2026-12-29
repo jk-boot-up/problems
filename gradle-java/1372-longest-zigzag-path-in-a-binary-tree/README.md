@@ -17,9 +17,10 @@ A zigzag path alternates between left and right child moves. Its length is the n
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-with-two-lengths](v1-dfs-with-two-lengths/README.md) | DFS with two lengths | `O(n)` | `O(h)` | [▶ animation](v1-dfs-with-two-lengths/animation/index.html) |
+| [v1-walk-from-every-node](v1-walk-from-every-node/README.md) | Walk from every node | `O(n · h)` | `O(h)` | [▶ animation](v1-walk-from-every-node/animation/index.html) |
+| [v2-dfs-with-two-lengths](v2-dfs-with-two-lengths/README.md) | DFS with two lengths | `O(n)` | `O(h)` | [▶ animation](v2-dfs-with-two-lengths/animation/index.html) |

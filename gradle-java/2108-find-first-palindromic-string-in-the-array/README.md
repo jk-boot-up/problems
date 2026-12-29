@@ -18,9 +18,10 @@ Return the first string in `words` that is a palindrome, or `""` if there is non
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-pointer-check-per-word](v1-two-pointer-check-per-word/README.md) | Two-pointer check per word | `O(total length)` | `O(1)` | [▶ animation](v1-two-pointer-check-per-word/animation/index.html) |
+| [v1-compare-with-the-reversed-word](v1-compare-with-the-reversed-word/README.md) | Compare with the reversed word | `O(L)` | `O(w)` | [▶ animation](v1-compare-with-the-reversed-word/animation/index.html) |
+| [v2-two-pointer-check-per-word](v2-two-pointer-check-per-word/README.md) | Two-pointer check per word | `O(total length)` | `O(1)` | [▶ animation](v2-two-pointer-check-per-word/animation/index.html) |

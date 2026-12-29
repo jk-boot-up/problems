@@ -18,9 +18,10 @@ Change every node's value in a BST to the sum of its original value and all valu
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-reverse-in-order-with-a-running-sum](v1-reverse-in-order-with-a-running-sum/README.md) | Reverse in-order with a running sum | `O(n)` | `O(h)` | [▶ animation](v1-reverse-in-order-with-a-running-sum/animation/index.html) |
+| [v1-collect-the-nodes-in-order](v1-collect-the-nodes-in-order/README.md) | Collect the nodes in order | `O(n)` | `O(n)` | [▶ animation](v1-collect-the-nodes-in-order/animation/index.html) |
+| [v2-reverse-in-order-with-a-running-sum](v2-reverse-in-order-with-a-running-sum/README.md) | Reverse in-order with a running sum | `O(n)` | `O(h)` | [▶ animation](v2-reverse-in-order-with-a-running-sum/animation/index.html) |

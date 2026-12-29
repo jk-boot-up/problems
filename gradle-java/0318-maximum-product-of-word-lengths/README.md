@@ -18,9 +18,10 @@ Return the maximum value of `length(a) * length(b)` over two words of `words` th
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-letter-bitmasks](v1-letter-bitmasks/README.md) | Letter bitmasks | `O(L + n²)` | `O(n)` | [▶ animation](v1-letter-bitmasks/animation/index.html) |
+| [v1-compare-the-letters-directly](v1-compare-the-letters-directly/README.md) | Compare the letters directly | `O(L²)` | `O(1)` | [▶ animation](v1-compare-the-letters-directly/animation/index.html) |
+| [v2-letter-bitmasks](v2-letter-bitmasks/README.md) | Letter bitmasks | `O(L + n²)` | `O(n)` | [▶ animation](v2-letter-bitmasks/animation/index.html) |

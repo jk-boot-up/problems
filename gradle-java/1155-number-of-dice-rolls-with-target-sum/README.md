@@ -18,9 +18,10 @@ n = 30, k = 30, target = 500 → 222616187
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-over-dice-and-sums](v1-dp-over-dice-and-sums/README.md) | DP over dice and sums | `O(n · target · k)` | `O(target)` | [▶ animation](v1-dp-over-dice-and-sums/animation/index.html) |
+| [v1-recursion-with-memory](v1-recursion-with-memory/README.md) | Recursion with memory | `O(n · target · k)` | `O(n · target)` | [▶ animation](v1-recursion-with-memory/animation/index.html) |
+| [v2-dp-over-dice-and-sums](v2-dp-over-dice-and-sums/README.md) | DP over dice and sums | `O(n · target · k)` | `O(target)` | [▶ animation](v2-dp-over-dice-and-sums/animation/index.html) |

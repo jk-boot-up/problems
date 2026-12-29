@@ -17,9 +17,10 @@ Return the lowest total ASCII value of characters deleted from `s1` and `s2` to 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-over-suffixes](v1-dp-over-suffixes/README.md) | DP over suffixes | `O(mn)` | `O(n)` | [▶ animation](v1-dp-over-suffixes/animation/index.html) |
+| [v1-keep-the-most-valuable-common-part](v1-keep-the-most-valuable-common-part/README.md) | Keep the most valuable common part | `O(m · n)` | `O(m · n)` | [▶ animation](v1-keep-the-most-valuable-common-part/animation/index.html) |
+| [v2-dp-over-suffixes](v2-dp-over-suffixes/README.md) | DP over suffixes | `O(mn)` | `O(n)` | [▶ animation](v2-dp-over-suffixes/animation/index.html) |

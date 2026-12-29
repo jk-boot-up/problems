@@ -17,9 +17,10 @@ root = [1,2,4,null,3],  to_delete = [3]   → [[1,2,4]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-post-order-with-a-delete-set](v1-post-order-with-a-delete-set/README.md) | Post-order with a delete set | `O(n + d)` | `O(h + d)` | [▶ animation](v1-post-order-with-a-delete-set/animation/index.html) |
+| [v2-level-by-level](v2-level-by-level/README.md) | Level by level | `O(n + d)` | `O(n + d)` | [▶ animation](v2-level-by-level/animation/index.html) |

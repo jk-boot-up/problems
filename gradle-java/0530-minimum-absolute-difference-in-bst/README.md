@@ -23,9 +23,10 @@ Output: 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-in-order-with-previous-value](v1-in-order-with-previous-value/README.md) | In-order with previous value | `O(n)` | `O(h)` | [▶ animation](v1-in-order-with-previous-value/animation/index.html) |
+| [v1-compare-all-pairs](v1-compare-all-pairs/README.md) | Compare all pairs | `O(n²)` | `O(n)` | [▶ animation](v1-compare-all-pairs/animation/index.html) |
+| [v2-in-order-with-previous-value](v2-in-order-with-previous-value/README.md) | In-order with previous value | `O(n)` | `O(h)` | [▶ animation](v2-in-order-with-previous-value/animation/index.html) |

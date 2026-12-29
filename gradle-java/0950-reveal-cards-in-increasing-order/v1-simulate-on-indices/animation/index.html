@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-simulate-on-indices/animation/index.html">v1 · Simulate on indices</a><a class="" href="../../v2-run-the-process-backwards/animation/index.html">v2 · Run the process backwards</a></nav>
   </nav>
 </header>
 <main>
@@ -256,7 +256,7 @@ public class RevealCardsIncreasing {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-simulate-on-indices/animation/index.html">v1</a></td><td>Simulate on indices</td><td><code>O(n log n)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-run-the-process-backwards/animation/index.html">v2</a></td><td>Run the process backwards</td><td><code>O(n log n)</code></td><td><code>O(n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Positions.</strong> Put positions <code>0..n-1</code> in a queue. Run the process on the queue: the position at the front is revealed next (give it the next smallest card), then the following position moves to the back.</p>
 <ul><li>Time: <strong>O(n log n)</strong> — sorting.</li><li>Space: <strong>O(n)</strong> — the queue.</li></ul></div>
   </section>

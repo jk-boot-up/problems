@@ -18,9 +18,10 @@ k = 4, n = 1 → []
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-backtracking-over-digits-1-9](v1-backtracking-over-digits-1-9/README.md) | Backtracking over digits 1–9 | `O(C(9, k) · k)` | `O(k)` | [▶ animation](v1-backtracking-over-digits-1-9/animation/index.html) |
+| [v1-test-all-bit-patterns](v1-test-all-bit-patterns/README.md) | Test all bit patterns | `O(2⁹ · 9)` | `O(1)` | [▶ animation](v1-test-all-bit-patterns/animation/index.html) |
+| [v2-backtracking-over-digits-1-9](v2-backtracking-over-digits-1-9/README.md) | Backtracking over digits 1–9 | `O(C(9, k) · k)` | `O(k)` | [▶ animation](v2-backtracking-over-digits-1-9/animation/index.html) |

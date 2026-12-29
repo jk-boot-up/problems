@@ -17,9 +17,10 @@ grid = [[1,2,3],[4,5,6],[7,8,9]], k = 1 → [[9,1,2],[3,4,5],[6,7,8]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-flat-index-rotation](v1-flat-index-rotation/README.md) | Flat index rotation | `O(m·n)` | `O(m·n)` | [▶ animation](v1-flat-index-rotation/animation/index.html) |
+| [v1-shift-step-by-step](v1-shift-step-by-step/README.md) | Shift step by step | `O(k · m · n)` | `O(1)` | [▶ animation](v1-shift-step-by-step/animation/index.html) |
+| [v2-flat-index-rotation](v2-flat-index-rotation/README.md) | Flat index rotation | `O(m·n)` | `O(m·n)` | [▶ animation](v2-flat-index-rotation/animation/index.html) |

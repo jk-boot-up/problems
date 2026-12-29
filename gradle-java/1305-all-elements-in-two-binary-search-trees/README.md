@@ -17,9 +17,10 @@ root1 = [1,null,8], root2 = [8,1]  → [1,1,8,8]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-in-order-lists-then-merge](v1-in-order-lists-then-merge/README.md) | In-order lists, then merge | `O(m + n)` | `O(m + n)` | [▶ animation](v1-in-order-lists-then-merge/animation/index.html) |
+| [v1-collect-and-sort](v1-collect-and-sort/README.md) | Collect and sort | `O(n log n)` | `O(n)` | [▶ animation](v1-collect-and-sort/animation/index.html) |
+| [v2-in-order-lists-then-merge](v2-in-order-lists-then-merge/README.md) | In-order lists, then merge | `O(m + n)` | `O(m + n)` | [▶ animation](v2-in-order-lists-then-merge/animation/index.html) |

@@ -17,9 +17,10 @@ always allows this).
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-stack-via-stringbuilder](v1-stack-via-stringbuilder/README.md) | Stack via StringBuilder | `O(n)` | `O(n)` | [▶ animation](v1-stack-via-stringbuilder/animation/index.html) |
+| [v2-read-from-the-end](v2-read-from-the-end/README.md) | Read from the end | `O(n)` | `O(n)` | [▶ animation](v2-read-from-the-end/animation/index.html) |

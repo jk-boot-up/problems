@@ -16,9 +16,10 @@ Replace every element with the greatest element to its right, and the last eleme
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-right-to-left-running-maximum](v1-right-to-left-running-maximum/README.md) | Right-to-left running maximum | `O(n)` | `O(1)` | [▶ animation](v1-right-to-left-running-maximum/animation/index.html) |
+| [v1-search-the-maximum-each-time](v1-search-the-maximum-each-time/README.md) | Search the maximum each time | `O(n²)` | `O(1)` | [▶ animation](v1-search-the-maximum-each-time/animation/index.html) |
+| [v2-right-to-left-running-maximum](v2-right-to-left-running-maximum/README.md) | Right-to-left running maximum | `O(n)` | `O(1)` | [▶ animation](v2-right-to-left-running-maximum/animation/index.html) |

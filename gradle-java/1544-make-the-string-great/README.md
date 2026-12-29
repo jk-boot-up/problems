@@ -19,9 +19,10 @@ pairs and return the resulting string (possibly empty).
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-stack-of-letters](v1-stack-of-letters/README.md) | Stack of letters | `O(n)` | `O(n)` | [▶ animation](v1-stack-of-letters/animation/index.html) |
+| [v1-remove-one-pair-after-the-other](v1-remove-one-pair-after-the-other/README.md) | Remove one pair after the other | `O(n²)` | `O(n)` | [▶ animation](v1-remove-one-pair-after-the-other/animation/index.html) |
+| [v2-stack-of-letters](v2-stack-of-letters/README.md) | Stack of letters | `O(n)` | `O(n)` | [▶ animation](v2-stack-of-letters/animation/index.html) |

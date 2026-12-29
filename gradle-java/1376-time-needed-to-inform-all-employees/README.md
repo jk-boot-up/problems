@@ -18,9 +18,10 @@ n = 7, headID = 6, manager = [1,2,3,4,5,6,-1], informTime = [0,6,5,4,3,2,1] → 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-bfs-down-the-management-tree](v1-bfs-down-the-management-tree/README.md) | BFS down the management tree | `O(n)` | `O(n)` | [▶ animation](v1-bfs-down-the-management-tree/animation/index.html) |
+| [v2-climb-up-to-the-head](v2-climb-up-to-the-head/README.md) | Climb up to the head | `O(n)` | `O(1)` | [▶ animation](v2-climb-up-to-the-head/animation/index.html) |

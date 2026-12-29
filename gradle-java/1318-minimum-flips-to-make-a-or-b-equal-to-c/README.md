@@ -16,9 +16,10 @@ a = 2, b = 6, c = 5 → 3,   a = 4, b = 2, c = 7 → 1,   a = 1, b = 2, c = 3 �
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-per-bit-counting](v1-per-bit-counting/README.md) | Per-bit counting | `O(1)` | `O(1)` | [▶ animation](v1-per-bit-counting/animation/index.html) |
+| [v2-handle-all-bits-at-once](v2-handle-all-bits-at-once/README.md) | Handle all bits at once | `O(1)` | `O(1)` | [▶ animation](v2-handle-all-bits-at-once/animation/index.html) |

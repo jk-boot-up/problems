@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-bfs-down-the-management-tree/animation/index.html">v1 · BFS down the management tree</a><a class="" href="../../v2-climb-up-to-the-head/animation/index.html">v2 · Climb up to the head</a></nav>
   </nav>
 </header>
 <main>
@@ -265,7 +265,7 @@ public class TimeToInform {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-bfs-down-the-management-tree/animation/index.html">v1</a></td><td>BFS down the management tree</td><td><code>O(n)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-climb-up-to-the-head/animation/index.html">v2</a></td><td>Climb up to the head</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Tree paths.</strong> Build child lists from <code>manager</code> (as linked arrays, so no per-node lists). Traverse from the head with a queue, carrying the time at which each employee hears the news: a child hears at <code>time[parent] + informTime[parent]</code>. The answer is the latest time. Iteration avoids deep recursion on a 10⁵-long chain.</p>
 <ul><li>Time: <strong>O(n)</strong>.</li><li>Space: <strong>O(n)</strong>.</li></ul></div>
   </section>

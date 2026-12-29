@@ -23,9 +23,10 @@ The tree uses `NaryPreorder.Node`, which has `val` and `children`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-iterative-with-a-stack](v1-iterative-with-a-stack/README.md) | Iterative with a stack | `O(n)` | `O(n)` | [▶ animation](v1-iterative-with-a-stack/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(n)` | `O(h)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-iterative-with-a-stack](v2-iterative-with-a-stack/README.md) | Iterative with a stack | `O(n)` | `O(n)` | [▶ animation](v2-iterative-with-a-stack/animation/index.html) |

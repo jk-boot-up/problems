@@ -16,9 +16,10 @@ Return `s` with every uppercase letter replaced by its lowercase version.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-character-arithmetic](v1-character-arithmetic/README.md) | Character arithmetic | `O(n)` | `O(n)` | [▶ animation](v1-character-arithmetic/animation/index.html) |
+| [v1-search-in-the-alphabet](v1-search-in-the-alphabet/README.md) | Search in the alphabet | `O(n)` | `O(n)` | [▶ animation](v1-search-in-the-alphabet/animation/index.html) |
+| [v2-character-arithmetic](v2-character-arithmetic/README.md) | Character arithmetic | `O(n)` | `O(n)` | [▶ animation](v2-character-arithmetic/animation/index.html) |

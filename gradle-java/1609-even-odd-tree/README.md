@@ -23,9 +23,10 @@ Return whether the tree is Even-Odd.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-level-order-checks](v1-level-order-checks/README.md) | Level-order checks | `O(n)` | `O(w)` | [▶ animation](v1-level-order-checks/animation/index.html) |
+| [v2-depth-first-search](v2-depth-first-search/README.md) | Depth-first search | `O(n)` | `O(h)` | [▶ animation](v2-depth-first-search/animation/index.html) |
