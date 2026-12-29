@@ -34,7 +34,8 @@ a small hash table written from scratch (bucket array, hash spreading, chaining,
 
 Open [`index.html`](index.html) in a browser for a searchable, filterable index that links to every problem, every
 approach project and every animation. The table at the end of this file lists the same links.
-[`LEARNING_ORDER.md`](LEARNING_ORDER.md) is a short checklist of the problems in the best order for learning.
+A short checklist of the problems in the best order for learning comes in three formats: [`LEARNING_ORDER.html`](LEARNING_ORDER.html)
+(remembers your progress), [`LEARNING_ORDER.md`](LEARNING_ORDER.md) and [`LEARNING_ORDER.pdf`](LEARNING_ORDER.pdf) (for printing).
 
 ## Build
 
@@ -47,7 +48,7 @@ The Gradle toolchain asks for JDK 25; the foojay resolver plugin downloads it if
 
 ## Regenerating
 
-All projects are generated from `tools/problems/*.py` by `python3 tools/generate.py`.
+All projects are generated from `tools/problems/*.py` by `python3 tools/generate.py`. Then `node tools/make_pdf.js` renews the PDF.
 The shared animation player lives in `tools/engine/`; the hash table in `tools/helpers/`.
 
 ## Problems in the best order for learning

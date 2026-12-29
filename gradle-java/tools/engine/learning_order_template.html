@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best order to learn the __COUNT__ LeetCode problems</title>
+<style>
+:root,[data-theme="dark"]{--bg:#0b1020;--panel:#151c2f;--panel2:#1c2540;--line:#2c3757;--fg:#e6ebf5;--mut:#93a0bd;--accent:#6d8cff;--ok:#2fc46b;--okbg:#103d24;--cur:#f5a524;--curbg:#5a3a06;--bad:#f0525b;--badbg:#4a1418}
+[data-theme="medium"]{--bg:#2a3142;--panel:#353d51;--panel2:#3f485e;--line:#566079;--fg:#eef1f7;--mut:#b5bdd0;--accent:#9db3ff;--ok:#45d483;--okbg:#1f5236;--cur:#ffb340;--curbg:#6b4a14;--bad:#ff8a90;--badbg:#622a2f}
+[data-theme="light"]{--bg:#f4f6fb;--panel:#fff;--panel2:#eef2fa;--line:#d5dbe8;--fg:#1b2333;--mut:#5d6880;--accent:#3d63f2;--ok:#0f7038;--okbg:#d3f5e1;--cur:#8f5600;--curbg:#ffe9c2;--bad:#b3202a;--badbg:#fde0e2}
+*{box-sizing:border-box}
+html{scroll-padding-top:120px}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.45}
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.wrap{max-width:1000px;margin:0 auto;padding:14px 20px}
+h1{margin:0;font-size:22px}
+h2{font-size:18px;margin:0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.bar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:10px;font-size:14px}
+.bar label{cursor:pointer}
+progress{flex:1;min-width:120px;height:10px;accent-color:var(--ok)}
+.themes{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.themes button{background:var(--panel);color:var(--mut);border:0;padding:7px 11px;cursor:pointer}
+.themes button.on{background:var(--accent);color:var(--bg)}
+.toc{columns:2;column-gap:32px;padding-left:28px;font-size:14px}.toc li{margin:4px 0;break-inside:avoid}
+.mut{color:var(--mut);font-size:14px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:18px 0;overflow:hidden}
+.sh{background:var(--panel2);padding:12px 16px}.sh p{margin:3px 0 0}
+.p{display:grid;grid-template-columns:18px 44px minmax(0,1fr) auto 72px 100px;gap:10px;align-items:center;padding:7px 16px;border-top:1px solid var(--line);font-size:14px}
+.p input{width:16px;height:16px;margin:0;accent-color:var(--ok)}
+.p.done .t{opacity:.55;text-decoration:line-through}
+.n,.c{color:var(--mut);font-variant-numeric:tabular-nums;font-size:13px}.c{text-align:right}
+.lc{white-space:nowrap}
+.v a{margin-left:8px;font-size:13px;white-space:nowrap}
+.d{font-size:12px;font-weight:700;padding:2px 0;border-radius:999px;text-align:center}
+.Easy{background:var(--okbg);color:var(--ok)}.Medium{background:var(--curbg);color:var(--cur)}.Hard{background:var(--badbg);color:var(--bad)}
+.first .p:not(.star){display:none}
+@media(max-width:700px){.toc{columns:1}.p{grid-template-columns:18px 40px minmax(0,1fr) 72px}.p .v{grid-column:3/5;grid-row:2;margin-left:-8px}.p .c{display:none}}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:12px}
+  header{position:static;border:0;background:none}.bar,.v{display:none}
+  .wrap{max-width:none;padding:0}
+  .toc,.mut{font-size:11px}
+  section{border-radius:0;border:0;margin:14px 0;overflow:visible}
+  .sh{break-after:avoid;break-inside:avoid;padding:8px 10px}
+  .p{grid-template-columns:12px 34px minmax(0,1fr) 56px 84px;padding:3px 10px;font-size:11px;break-inside:avoid}
+  .p input{appearance:none;width:11px;height:11px;border:1px solid #5d6880;border-radius:2px}
+  .n,.c{font-size:10px}.d{font-size:10px;padding:1px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Best order to learn the __COUNT__ LeetCode problems</h1>
+  <div class="bar">
+    <progress id="bar" max="__COUNT__" value="0" aria-label="Problems done"></progress><span id="count"></span>
+    <label><input type="checkbox" id="first"> ⭐ First pass only</label>
+    <div class="themes"><button data-theme="light">☀ Light</button><button data-theme="medium">◐ Medium</button><button data-theme="dark">☾ Dark</button></div>
+  </div>
+</div></header>
+<main class="wrap">
+__INTRO__
+<h2>Stages</h2>
+<ol class="toc">__TOC__</ol>
+<div id="list">__BODY__</div>
+</main>
+<script>
+const KEY = 'learning-order-done', boxes = [...document.querySelectorAll('.p input')], $ = id => document.getElementById(id);
+const load = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
+const done = new Set(JSON.parse(load(KEY, '[]')));
+function count() {
+  boxes.forEach(b => b.closest('.p').classList.toggle('done', b.checked));
+  const shown = boxes.filter(b => !$('first').checked || b.closest('.star')), n = shown.filter(b => b.checked).length;
+  $('bar').max = shown.length; $('bar').value = n; $('count').textContent = `${n} of ${shown.length} done`;
+}
+boxes.forEach(b => { b.checked = done.has(b.value); b.onchange = () => { b.checked ? done.add(b.value) : done.delete(b.value); save(KEY, JSON.stringify([...done])); count(); }; });
+$('first').onchange = () => { $('list').classList.toggle('first', $('first').checked); count(); };
+function setTheme(t) { document.documentElement.dataset.theme = t; save('algo-theme', t); document.querySelectorAll('.themes button').forEach(b => b.classList.toggle('on', b.dataset.theme === t)); }
+document.querySelectorAll('.themes button').forEach(b => (b.onclick = () => setTheme(b.dataset.theme)));
+setTheme(load('algo-theme', 'dark'));
+count();
+</script>
+</body>
+</html>

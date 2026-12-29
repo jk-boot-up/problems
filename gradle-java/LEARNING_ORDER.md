@@ -8,7 +8,8 @@ and the ones asked by the most companies come first.
 
 For each problem, read the statement and try it yourself. Then play the animation of v1, the simplest approach, and follow its links to the
 better ones. Compare their time and space complexity, and write the last one again from memory. Change `[ ]` to `[x]` in your own copy to track progress
-(regenerating the projects clears the marks).
+(regenerating the projects clears the marks), or use [`LEARNING_ORDER.html`](LEARNING_ORDER.html), which remembers them in your browser.
+[`LEARNING_ORDER.pdf`](LEARNING_ORDER.pdf) is the version to print.
 
 | Stage | Topic | Problems | Why it comes here |
 |-------|-------|----------|-------------------|

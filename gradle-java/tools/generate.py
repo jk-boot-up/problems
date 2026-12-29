@@ -674,7 +674,8 @@ a small hash table written from scratch (bucket array, hash spreading, chaining,
 
 Open [`index.html`](index.html) in a browser for a searchable, filterable index that links to every problem, every
 approach project and every animation. The table at the end of this file lists the same links.
-[`LEARNING_ORDER.md`](LEARNING_ORDER.md) is a short checklist of the problems in the best order for learning.
+A short checklist of the problems in the best order for learning comes in three formats: [`LEARNING_ORDER.html`](LEARNING_ORDER.html)
+(remembers your progress), [`LEARNING_ORDER.md`](LEARNING_ORDER.md) and [`LEARNING_ORDER.pdf`](LEARNING_ORDER.pdf) (for printing).
 
 ## Build
 
@@ -687,7 +688,7 @@ The Gradle toolchain asks for JDK {JAVA}; the foojay resolver plugin downloads i
 
 ## Regenerating
 
-All projects are generated from `tools/problems/*.py` by `python3 tools/generate.py`.
+All projects are generated from `tools/problems/*.py` by `python3 tools/generate.py`. Then `node tools/make_pdf.js` renews the PDF.
 The shared animation player lives in `tools/engine/`; the hash table in `tools/helpers/`.
 
 ## Problems in the best order for learning
@@ -699,19 +700,41 @@ the ones asked by the most companies come first. *Companies* is the number of co
 
 
 def learning_order_page(ordered):
-    """A compact checklist of every problem in learning order; the first pass is the most asked problems of each stage."""
+    """A checklist of every problem in learning order, as Markdown and HTML (tools/make_pdf.js prints the HTML to PDF).
+    The first pass is the most asked problems of each stage."""
     stages = [(i, [(n, p) for n, p in enumerate(ordered, 1) if STAGE_OF[p["topic"]] == i]) for i in range(len(STAGES))]
     starred = {p["num"] for _, ps in stages for _, p in sorted(ps, key=lambda x: -COMPANIES.get(x[1]["num"], 0))[:FIRST_PASS]}
-    contents, body = [], []
+    contents, body, toc, sections = [], [], [], []
     for i, ps in stages:
         name, why, _ = STAGES[i]
         contents.append(f"| {i + 1} | [{name}](#stage-{i + 1}-{name.lower().replace(' ', '-')}) | {len(ps)} | {why} |")
         body.append(f"\n## Stage {i + 1}: {name}\n\n{why}\n")
+        toc.append(f'<li><a href="#stage-{i + 1}">{name}</a> <span class="mut">({len(ps)})</span></li>')
+        sections.append(f'<section id="stage-{i + 1}"><div class="sh"><h2>Stage {i + 1}: {name}</h2><p class="mut">{why}</p></div>')
         for n, p in ps:
             d, asked = dir_name(p), COMPANIES.get(p["num"], 0)
             body.append(f"- [ ] {n}. {'⭐ ' if p['num'] in starred else ''}[{p['title']}]({d}/README.md) (LeetCode {p['num']}) · {p['diff']}"
                         + (f" · {asked} {'company' if asked == 1 else 'companies'}" if asked else "")
                         + f" · [▶ animation]({d}/{variants(p)[0]['dir']}/animation/index.html)")
+            star, title = p["num"] in starred, html.escape(p["title"])
+            links = "".join(f'<a href="{d}/{v["dir"]}/animation/index.html" title="{html.escape(v["name"])}">▶ {v["v"]}</a>' for v in variants(p))
+            sections.append(f'<div class="p{" star" if star else ""}"><input type="checkbox" value="{p["num"]}" aria-label="{title} done"><span class="n">{n}</span>'
+                            f'<span class="t">{"⭐ " if star else ""}<a href="{d}/README.md">{title}</a> <span class="n lc">LeetCode {p["num"]}</span></span>'
+                            f'<span class="v">{links}</span><span class="d {p["diff"]}">{p["diff"]}</span>'
+                            f'<span class="c">{f"{asked} {'company' if asked == 1 else 'companies'}" if asked else ""}</span></div>')
+        sections.append("</section>")
+    intro = f"""<p>Work through the stages from top to bottom: each one builds on those before it. Within a stage, problems go from easy to hard,
+and the ones asked by the most companies come first.</p>
+<ol>
+<li><b>First pass:</b> solve only the ⭐ problems, the {FIRST_PASS} most asked of each stage ({len(starred)} in total).</li>
+<li><b>Second pass:</b> come back for the other problems, stage by stage.</li>
+</ol>
+<p>For each problem, read the statement and try it yourself. Then play the animation of v1, the simplest approach, and move on to the better ones.
+Compare their time and space complexity, and write the last one again from memory.</p>"""
+    page = (TOOLS / "engine" / "learning_order_template.html").read_text()
+    for key, value in {"COUNT": str(len(ordered)), "INTRO": intro, "TOC": "".join(toc), "BODY": "\n".join(sections)}.items():
+        page = page.replace(f"__{key}__", value)
+    write(ROOT / "LEARNING_ORDER.html", page)
     write(ROOT / "LEARNING_ORDER.md", f"""# Best order to learn the {len(ordered)} problems
 
 Work through the stages from top to bottom: each one builds on those before it. Within a stage, problems go from easy to hard,
@@ -722,7 +745,8 @@ and the ones asked by the most companies come first.
 
 For each problem, read the statement and try it yourself. Then play the animation of v1, the simplest approach, and follow its links to the
 better ones. Compare their time and space complexity, and write the last one again from memory. Change `[ ]` to `[x]` in your own copy to track progress
-(regenerating the projects clears the marks).
+(regenerating the projects clears the marks), or use [`LEARNING_ORDER.html`](LEARNING_ORDER.html), which remembers them in your browser.
+[`LEARNING_ORDER.pdf`](LEARNING_ORDER.pdf) is the version to print.
 
 | Stage | Topic | Problems | Why it comes here |
 |-------|-------|----------|-------------------|

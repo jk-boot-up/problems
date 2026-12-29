@@ -47,8 +47,9 @@ Every variant has `animation/index.html`, a single file that works offline.
 * The default order is the **best order for learning**: stages that build on each other, from arrays to advanced structures; easy to hard
   within a stage; most asked by companies first within a difficulty.
 * `index.html` can also be sorted by number of companies or by LeetCode number.
-* `LEARNING_ORDER.md` is a checklist in that same order, with the five most asked problems of each stage starred for a first pass.
-* All three files are generated, so they always match the projects.
+* `LEARNING_ORDER.html`, `.md` and `.pdf` are the same checklist in that order, with the five most asked problems of each stage starred for a first pass.
+* The HTML version remembers progress and has the Light, Medium and Dark themes.
+* All these files are generated, so they always match the projects.
 
 ## 5. Generating and checking
 
@@ -61,6 +62,7 @@ Every variant has `animation/index.html`, a single file that works offline.
 
 ```bash
 python3 tools/generate.py              # rebuild every project, the indexes and the build files
+node tools/make_pdf.js                 # renew LEARNING_ORDER.pdf (needs Playwright and Google Chrome)
 ./gradlew testAll                      # run every test, in batches
 node tools/check_animations.js DIR...  # play every step of the animations (needs Playwright)
 ```
