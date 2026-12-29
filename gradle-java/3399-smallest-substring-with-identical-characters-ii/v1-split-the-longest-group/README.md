@@ -1,0 +1,58 @@
+# 3399. Smallest Substring With Identical Characters II — v1: Split the longest group
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Binary Search &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/smallest-substring-with-identical-characters-ii/)
+
+## Problem
+
+Flip at most `numOps` characters of the binary string `s`. Return the smallest possible length of the longest group of equal characters.
+
+**Example**
+```
+"000001", numOps = 1 → 2
+"0000", numOps = 2   → 1
+"0101", numOps = 0   → 1
+```
+
+**Constraints**
+* `1 <= n <= 10^5`
+
+## Approach: Split the longest group
+
+> Use each flip where the longest piece currently is.
+
+**Heap.** With `f` flips, a group of `g` falls into `f + 1` pieces whose longest has `g / (f + 1)` characters. Always give the next flip to the group with the longest piece. If length 1 is impossible for the whole string, the result is at least 2.
+
+* Time: **O(n + k log n)** — one heap operation for each of the `k` flips.
+* Space: **O(n)** — the groups.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p3399/v1/ShortestIdenticalRun.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p3399/v1/ShortestIdenticalRunTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-search-the-allowed-length](../v2-search-the-allowed-length/README.md): Search the allowed length (`O(n log n)` time, `O(1)` space)

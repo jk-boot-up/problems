@@ -1,0 +1,57 @@
+# 1043. Partition Array for Maximum Sum — v1: Try every division
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** 1D DP &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/partition-array-for-maximum-sum/)
+
+## Problem
+
+Divide `arr` into consecutive parts of length at most `k`; every element becomes the maximum of its part. Return the largest possible sum.
+
+**Example**
+```
+[1,15,7,9,2,5,10], k = 3 → 84   (15,15,15,9,10,10,10)
+[1], k = 1               → 1
+```
+
+**Constraints**
+* `1 <= k <= n <= 500`
+
+## Approach: Try every division
+
+> Choose the length of the first part and solve the rest recursively.
+
+**Plain recursion.** The same rest is solved again and again; storing these results leads to the DP.
+
+* Time: **O(2^n)** — up to `2^(n-1)` divisions if `k` is large.
+* Space: **O(n)** — recursion depth.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1043/v1/PartitionForMaximumSum.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1043/v1/PartitionForMaximumSumTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-dp-over-the-last-part](../v2-dp-over-the-last-part/README.md): DP over the last part (`O(n · k)` time, `O(n)` space)

@@ -1,0 +1,57 @@
+# 860. Lemonade Change — v1: Try both kinds of change
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Greedy &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/lemonade-change/)
+
+## Problem
+
+A lemonade costs $5. Customers pay in order with a $5, $10 or $20 bill, and you start without change. Return whether every customer can get the correct change.
+
+**Example**
+```
+[5,5,5,10,20]  → true
+[5,5,10,10,20] → false
+```
+
+**Constraints**
+* `1 <= bills.length <= 10^5`
+
+## Approach: Try both kinds of change
+
+> For a twenty, test both ways to give change and see whether one of them works to the end.
+
+**Recursion.** Without the greedy insight, branch on every twenty: a ten and a five, or three fives.
+
+* Time: **O(2^n)** — two choices per twenty.
+* Space: **O(n)** — recursion depth.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0860/v1/LemonadeChange.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0860/v1/LemonadeChangeTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-keep-the-fives](../v2-keep-the-fives/README.md): Keep the fives (`O(n)` time, `O(1)` space)

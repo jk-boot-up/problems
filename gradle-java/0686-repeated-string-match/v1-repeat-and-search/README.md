@@ -1,0 +1,57 @@
+# 686. Repeated String Match — v1: Repeat and search
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** String Matching &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/repeated-string-match/)
+
+## Problem
+
+Return how often `a` must be repeated so that `b` is a substring of the result, or -1.
+
+**Example**
+```
+a = "abcd", b = "cdabcdab" → 3
+a = "a", b = "aa"          → 2
+```
+
+**Constraints**
+* up to `10^4` letters each
+
+## Approach: Repeat and search
+
+> Repeat a until it is long enough, search, and try once more with one additional copy.
+
+**Two attempts.** At least `⌈m / n⌉` copies are needed for the length. If `b` begins in the middle of `a`, one more may be needed, but never two.
+
+* Time: **O((n + m) · m)** — `contains` in the worst case.
+* Space: **O(n + m)** — the repeated string.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0686/v1/RepeatedStringMatch.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0686/v1/RepeatedStringMatchTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-kmp-on-a-circular-text](../v2-kmp-on-a-circular-text/README.md): KMP on a circular text (`O(n + m)` time, `O(m)` space)

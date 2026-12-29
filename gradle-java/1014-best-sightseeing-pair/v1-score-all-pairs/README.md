@@ -1,0 +1,57 @@
+# 1014. Best Sightseeing Pair — v1: Score all pairs
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** 1D DP &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/best-sightseeing-pair/)
+
+## Problem
+
+The score of `i < j` is `values[i] + values[j] + i - j`. Return the largest score.
+
+**Example**
+```
+[8,1,5,2,6] → 11   (8 + 5 + 0 - 2)
+[1,2]       → 2
+```
+
+**Constraints**
+* `2 <= values.length <= 5 * 10^4`
+
+## Approach: Score all pairs
+
+> Compute the score for every pair.
+
+**Brute force.** Two loops over all `i < j`.
+
+* Time: **O(n²)** — all pairs.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1014/v1/BestSightseeingPair.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1014/v1/BestSightseeingPairTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-keep-the-best-left-spot](../v2-keep-the-best-left-spot/README.md): Keep the best left spot (`O(n)` time, `O(1)` space)

@@ -1,0 +1,57 @@
+# 869. Reordered Power of 2 — v1: Try all orders
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Counting &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/reordered-power-of-2/)
+
+## Problem
+
+Return whether the digits of `n` can be reordered, without a leading zero, to a power of two.
+
+**Example**
+```
+n = 1  → true
+n = 10 → false
+```
+
+**Constraints**
+* `1 <= n <= 10^9`
+
+## Approach: Try all orders
+
+> Build each permutation of the digits and test it.
+
+**Backtracking.** Choose an unused digit for each place, but no zero at the beginning. A number is a power of two if only one bit is set.
+
+* Time: **O(d! · d)** — `d` is the number of digits, at most ten.
+* Space: **O(d)** — recursion depth and marks.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0869/v1/ReorderedPowerOfTwo.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0869/v1/ReorderedPowerOfTwoTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-compare-digit-counts](../v2-compare-digit-counts/README.md): Compare digit counts (`O(log² n)` time, `O(1)` space)

@@ -1,0 +1,58 @@
+# 2874. Maximum Value of an Ordered Triplet II — v1: Maxima on both sides
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Array &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-ii/)
+
+## Problem
+
+Return the largest value of `(nums[i] - nums[j]) * nums[k]` for `i < j < k`, or 0 if all are negative.
+
+**Example**
+```
+[12,6,1,2,7]   → 77
+[1,10,3,4,19]  → 133
+[1,2,3]        → 0
+```
+
+**Constraints**
+* `3 <= nums.length <= 10^5`, `1 <= nums[i] <= 10^6`
+
+## Approach: Maxima on both sides
+
+> For each middle element, take the largest one before and the largest one after it.
+
+**Fix the middle.** Precompute the largest element to the right of each index, and keep the largest one on the left while going through the array.
+
+* Time: **O(n)** — two passes.
+* Space: **O(n)** — the maxima on the right.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2874/v1/OrderedTripletValue.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2874/v1/OrderedTripletValueTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-three-running-maxima](../v2-three-running-maxima/README.md): Three running maxima (`O(n)` time, `O(1)` space)

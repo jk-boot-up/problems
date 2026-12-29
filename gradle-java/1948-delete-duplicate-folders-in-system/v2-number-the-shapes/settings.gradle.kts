@@ -1,0 +1,6 @@
+plugins {
+    // Downloads JDK 25 automatically if it is not installed locally.
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+}
+
+rootProject.name = "1948-delete-duplicate-folders-in-system-v2-number-the-shapes"

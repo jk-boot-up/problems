@@ -1,0 +1,57 @@
+# 3170. Lexicographically Minimum String After Removing Stars — v1: Search to the left
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Greedy &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/lexicographically-minimum-string-after-removing-stars/)
+
+## Problem
+
+Each `*` removes itself and one smallest letter to its left. Choose the letters so that the remaining string is lexicographically smallest, and return it.
+
+**Example**
+```
+"aaba*" → "aab"
+"abc"   → "abc"
+```
+
+**Constraints**
+* `1 <= s.length <= 10^5`; all stars can be removed
+
+## Approach: Search to the left
+
+> For each star, scan all letters before it.
+
+**Simulation.** Walk left from the star and remember the smallest letter; with a strict comparison, the rightmost copy wins.
+
+* Time: **O(n²)** — a scan per star.
+* Space: **O(n)** — the character array.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p3170/v1/ClearStars.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p3170/v1/ClearStarsTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-one-stack-per-letter](../v2-one-stack-per-letter/README.md): One stack per letter (`O(26 · n)` time, `O(n)` space)

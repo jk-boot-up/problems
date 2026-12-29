@@ -1,0 +1,58 @@
+# 1000. Minimum Cost to Merge Stones — v1: Number of piles as a state
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Multidimensional DP &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/minimum-cost-to-merge-stones/)
+
+## Problem
+
+One move merges exactly `k` neighbouring piles into one and costs the number of stones in them. Return the lowest total cost to get a single pile, or `-1`.
+
+**Example**
+```
+[3,2,4,1], k = 2   → 20
+[3,2,4,1], k = 3   → -1
+[3,5,1,2,6], k = 3 → 25
+```
+
+**Constraints**
+* up to `30` piles, `2 <= k <= 30`
+
+## Approach: Number of piles as a state
+
+> Ask for the cost to turn an interval into exactly m piles.
+
+**Recursion with memory.** One pile: first make `k` piles, then merge them. Several piles: the left part becomes one pile, the rest `m - 1` piles. This follows the rules directly, with one dimension more.
+
+* Time: **O(n³)** — `n² · k` states with `n / k` split positions.
+* Space: **O(n² · k)** — the memory.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1000/v1/MergeStones.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1000/v1/MergeStonesTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-merge-as-far-as-possible](../v2-merge-as-far-as-possible/README.md): Merge as far as possible (`O(n³ / k)` time, `O(n²)` space)

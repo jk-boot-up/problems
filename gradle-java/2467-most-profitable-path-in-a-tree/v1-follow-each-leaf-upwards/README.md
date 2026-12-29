@@ -1,0 +1,57 @@
+# 2467. Most Profitable Path in a Tree — v1: Follow each leaf upwards
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Tree &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/most-profitable-path-in-a-tree/)
+
+## Problem
+
+Alice starts at node 0 and goes to some leaf, Bob starts at `bob` and goes to node 0, one edge per second each. Whoever opens the gate of a node first gets `amount` (or pays it, if negative); if both arrive together, they share it. Return Alice's highest possible income.
+
+**Example**
+```
+edges = [[0,1],[1,2],[1,3],[3,4]], bob = 3, amount = [-2,4,2,-4,6] → 6
+edges = [[0,1]], bob = 1, amount = [-7280,2350]                    → -7280
+```
+
+**Constraints**
+* `2 <= n <= 10^5`, all amounts are even
+
+## Approach: Follow each leaf upwards
+
+> Compute Bob's arrival times and add up the way of every leaf separately.
+
+**One path per leaf.** With the parents, the way from a leaf to the root is easy to follow. Common parts near the root are added again for every leaf.
+
+* Time: **O(n · h)** — up to `n` leaves with ways of length `h`.
+* Space: **O(n)** — parents, depths and Bob's times.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2467/v1/MostProfitablePath.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2467/v1/MostProfitablePathTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-change-bob-s-nodes-first](../v2-change-bob-s-nodes-first/README.md): Change Bob's nodes first (`O(n)` time, `O(n)` space)

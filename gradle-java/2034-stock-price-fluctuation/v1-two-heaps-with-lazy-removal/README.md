@@ -1,0 +1,59 @@
+# 2034. Stock Price Fluctuation — v1: Two heaps with lazy removal
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Design &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/stock-price-fluctuation/)
+
+## Problem
+
+Records `(timestamp, price)` arrive in any order; a later record for the same timestamp corrects the earlier one. Support `update`, `current()` (price at the latest timestamp), `maximum()` and `minimum()`.
+
+**Example**
+```
+update(1,10), update(2,5), current() → 5, maximum() → 10
+update(1,3), maximum() → 5, update(4,2), minimum() → 2
+```
+
+**Constraints**
+* up to `10^5` calls
+
+## Approach: Two heaps with lazy removal
+
+> Leave outdated records in the heaps and skip them when they reach the top.
+
+**Check on reading.** Every update adds the record to a max-heap and a min-heap. When reading, remove records from the top whose price is no longer the one in the map.
+
+* Time: **O(log n)** — amortized; each record is removed at most once per heap.
+* Space: **O(u)** — all `u` updates stay in the heaps until they surface.
+
+Hash lookups use `MyHashMap` / `MyHashSet`, our own hash table (bucket array, chaining, resizing), instead of `java.util.HashMap`.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2034/v1/StockPrice.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2034/v1/StockPriceTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-sorted-map-of-prices-with-counters](../v2-sorted-map-of-prices-with-counters/README.md): Sorted map of prices with counters (`O(log n)` time, `O(n)` space)

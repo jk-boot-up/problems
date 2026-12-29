@@ -1,0 +1,71 @@
+# Specification: LeetCode problem collection
+
+What every problem in `gradle-java/` must contain, and how the collection is kept. New problems follow the same rules as existing ones.
+
+## 1. Scope
+
+* 500 original problems plus 600 more, 1,100 in total, all under `gradle-java/`.
+* A problem is never added twice.
+* New problems are chosen by **what companies ask**: the problems asked by the most companies come first.
+* Only algorithm problems that can be solved in Java and are free to read on LeetCode. No SQL, shell, JavaScript or Pandas exercises.
+
+## 2. One problem
+
+Each problem has its own folder, `NNNN-slug/`, with a README holding the statement, examples, constraints and a table of its approaches.
+
+### Approaches (v1, v2, v3 …)
+
+* Different solutions are separate variants, ordered from the simplest to the most efficient, at most five.
+* A second variant is added wherever a genuinely different approach exists. Variants are not invented just to have more of them.
+* Every variant is a standalone Gradle project: solution, tests, README, animation and its own Gradle wrapper.
+
+### Code
+
+* Java 25, Gradle 9.8.2, JUnit 6.
+* Solutions do not use `java.util.HashMap` or `HashSet`; they use the hand-written `MyHashMap` and `MyHashSet`.
+* Tests cover the examples from the statement and edge cases. All variants of a problem pass the same tests.
+
+### Complexity
+
+* **Both time and space complexity are given for every variant**, with a short reason where it is not obvious.
+* They appear in the README, in the Complexity tab with a growth chart, in the last step of the animation (also spoken), and in the index.
+* When a problem has several variants, their costs are shown side by side.
+
+## 3. Animation
+
+Every variant has `animation/index.html`, a single file that works offline.
+
+* **Walkthrough:** the algorithm is animated step by step on real input, with play, pause, step and speed controls.
+* **Audio narration:** each step is read aloud by the browser. A button (or the `N` key) turns the audio **on or off**, and the choice is remembered.
+  With the audio off, the same text is still shown.
+* **Themes:** Light, Medium and Dark, remembered between visits.
+* **Scenarios** are named after what they show. They are never numbered: no "1st demo", "2nd demo" or "Example 2".
+
+## 4. Index
+
+* `index.html` (searchable) and `README.md` list every problem, approach and animation.
+* The default order is the **best order for learning**: stages that build on each other, from arrays to advanced structures; easy to hard
+  within a stage; most asked by companies first within a difficulty.
+* `index.html` can also be sorted by number of companies or by LeetCode number.
+* Both files are generated, so they always match the projects.
+
+## 5. Generating and checking
+
+| What | Where |
+|------|-------|
+| Problem definitions | `tools/problems/batch_*.py`, `tools/problems/variants_*.py` |
+| Companies per problem | `tools/problems/companies.json` |
+| Learning stages | `STAGES` in `tools/generate.py` |
+| Animation player and themes | `tools/engine/` |
+
+```bash
+python3 tools/generate.py              # rebuild every project, both indexes and the build files
+./gradlew testAll                      # run every test, in batches
+node tools/check_animations.js DIR...  # play every step of the animations (needs Playwright)
+```
+
+A problem is done when its tests pass, every step of its animations plays without errors, and every variant states its time and space complexity.
+
+## 6. Git
+
+* Commits and pushes carry no AI attribution.

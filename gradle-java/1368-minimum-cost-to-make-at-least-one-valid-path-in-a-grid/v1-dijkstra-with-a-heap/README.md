@@ -1,0 +1,58 @@
+# 1368. Minimum Cost to Make at Least One Valid Path in a Grid — v1: Dijkstra with a heap
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Shortest Path &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/)
+
+## Problem
+
+Each cell has an arrow: 1 right, 2 left, 3 down, 4 up. Changing the arrow of a cell costs 1. Return the smallest cost so that following the arrows from the top-left cell leads to the bottom-right one.
+
+**Example**
+```
+[[1,1,1,1],[2,2,2,2],[1,1,1,1],[2,2,2,2]] → 3
+[[1,1,3],[3,2,2],[1,1,4]]                 → 0
+[[1,2],[4,3]]                             → 1
+```
+
+**Constraints**
+* `1 <= m, n <= 100`
+
+## Approach: Dijkstra with a heap
+
+> Use the general shortest path algorithm.
+
+**Priority queue.** Take the cell with the smallest cost each time. This works for any weights, but every heap operation costs a logarithm.
+
+* Time: **O(m · n · log(m · n))** — heap operations for up to 4 edges per cell.
+* Space: **O(m · n)** — costs and heap.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1368/v1/MinCostValidPath.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1368/v1/MinCostValidPathTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-0-1-breadth-first-search](../v2-0-1-breadth-first-search/README.md): 0-1 breadth-first search (`O(m · n)` time, `O(m · n)` space)

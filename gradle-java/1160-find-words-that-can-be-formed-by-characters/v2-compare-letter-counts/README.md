@@ -1,0 +1,57 @@
+# 1160. Find Words That Can Be Formed by Characters — v2: Compare letter counts
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Counting &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/find-words-that-can-be-formed-by-characters/)
+
+## Problem
+
+A word is good if it can be written with the letters of `chars`, using each at most once per word. Return the sum of the lengths of all good words.
+
+**Example**
+```
+["cat","bt","hat","tree"], "atach"                → 6
+["hello","world","leetcode"], "welldonehoneyr"    → 10
+```
+
+**Constraints**
+* up to `1000` words with up to `100` letters
+
+## Approach: Compare letter counts
+
+> A word is good if no letter occurs more often in it than in chars.
+
+**Counting.** Count the letters of `chars` once. For each word, count its letters and stop as soon as one count is larger than the supply.
+
+* Time: **O(n)** — `n` is the total number of letters.
+* Space: **O(1)** — 26 counters each.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1160/v2/WordsFromCharacters.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1160/v2/WordsFromCharactersTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-cross-out-letters](../v1-cross-out-letters/README.md): Cross out letters (`O(n · m)` time, `O(m)` space)

@@ -1,0 +1,58 @@
+# 1922. Count Good Numbers — v1: Multiply place by place
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Math &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/count-good-numbers/)
+
+## Problem
+
+A digit string is good if the digits at even indices are even (0, 2, 4, 6, 8) and those at odd indices are prime (2, 3, 5, 7). Return how many good strings of length `n` exist, modulo `10^9 + 7`.
+
+**Example**
+```
+1  → 5
+4  → 400
+50 → 564908303
+```
+
+**Constraints**
+* `1 <= n <= 10^15`
+
+## Approach: Multiply place by place
+
+> Go through all places and multiply by 5 or 4.
+
+**Simple loop.** Correct, but hopeless for lengths like 10^15.
+
+* Time: **O(n)** — one multiplication per place.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1922/v1/CountGoodNumbers.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1922/v1/CountGoodNumbersTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-fast-exponentiation](../v2-fast-exponentiation/README.md): Fast exponentiation (`O(log n)` time, `O(1)` space)

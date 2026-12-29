@@ -1,0 +1,58 @@
+# 792. Number of Matching Subsequences — v1: Scan s for each word
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Strings &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/number-of-matching-subsequences/)
+
+## Problem
+
+Return how many of the `words` are subsequences of `s`.
+
+**Example**
+```
+"abcde", ["a","bb","acd","ace"]                          → 3
+"dsahjpjauf", ["ahjpjau","ja","ahbwzgqnuk","tnmlanowax"] → 2
+```
+
+**Constraints**
+* `s.length <= 5 * 10^4`, up to `5000` words with up to `50` letters
+
+## Approach: Scan s for each word
+
+> Use two pointers for every word.
+
+**One word at a time.** Walk through `s` and move on in the word whenever the letters match.
+
+* Time: **O(w · |s|)** — `w` words, one scan each.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0792/v1/MatchingSubsequences.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0792/v1/MatchingSubsequencesTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-binary-search-in-letter-positions](../v2-binary-search-in-letter-positions/README.md): Binary search in letter positions (`O(|s| + L log |s|)` time, `O(|s|)` space)
+* [v3-words-waiting-for-a-letter](../v3-words-waiting-for-a-letter/README.md): Words waiting for a letter (`O(|s| + L)` time, `O(w)` space)

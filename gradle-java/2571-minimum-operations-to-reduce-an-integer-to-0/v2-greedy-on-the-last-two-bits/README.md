@@ -1,0 +1,58 @@
+# 2571. Minimum Operations to Reduce an Integer to 0 — v2: Greedy on the last two bits
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Bit Manipulation &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/minimum-operations-to-reduce-an-integer-to-0/)
+
+## Problem
+
+In one operation, add or subtract a power of 2. Return the fewest operations that turn `n` into 0.
+
+**Example**
+```
+39 → 3   (39 + 1 = 40, − 8 = 32, − 32 = 0)
+54 → 3
+```
+
+**Constraints**
+* `1 <= n <= 10^5`
+
+## Approach: Greedy on the last two bits
+
+> A single 1 is subtracted; at the end of a run of 1s, adding is better.
+
+**Look at the last two bits.** Drop trailing zeros. If the number ends in `11`, adding 1 clears the whole run with one operation; if it ends in `01`, subtract 1. For 3 both ways cost the same.
+
+* Time: **O(log n)** — each bit once.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2571/v2/ReduceIntegerToZero.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2571/v2/ReduceIntegerToZeroTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-try-both-operations](../v1-try-both-operations/README.md): Try both operations (`O(n)` time, `O(log n)` space)
+* [v3-bits-of-n-xor-3n](../v3-bits-of-n-xor-3n/README.md): Bits of n xor 3n (`O(1)` time, `O(1)` space)

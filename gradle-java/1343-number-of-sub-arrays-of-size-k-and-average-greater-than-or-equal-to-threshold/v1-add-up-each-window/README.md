@@ -1,0 +1,58 @@
+# 1343. Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold — v1: Add up each window
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Sliding Window &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/)
+
+## Problem
+
+Return the number of subarrays of length `k` whose average is at least `threshold`.
+
+**Example**
+```
+[2,2,2,2,5,5,5,8], k = 3, threshold = 4          → 3
+[11,13,17,23,29,31,7,5,2,3], k = 3, threshold = 5 → 6
+```
+
+**Constraints**
+* `1 <= k <= arr.length <= 10^5`
+
+## Approach: Add up each window
+
+> Compute every sum from scratch.
+
+**Brute force.** `k` additions for each start.
+
+* Time: **O(n · k)** — each window is added up.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1343/v1/SubarraysAboveAverage.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1343/v1/SubarraysAboveAverageTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-prefix-sums](../v2-prefix-sums/README.md): Prefix sums (`O(n)` time, `O(n)` space)
+* [v3-compare-sums-not-averages](../v3-compare-sums-not-averages/README.md): Compare sums, not averages (`O(n)` time, `O(1)` space)

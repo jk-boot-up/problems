@@ -1,0 +1,57 @@
+# 1044. Longest Duplicate Substring — v1: Compare all pairs of starts
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** String Matching &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/longest-duplicate-substring/)
+
+## Problem
+
+Return the longest substring that occurs at least twice in `s` (the occurrences may overlap), or `""`.
+
+**Example**
+```
+"banana" → "ana"
+"abcd"   → ""
+```
+
+**Constraints**
+* `2 <= s.length <= 3 * 10^4`
+
+## Approach: Compare all pairs of starts
+
+> Compute the common length of any two suffixes with dynamic programming.
+
+**Common prefixes.** `same[j]` is the length of the common beginning of the suffixes at `i` and `j`: one more than for `i + 1` and `j + 1` if the letters are equal. Going from right to left, one row is enough. The largest value over `i < j` is the answer.
+
+* Time: **O(n²)** — all pairs.
+* Space: **O(n)** — one row.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1044/v1/LongestDuplicateSubstring.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1044/v1/LongestDuplicateSubstringTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-binary-search-with-a-rolling-hash](../v2-binary-search-with-a-rolling-hash/README.md): Binary search with a rolling hash (`O(n log n)` time, `O(n)` space)

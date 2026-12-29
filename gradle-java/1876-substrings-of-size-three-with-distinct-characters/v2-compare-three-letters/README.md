@@ -1,0 +1,57 @@
+# 1876. Substrings of Size Three with Distinct Characters — v2: Compare three letters
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Sliding Window &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/)
+
+## Problem
+
+Return how many substrings of length three have no repeated letter; equal substrings at different places count separately.
+
+**Example**
+```
+"xyzzaz"    → 1
+"aababcabc" → 4
+```
+
+**Constraints**
+* `1 <= s.length <= 100`
+
+## Approach: Compare three letters
+
+> Look at each group of three neighbouring letters and test whether all differ.
+
+**Fixed window.** With only three letters, three comparisons are enough.
+
+* Time: **O(n)** — three comparisons per position.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1876/v2/GoodSubstringsOfThree.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1876/v2/GoodSubstringsOfThreeTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-window-with-letter-counts](../v1-window-with-letter-counts/README.md): Window with letter counts (`O(n)` time, `O(1)` space)

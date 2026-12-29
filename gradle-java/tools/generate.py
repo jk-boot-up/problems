@@ -156,6 +156,47 @@ GITIGNORE = ".gradle/\nbuild/\n.idea/\n*.iml\nout/\n"
 MAX_VARIANTS = 5
 
 
+# Best order for learning: each stage builds on the earlier ones. (name, why it comes here, topics it covers)
+STAGES = [
+    ("Arrays and strings", "Loops, indexing and in-place edits: the base for everything else.", ["Array", "Array / String", "String", "Strings", "Simulation"]),
+    ("Hashing", "Trade memory for speed: look things up instead of searching.", ["Arrays & Hashing", "Hashmap", "Hash Map", "Counting"]),
+    ("Sorting", "Put data in order first and many problems become a single pass.", ["Sorting"]),
+    ("Two pointers", "Walk an ordered array from two places at once.", ["Two Pointers"]),
+    ("Sliding window", "Two pointers that keep a running summary of what lies between them.", ["Sliding Window"]),
+    ("Prefix sums", "Answer range questions by subtracting two running totals.", ["Prefix Sum", "Kadane's Algorithm"]),
+    ("Binary search", "Halve the search space, including searching directly for the answer.", ["Binary Search"]),
+    ("Stacks and queues", "Remember unfinished work; monotonic stacks find the next greater element.", ["Stack", "Monotonic Stack", "Queue"]),
+    ("Linked lists", "Careful pointer changes, slow and fast pointers.", ["Linked List"]),
+    ("Matrices", "Two-dimensional indexing and traversal patterns.", ["Matrix"]),
+    ("Math", "Digits, divisors and number patterns.", ["Math", "Number Theory"]),
+    ("Bit manipulation", "Work on the binary form of numbers.", ["Bit Manipulation"]),
+    ("Recursion and divide and conquer", "Solve a problem with smaller copies of itself; needed for trees.", ["Recursion", "Divide & Conquer", "Divide and Conquer"]),
+    ("Binary trees", "Recursion on a structure: depth-first and breadth-first.", ["Binary Tree General", "Binary Tree DFS", "Binary Tree BFS", "Tree"]),
+    ("Binary search trees", "Trees that keep their values in order.", ["Binary Search Tree"]),
+    ("Heaps", "Always have the smallest or largest item at hand.", ["Heap"]),
+    ("Tries", "Trees of characters for prefix lookups.", ["Trie"]),
+    ("Intervals", "Sort by an end point, then sweep.", ["Intervals"]),
+    ("Greedy", "Make the locally best choice, and know why it is safe.", ["Greedy"]),
+    ("Backtracking", "Explore every choice and undo it.", ["Backtracking", "Enumeration"]),
+    ("Graphs", "Trees with cycles: traversal, components, topological order.", ["Graph General", "Graph", "Graph DFS", "Graph BFS", "Union Find"]),
+    ("Shortest paths", "Weighted graphs: Dijkstra, Bellman-Ford, Floyd-Warshall, spanning trees.", ["Shortest Path"]),
+    ("Dynamic programming in one dimension", "Backtracking with memory: store answers to subproblems.", ["1D DP", "Dynamic Programming"]),
+    ("Dynamic programming in several dimensions", "Grids, pairs of strings, intervals, subsets and trees as states.", ["Multidimensional DP"]),
+    ("String algorithms", "Matching with KMP, Z and rolling hashes.", ["String Matching"]),
+    ("Randomized algorithms", "Use chance on purpose: sampling and shuffling.", ["Randomized"]),
+    ("Design", "Combine the structures above into one class.", ["Design"]),
+    ("Advanced range structures", "Fenwick and segment trees, sweeps over ordered sets.", ["Fenwick Tree", "Segment Tree"]),
+]
+STAGE_OF = {t: i for i, (_, _, ts) in enumerate(STAGES) for t in ts}
+COMPANIES = {int(k): v for k, v in json.loads((TOOLS / "problems" / "companies.json").read_text()).items()}
+
+
+def learning_order(probs):
+    """Stage by stage, easy to hard, and the most frequently asked problems first within a difficulty."""
+    level = {"Easy": 0, "Medium": 1, "Hard": 2}
+    return sorted(probs, key=lambda p: (STAGE_OF[p["topic"]], level[p["diff"]], -COMPANIES.get(p["num"], 0), p["num"]))
+
+
 def P(**kw):
     kw.setdefault("helpers", [])
     kw.setdefault("variants", [])
@@ -266,6 +307,13 @@ def md_to_html(text):
     return "\n".join(out)
 
 
+def is_cubic(expr):
+    """Products of three sizes, such as n³, k·n² or m·n·k, without a logarithm or an exponential."""
+    e = expr.lower().replace(" ", "")
+    if re.search(r"log|!|[0-9a-z]\^[a-z(]|⁴|\^4|[+]", e): return "³" in e and not re.search(r"!|[0-9a-z]\^[a-z(]", e)
+    return bool(re.search(r"³|\^3|[a-z]·[a-z]²|²·[a-z]|[a-z]·[a-z]·[a-z]", e))
+
+
 def cx_class(expr):
     e = expr.lower().replace(" ", "")
     inner = e[2:-1] if e.startswith("o(") else e
@@ -284,7 +332,7 @@ def complexity(v):
     t, tw = grab("Time")
     s, sw = grab("Space")
     return {"time": t, "timeWhy": tw, "space": s, "spaceWhy": sw,
-            "tc": v.get("tc") or cx_class(t), "sc": v.get("sc") or cx_class(s)}
+            "tc": "n3" if is_cubic(t) else v.get("tc") or cx_class(t), "sc": "n3" if is_cubic(s) else v.get("sc") or cx_class(s)}
 
 
 def variant_nav(vs, cur):
@@ -503,7 +551,7 @@ def generate_root(probs):
     write(ROOT / "settings.gradle.kts", """// Composite build for convenience only: every solution folder is a standalone Gradle project.
 // `./gradlew testAll` (run from gradle-java/) tests all of them in one go. One process cannot hold every project
 // (it runs out of native threads), so testAll starts one nested build per batch: `./gradlew testBatch -Pbatch=N`.
-rootProject.name = "leetcode-top-500"
+rootProject.name = "leetcode-top-problems"
 
 val projects = listOf(
 """ + projects + """
@@ -565,24 +613,32 @@ org.gradle.parallel=true
 org.gradle.workers.max=4
 """)
     shutil.copytree(TOOLS / "wrapper", ROOT, dirs_exist_ok=True)
+    ordered = learning_order(probs)
     data = []
-    for i, p in enumerate(probs, 1):
+    for i, p in enumerate(ordered, 1):
         data.append({"i": i, "num": p["num"], "title": p["title"], "diff": p["diff"], "topic": p["topic"], "dir": dir_name(p),
-                     "versions": [{"v": v["v"], "dir": v["dir"], "name": v["name"], "time": v["cx"]["time"]} for v in variants(p)]})
+                     "stage": STAGE_OF[p["topic"]], "companies": COMPANIES.get(p["num"], 0),
+                     "versions": [{"v": v["v"], "dir": v["dir"], "name": v["name"], "time": v["cx"]["time"], "space": v["cx"]["space"]} for v in variants(p)]})
     page = (TOOLS / "engine" / "index_template.html").read_text()
-    page = page.replace("__DATA__", json.dumps(data)).replace("__JAVA__", str(JAVA)).replace("__GRADLE__", GRADLE)
+    page = page.replace("__DATA__", json.dumps(data)).replace("__STAGES__", json.dumps([s[:2] for s in STAGES])).replace("__JAVA__", str(JAVA)).replace("__GRADLE__", GRADLE)
     write(ROOT / "index.html", page)
-    rows = []
-    for i, p in enumerate(probs, 1):
+    head = ("| # | LeetCode | Problem | Difficulty | Companies | Approaches (time, space) |\n"
+            "|---|----------|---------|------------|-----------|--------------------------|")
+    rows, stage = [], -1
+    for i, p in enumerate(ordered, 1):
+        if STAGE_OF[p["topic"]] != stage:
+            stage = STAGE_OF[p["topic"]]
+            rows.append(f"\n### Stage {stage + 1}: {STAGES[stage][0]}\n\n{STAGES[stage][1]}\n\n{head}")
         d = dir_name(p)
         vs = variants(p)
-        links = "<br>".join(f"[{v['dir']}]({d}/{v['dir']}/README.md) · [▶]({d}/{v['dir']}/animation/index.html)" for v in vs)
-        rows.append(f"| {i} | {p['num']} | [{p['title']}]({d}/README.md) | {p['diff']} | {p['topic']} | `{vs[-1]['cx']['time']}` | {links} |")
+        links = "<br>".join(f"[{v['dir']}]({d}/{v['dir']}/README.md) · [▶]({d}/{v['dir']}/animation/index.html) (`{v['cx']['time']}`, `{v['cx']['space']}`)" for v in vs)
+        rows.append(f"| {i} | {p['num']} | [{p['title']}]({d}/README.md) | {p['diff']} | {COMPANIES.get(p["num"], 0) or "–"} | {links} |")
     table = "\n".join(rows)
-    write(ROOT / "README.md", f"""# LeetCode Top 500 interview problems — Java {JAVA} + Gradle {GRADLE}
+    write(ROOT / "README.md", f"""# LeetCode Top {len(probs)} interview problems — Java {JAVA} + Gradle {GRADLE}
 
-Problems 1–150 follow LeetCode's **Top Interview 150** study plan. Problems 151 onwards are the next most frequently asked
-interview classics (LeetCode 75, Blind 75, NeetCode 150, Top 100 Liked and other well-known problems), growing towards 500.
+The collection starts from LeetCode's **Top Interview 150** study plan, followed by the most frequently asked
+interview classics (LeetCode 75, Blind 75, NeetCode 150, Top 100 Liked and other well-known problems). The rest were chosen by how
+many companies ask them, most asked first.
 Every solution approach is its own standalone Gradle project:
 
 ```
@@ -602,7 +658,7 @@ Every solution approach is its own standalone Gradle project:
 Solutions never use `java.util.HashMap` / `HashSet`. Projects that need hashing include `MyHashMap` and `MyHashSet`,
 a small hash table written from scratch (bucket array, hash spreading, chaining, resizing), plus their own tests.
 
-Each `animation/index.html` is self-contained and works offline:
+`index.html` can also be sorted by company count or LeetCode number. Each `animation/index.html` is self-contained and works offline:
 
 * **Problem** tab: statement, examples, key idea and approach.
 * **Walkthrough** tab: several scenarios (examples and edge cases) animated step by step; each step is read aloud
@@ -629,10 +685,10 @@ The Gradle toolchain asks for JDK {JAVA}; the foojay resolver plugin downloads i
 All projects are generated from `tools/problems/*.py` by `python3 tools/generate.py`.
 The shared animation player lives in `tools/engine/`; the hash table in `tools/helpers/`.
 
-## Problems
+## Problems in the best order for learning
 
-| # | LeetCode | Problem | Difficulty | Topic | Best time | Approaches |
-|---|----------|---------|------------|-------|-----------|------------|
+Work through the stages from top to bottom: each one builds on those before it. Within a stage, problems go from easy to hard, and
+the ones asked by the most companies come first. *Companies* is the number of companies known to ask the problem.
 {table}
 """)
 

@@ -1,0 +1,57 @@
+# 1399. Count Largest Group — v1: Digit sum of every number
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Counting &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/count-largest-group/)
+
+## Problem
+
+The numbers from 1 to `n` are grouped by their digit sum. Return how many groups have the largest size.
+
+**Example**
+```
+13 → 4   ([1,10], [2,11], [3,12], [4,13])
+2  → 2
+```
+
+**Constraints**
+* `1 <= n <= 10^4`
+
+## Approach: Digit sum of every number
+
+> Compute each digit sum and count it.
+
+**Direct counting.** Digit sums are small, so a short array of counters is enough.
+
+* Time: **O(n log n)** — all digits of all numbers.
+* Space: **O(log n)** — one counter per digit sum.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1399/v1/LargestDigitSumGroups.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1399/v1/LargestDigitSumGroupsTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-count-by-digits](../v2-count-by-digits/README.md): Count by digits (`O(log² n)` time, `O(log n)` space)

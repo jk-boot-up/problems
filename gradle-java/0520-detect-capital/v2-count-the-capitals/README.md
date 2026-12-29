@@ -1,0 +1,57 @@
+# 520. Detect Capital — v2: Count the capitals
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** String &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/detect-capital/)
+
+## Problem
+
+The use of capitals is right if all letters are capitals (`USA`), none is (`leetcode`), or only the first one (`Google`). Return whether `word` is written correctly.
+
+**Example**
+```
+"USA"  → true
+"FlaG" → false
+```
+
+**Constraints**
+* `1 <= word.length <= 100`
+
+## Approach: Count the capitals
+
+> The number of capitals and the first letter are enough to decide.
+
+**Three allowed cases.** Count the capitals: all, zero, or exactly one that stands at the beginning.
+
+* Time: **O(n)** — one pass.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0520/v2/DetectCapital.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0520/v2/DetectCapitalTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-compare-with-the-second-letter](../v1-compare-with-the-second-letter/README.md): Compare with the second letter (`O(n)` time, `O(1)` space)

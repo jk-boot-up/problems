@@ -1,0 +1,57 @@
+# 2235. Add Two Integers — v2: The plus operator
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Math &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/add-two-integers/)
+
+## Problem
+
+Return the sum of `num1` and `num2`.
+
+**Example**
+```
+12, 5  → 17
+-10, 4 → -6
+```
+
+**Constraints**
+* `-100 <= num1, num2 <= 100`
+
+## Approach: The plus operator
+
+> The language does it.
+
+**Built-in addition.** Nothing to do but add; no overflow is possible in this range.
+
+* Time: **O(1)**
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2235/v2/AddTwoIntegers.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2235/v2/AddTwoIntegersTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-bitwise-addition](../v1-bitwise-addition/README.md): Bitwise addition (`O(1)` time, `O(1)` space)

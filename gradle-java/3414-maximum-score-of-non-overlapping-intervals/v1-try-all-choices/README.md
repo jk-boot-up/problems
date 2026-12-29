@@ -1,0 +1,56 @@
+# 3414. Maximum Score of Non-overlapping Intervals — v1: Try all choices
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Dynamic Programming &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/)
+
+## Problem
+
+Each interval is `[left, right, weight]`. Choose at most 4 intervals that do not share any point, with the largest total weight. Return their indices as the lexicographically smallest sorted array.
+
+**Example**
+```
+[[1,3,2],[4,5,2],[1,5,5],[6,9,3],[6,7,1],[8,9,1]] → [2,3]
+```
+
+**Constraints**
+* up to `5 * 10^4` intervals
+
+## Approach: Try all choices
+
+> Go through all sets of at most four compatible intervals.
+
+**Backtracking in index order.** Indices are chosen in rising order, so sets appear in lexicographic order. Only a strictly larger weight replaces the best one, so ties keep the smaller array.
+
+* Time: **O(n⁴)** — all sets of up to four intervals.
+* Space: **O(1)** — at most four indices on the way.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p3414/v1/FourIntervals.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p3414/v1/FourIntervalsTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-best-choice-for-each-number-of-intervals](../v2-best-choice-for-each-number-of-intervals/README.md): Best choice for each number of intervals (`O(n log n)` time, `O(n)` space)

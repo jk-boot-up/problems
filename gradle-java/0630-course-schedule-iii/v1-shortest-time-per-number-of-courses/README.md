@@ -1,0 +1,57 @@
+# 630. Course Schedule III — v1: Shortest time per number of courses
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Heap &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/course-schedule-iii/)
+
+## Problem
+
+`courses[i] = [duration, lastDay]`: a course takes `duration` days without interruption and must be finished by `lastDay`. Only one at a time is possible, starting on day 1. Return the largest number of courses.
+
+**Example**
+```
+[[100,200],[200,1300],[1000,1250],[2000,3200]] → 3
+[[3,2],[4,3]]                                  → 0
+```
+
+**Constraints**
+* `1 <= courses.length <= 10^4`
+
+## Approach: Shortest time per number of courses
+
+> Store how early `k` courses can be finished.
+
+**Knapsack by count.** Go through the courses by deadline. `finish[k]` is the shortest total time for `k` of them. A course can extend `k` courses if it still ends by its deadline.
+
+* Time: **O(n²)** — all counts for every course.
+* Space: **O(n)** — one time per count.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0630/v1/CourseSchedule.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0630/v1/CourseScheduleTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-replace-the-longest-course](../v2-replace-the-longest-course/README.md): Replace the longest course (`O(n log n)` time, `O(n)` space)

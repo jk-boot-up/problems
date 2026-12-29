@@ -1,0 +1,59 @@
+# 987. Vertical Order Traversal of a Binary Tree — v1: Nested sorted maps
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Binary Tree DFS &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)
+
+## Problem
+
+The root is at `(row 0, col 0)`; children are at `(row + 1, col - 1)` and `(row + 1, col + 1)`. Return the values column by column from left to right, each column from top
+to bottom; nodes in the same place are ordered by value.
+
+**Example**
+```
+[3,9,20,null,null,15,7] → [[9],[3,15],[20],[7]]
+[1,2,3,4,5,6,7]         → [[4],[2],[1,5,6],[3],[7]]
+```
+
+**Constraints**
+* `1 <= number of nodes <= 1000`
+
+## Approach: Nested sorted maps
+
+> Insert each value into a map from column to row to a heap of values.
+
+**Let the containers sort.** A `TreeMap` of columns holds `TreeMap`s of rows, each with a priority queue for values in the same place. Reading everything in order gives the
+answer.
+
+* Time: **O(n log n)** — a few logarithmic inserts per node.
+* Space: **O(n)** — the maps.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0987/v1/VerticalTraversal.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0987/v1/VerticalTraversalTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-dfs-coordinates-then-sort](../v2-dfs-coordinates-then-sort/README.md): DFS coordinates, then sort (`O(n log n)` time, `O(n)` space)

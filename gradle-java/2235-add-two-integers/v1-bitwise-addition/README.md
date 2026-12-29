@@ -1,0 +1,57 @@
+# 2235. Add Two Integers — v1: Bitwise addition
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Math &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/add-two-integers/)
+
+## Problem
+
+Return the sum of `num1` and `num2`.
+
+**Example**
+```
+12, 5  → 17
+-10, 4 → -6
+```
+
+**Constraints**
+* `-100 <= num1, num2 <= 100`
+
+## Approach: Bitwise addition
+
+> XOR adds without carry; AND shifted left is the carry.
+
+**What the processor does.** `a ^ b` adds each bit without carry, `(a & b) << 1` is the carry. Repeat with these two numbers until no carry is left. This also works for negative numbers in two's complement.
+
+* Time: **O(1)** — at most 32 rounds.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2235/v1/AddTwoIntegers.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2235/v1/AddTwoIntegersTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-the-plus-operator](../v2-the-plus-operator/README.md): The plus operator (`O(1)` time, `O(1)` space)

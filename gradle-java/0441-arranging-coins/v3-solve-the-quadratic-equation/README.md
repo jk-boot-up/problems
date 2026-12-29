@@ -1,0 +1,58 @@
+# 441. Arranging Coins — v3: Solve the quadratic equation
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Math &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/arranging-coins/)
+
+## Problem
+
+Build a staircase from `n` coins in which row `i` has `i` coins. Return the number of complete rows.
+
+**Example**
+```
+5 → 2
+8 → 3
+```
+
+**Constraints**
+* `1 <= n <= 2^31 - 1`
+
+## Approach: Solve the quadratic equation
+
+> k complete rows need k(k + 1)/2 coins, so k follows from a square root.
+
+**Closed form.** The largest `k` with `k(k + 1) / 2 <= n` is `(√(8n + 1) - 1) / 2`, rounded down. `double` is exact enough for this range.
+
+* Time: **O(1)** — one square root.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0441/v3/ArrangingCoins.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0441/v3/ArrangingCoinsTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-build-row-by-row](../v1-build-row-by-row/README.md): Build row by row (`O(√n)` time, `O(1)` space)
+* [v2-binary-search](../v2-binary-search/README.md): Binary search (`O(log n)` time, `O(1)` space)

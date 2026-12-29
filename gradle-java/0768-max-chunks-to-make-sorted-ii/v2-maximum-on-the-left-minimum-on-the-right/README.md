@@ -1,0 +1,58 @@
+# 768. Max Chunks To Make Sorted II — v2: Maximum on the left, minimum on the right
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Monotonic Stack &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/max-chunks-to-make-sorted-ii/)
+
+## Problem
+
+Split `arr` into as many chunks as possible so that sorting each chunk separately gives the sorted array. Return the number of chunks.
+
+**Example**
+```
+[5,4,3,2,1] → 1
+[2,1,3,4,4] → 4
+```
+
+**Constraints**
+* `1 <= arr.length <= 2000`
+
+## Approach: Maximum on the left, minimum on the right
+
+> A cut is possible where nothing on the left is larger than anything on the right.
+
+**Two directions.** Compute the smallest number from each index to the end. While reading from the left, keep the maximum; if it is at most the minimum of the rest, cut here.
+
+* Time: **O(n)** — two passes.
+* Space: **O(n)** — the minima.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0768/v2/MaxChunksSorted.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0768/v2/MaxChunksSortedTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v1-compare-with-the-sorted-array](../v1-compare-with-the-sorted-array/README.md): Compare with the sorted array (`O(n log n)` time, `O(n)` space)
+* [v3-stack-of-chunk-maxima](../v3-stack-of-chunk-maxima/README.md): Stack of chunk maxima (`O(n)` time, `O(n)` space)

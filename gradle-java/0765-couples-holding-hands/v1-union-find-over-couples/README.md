@@ -1,0 +1,57 @@
+# 765. Couples Holding Hands — v1: Union find over couples
+
+**Difficulty:** Hard &nbsp;|&nbsp; **Topic:** Greedy &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/couples-holding-hands/)
+
+## Problem
+
+`2n` people sit in a row of sofas for two. Person `2k` and person `2k + 1` are a couple. Return the fewest swaps of two people so that each couple shares a sofa.
+
+**Example**
+```
+[0,2,1,3] → 1
+[3,2,0,1] → 0
+```
+
+**Constraints**
+* `2 <= n <= 30`
+
+## Approach: Union find over couples
+
+> People on one sofa connect their couples; each group of k couples needs k − 1 swaps.
+
+**Count connections.** Couples are nodes and each sofa joins the couples of its two people. A union that joins two different groups stands for one swap.
+
+* Time: **O(n log n)** — `n` unions with path halving.
+* Space: **O(n)** — the parent array.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0765/v1/CouplesHoldingHands.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0765/v1/CouplesHoldingHandsTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-swap-the-partner-next-to-you](../v2-swap-the-partner-next-to-you/README.md): Swap the partner next to you (`O(n)` time, `O(n)` space)

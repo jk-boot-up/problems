@@ -340,7 +340,11 @@ window.PROBLEM = {"num": 452, "title": "Minimum Number of Arrows to Burst Balloo
 
   /* ---------- tracer API ---------- */
   const A = {
-    scenario(title, desc, fn) { scenarios.push({ title, desc: desc || '', fn }); },
+    scenario(title, desc, fn) {
+      // scenarios are named after what they show, never numbered ("Example 2" becomes its input)
+      if (/^example\s*\d*$/i.test(title) && desc) { title = desc; desc = ''; }
+      scenarios.push({ title, desc: desc || '', fn });
+    },
     step(say, ...comps) { frames.push({ say: String(say), comps: comps.flat().filter(Boolean) }); },
     arr(label, values, o = {}) { return { t: 'arr', label, values: clone([...values]), hl: [...toMap(o.hl)], ptr: [...toMap(o.ptr)], range: o.range, noIdx: !!o.noIdx }; },
     chars(label, str, o = {}) { return A.arr(label, [...str], o); },
@@ -374,7 +378,7 @@ window.PROBLEM = {"num": 452, "title": "Minimum Number of Arrows to Burst Balloo
   /* ---------- complexity chart ---------- */
   const CLASSES = [
     ['1', 'O(1)', n => 1], ['log', 'O(log n)', n => Math.log2(n)], ['n', 'O(n)', n => n],
-    ['nlogn', 'O(n log n)', n => n * Math.log2(n)], ['n2', 'O(n²)', n => n * n], ['exp', 'O(2ⁿ)', n => 2 ** n]
+    ['nlogn', 'O(n log n)', n => n * Math.log2(n)], ['n2', 'O(n²)', n => n * n], ['n3', 'O(n³)', n => n ** 3], ['exp', 'O(2ⁿ)', n => 2 ** n]
   ];
   function chartSvg(me) {
     const W = 360, H = 200, pad = 28, maxN = 12, maxY = 36;
@@ -386,7 +390,7 @@ window.PROBLEM = {"num": 452, "title": "Minimum Number of Arrows to Burst Balloo
       for (let n = 1; n <= maxN; n += 0.25) { const y = f(n); if (y > maxY) break; pts.push([pad + (n / maxN) * (W - pad - 12), H - pad - (y / maxY) * (H - pad - 12)]); }
       const last = pts[pts.length - 1];
       s += `<polyline class="curve ${k === me ? 'me' : ''}" points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}"/>`;
-      s += `<text class="${k === me ? 'me' : ''}" x="${k === 'exp' ? last[0] - 44 : Math.min(last[0] + 4, W - 64)}" y="${Math.max(last[1] - 6, 12)}">${label}</text>`;
+      s += `<text class="${k === me ? 'me' : ''}" x="${k === 'exp' || k === 'n3' ? last[0] - 44 : Math.min(last[0] + 4, W - 64)}" y="${Math.max(last[1] - 6, 12)}">${label}</text>`;
     });
     return s + '</svg>';
   }
@@ -597,7 +601,7 @@ window.PROBLEM = {"num": 452, "title": "Minimum Number of Arrows to Burst Balloo
     try { window.trace(A); } catch (e) { console.error(e); }
     if (!scenarios.length && frames.length) { const fr = frames; scenarios.push({ title: 'Example', desc: '', fn: () => frames.push(...fr) }); }
     if (!scenarios.length) scenarios.push({ title: 'Example', desc: '', fn: () => A.step('No steps.') });
-    $('scen').innerHTML = scenarios.map((s, i) => `<button title="${esc(s.desc)}">${i + 1}. ${esc(s.title)}<small>${esc(s.desc)}</small></button>`).join('');
+    $('scen').innerHTML = scenarios.map(s => `<button title="${esc(s.desc || s.title)}">${esc(s.title)}${s.desc ? `<small>${esc(s.desc)}</small>` : ''}</button>`).join('');
     [...$('scen').children].forEach((b, i) => (b.onclick = () => selectScenario(i)));
     $('scount').textContent = scenarios.length;
     window.__scenarios = scenarios.map((s, i) => () => { selectScenario(i); return frames; });

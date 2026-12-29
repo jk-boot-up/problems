@@ -1,0 +1,57 @@
+# 1109. Corporate Flight Bookings — v1: Add to every flight
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Prefix Sum &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/corporate-flight-bookings/)
+
+## Problem
+
+`bookings[i] = [first, last, seats]` reserves `seats` seats on each of the flights `first` to `last`. Return the total for each of the `n` flights.
+
+**Example**
+```
+[[1,2,10],[2,3,20],[2,5,25]], n = 5 → [10,55,45,25,25]
+[[1,2,10],[2,2,15]], n = 2          → [10,25]
+```
+
+**Constraints**
+* up to `2 * 10^4` flights and bookings
+
+## Approach: Add to every flight
+
+> Go through all flights of each booking.
+
+**Brute force.** Long bookings touch many flights.
+
+* Time: **O(n · b)** — up to `n` flights per booking.
+* Space: **O(1)** — besides the result.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p1109/v1/FlightBookings.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p1109/v1/FlightBookingsTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-record-only-the-changes](../v2-record-only-the-changes/README.md): Record only the changes (`O(n + b)` time, `O(1)` space)

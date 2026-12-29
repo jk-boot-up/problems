@@ -1,0 +1,60 @@
+# 2958. Length of Longest Subarray With at Most K Frequency — v1: Extend from each start
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Sliding Window &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/)
+
+## Problem
+
+A subarray is good if no number occurs in it more than `k` times. Return the length of the longest good subarray.
+
+**Example**
+```
+[1,2,3,1,2,3,1,2], k = 2 → 6
+[1,2,1,2,1,2,1,2], k = 1 → 2
+[5,5,5,5,5,5,5], k = 4   → 4
+```
+
+**Constraints**
+* up to `10^5` numbers up to `10^9`
+
+## Approach: Extend from each start
+
+> Go to the right from every start until a number occurs too often.
+
+**Brute force.** Begin with an empty map for each start.
+
+* Time: **O(n²)** — all starts with up to `n` steps.
+* Space: **O(n)** — the map.
+
+Hash lookups use `MyHashMap` / `MyHashSet`, our own hash table (bucket array, chaining, resizing), instead of `java.util.HashMap`.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p2958/v1/AtMostKFrequency.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p2958/v1/AtMostKFrequencyTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-shrink-until-the-count-fits](../v2-shrink-until-the-count-fits/README.md): Shrink until the count fits (`O(n)` time, `O(n)` space)
