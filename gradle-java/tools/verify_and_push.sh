@@ -7,6 +7,7 @@ BRANCH=$(git rev-parse --abbrev-ref HEAD)
 failed=""
 for d in "$@"; do
   echo "=== $d"
+  all_ok=1
   for v in "$d"/v*/; do
     v=${v%/}; log=/tmp/gradle-$(basename "$d")-$(basename "$v").log; ok=0
     for attempt in 1 2 3; do  # retry: Maven Central sometimes answers 429 Too Many Requests
@@ -14,9 +15,9 @@ for d in "$@"; do
       grep -q "429" "$log" || break
       sleep 20
     done
-    [ $ok = 1 ] || { grep -v JAVA_TOOL_OPTIONS "$log" | tail -40; echo "TESTS FAILED: $v"; }
+    [ $ok = 1 ] || { grep -v JAVA_TOOL_OPTIONS "$log" | tail -40 || true; echo "TESTS FAILED: $v"; all_ok=0; }
   done
-  if [ $ok != 1 ]; then failed="$failed $d"; continue; fi
+  if [ $all_ok != 1 ]; then failed="$failed $d"; continue; fi
   if ! node tools/check_animations.js "$d"/v*/; then echo "ANIMATION FAILED: $d"; failed="$failed $d"; continue; fi
   git add "$d"
   git diff --cached --quiet && { echo "unchanged $d"; continue; }

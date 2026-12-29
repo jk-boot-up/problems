@@ -1,616 +1,629 @@
 // Composite build for convenience only: every solution folder is a standalone Gradle project.
-// Including them here lets `./gradlew testAll` (run from gradle-java/) test all of them in one go.
+// `./gradlew testAll` (run from gradle-java/) tests all of them in one go. One process cannot hold every project
+// (it runs out of native threads), so testAll starts one nested build per batch: `./gradlew testBatch -Pbatch=N`.
 rootProject.name = "leetcode-top-500"
 
-includeBuild("0088-merge-sorted-array/v1-copy-and-sort") { name = "0088-merge-sorted-array-v1-copy-and-sort" }
-includeBuild("0088-merge-sorted-array/v2-three-pointers-from-the-back") { name = "0088-merge-sorted-array-v2-three-pointers-from-the-back" }
-includeBuild("0027-remove-element/v1-read-write-pointers") { name = "0027-remove-element-v1-read-write-pointers" }
-includeBuild("0026-remove-duplicates-from-sorted-array/v1-two-pointers") { name = "0026-remove-duplicates-from-sorted-array-v1-two-pointers" }
-includeBuild("0080-remove-duplicates-from-sorted-array-ii/v1-compare-two-back") { name = "0080-remove-duplicates-from-sorted-array-ii-v1-compare-two-back" }
-includeBuild("0169-majority-element/v1-hash-map-counting") { name = "0169-majority-element-v1-hash-map-counting" }
-includeBuild("0169-majority-element/v2-sort-and-take-the-middle") { name = "0169-majority-element-v2-sort-and-take-the-middle" }
-includeBuild("0169-majority-element/v3-boyer-moore-voting") { name = "0169-majority-element-v3-boyer-moore-voting" }
-includeBuild("0189-rotate-array/v1-extra-array") { name = "0189-rotate-array-v1-extra-array" }
-includeBuild("0189-rotate-array/v2-triple-reversal") { name = "0189-rotate-array-v2-triple-reversal" }
-includeBuild("0121-best-time-to-buy-and-sell-stock/v1-brute-force") { name = "0121-best-time-to-buy-and-sell-stock-v1-brute-force" }
-includeBuild("0121-best-time-to-buy-and-sell-stock/v2-one-pass-running-minimum") { name = "0121-best-time-to-buy-and-sell-stock-v2-one-pass-running-minimum" }
-includeBuild("0122-best-time-to-buy-and-sell-stock-ii/v1-greedy-daily-gains") { name = "0122-best-time-to-buy-and-sell-stock-ii-v1-greedy-daily-gains" }
-includeBuild("0055-jump-game/v1-greedy-reach") { name = "0055-jump-game-v1-greedy-reach" }
-includeBuild("0045-jump-game-ii/v1-dynamic-programming") { name = "0045-jump-game-ii-v1-dynamic-programming" }
-includeBuild("0045-jump-game-ii/v2-greedy-windows") { name = "0045-jump-game-ii-v2-greedy-windows" }
-includeBuild("0274-h-index/v1-sort-descending") { name = "0274-h-index-v1-sort-descending" }
-includeBuild("0274-h-index/v2-counting-buckets") { name = "0274-h-index-v2-counting-buckets" }
-includeBuild("0380-insert-delete-getrandom-o1/v1-array-plus-hash-map") { name = "0380-insert-delete-getrandom-o1-v1-array-plus-hash-map" }
-includeBuild("0238-product-of-array-except-self/v1-prefix-and-suffix-arrays") { name = "0238-product-of-array-except-self-v1-prefix-and-suffix-arrays" }
-includeBuild("0238-product-of-array-except-self/v2-output-array-running-suffix") { name = "0238-product-of-array-except-self-v2-output-array-running-suffix" }
-includeBuild("0134-gas-station/v1-simulate-every-start") { name = "0134-gas-station-v1-simulate-every-start" }
-includeBuild("0134-gas-station/v2-greedy-single-pass") { name = "0134-gas-station-v2-greedy-single-pass" }
-includeBuild("0135-candy/v1-two-passes") { name = "0135-candy-v1-two-passes" }
-includeBuild("0042-trapping-rain-water/v1-prefix-suffix-maximum-arrays") { name = "0042-trapping-rain-water-v1-prefix-suffix-maximum-arrays" }
-includeBuild("0042-trapping-rain-water/v2-two-pointers") { name = "0042-trapping-rain-water-v2-two-pointers" }
-includeBuild("0013-roman-to-integer/v1-look-one-ahead") { name = "0013-roman-to-integer-v1-look-one-ahead" }
-includeBuild("0012-integer-to-roman/v1-greedy-value-table") { name = "0012-integer-to-roman-v1-greedy-value-table" }
-includeBuild("0058-length-of-last-word/v1-backward-scan") { name = "0058-length-of-last-word-v1-backward-scan" }
-includeBuild("0014-longest-common-prefix/v1-vertical-scan") { name = "0014-longest-common-prefix-v1-vertical-scan" }
-includeBuild("0151-reverse-words-in-a-string/v1-split-reverse-join") { name = "0151-reverse-words-in-a-string-v1-split-reverse-join" }
-includeBuild("0151-reverse-words-in-a-string/v2-manual-right-to-left-scan") { name = "0151-reverse-words-in-a-string-v2-manual-right-to-left-scan" }
-includeBuild("0006-zigzag-conversion/v1-row-simulation") { name = "0006-zigzag-conversion-v1-row-simulation" }
-includeBuild("0028-find-the-index-of-the-first-occurrence-in-a-string/v1-brute-force") { name = "0028-find-the-index-of-the-first-occurrence-in-a-string-v1-brute-force" }
-includeBuild("0028-find-the-index-of-the-first-occurrence-in-a-string/v2-kmp") { name = "0028-find-the-index-of-the-first-occurrence-in-a-string-v2-kmp" }
-includeBuild("0068-text-justification/v1-greedy-line-packing") { name = "0068-text-justification-v1-greedy-line-packing" }
-includeBuild("0125-valid-palindrome/v1-two-pointers") { name = "0125-valid-palindrome-v1-two-pointers" }
-includeBuild("0392-is-subsequence/v1-two-pointers") { name = "0392-is-subsequence-v1-two-pointers" }
-includeBuild("0167-two-sum-ii-input-array-is-sorted/v1-binary-search-for-the-partner") { name = "0167-two-sum-ii-input-array-is-sorted-v1-binary-search-for-the-partner" }
-includeBuild("0167-two-sum-ii-input-array-is-sorted/v2-two-pointers") { name = "0167-two-sum-ii-input-array-is-sorted-v2-two-pointers" }
-includeBuild("0011-container-with-most-water/v1-brute-force") { name = "0011-container-with-most-water-v1-brute-force" }
-includeBuild("0011-container-with-most-water/v2-two-pointers") { name = "0011-container-with-most-water-v2-two-pointers" }
-includeBuild("0015-3sum/v1-hash-set-per-fixed-number") { name = "0015-3sum-v1-hash-set-per-fixed-number" }
-includeBuild("0015-3sum/v2-sort-two-pointers") { name = "0015-3sum-v2-sort-two-pointers" }
-includeBuild("0209-minimum-size-subarray-sum/v1-prefix-sums-binary-search") { name = "0209-minimum-size-subarray-sum-v1-prefix-sums-binary-search" }
-includeBuild("0209-minimum-size-subarray-sum/v2-sliding-window") { name = "0209-minimum-size-subarray-sum-v2-sliding-window" }
-includeBuild("0003-longest-substring-without-repeating-characters/v1-window-with-a-hash-set") { name = "0003-longest-substring-without-repeating-characters-v1-window-with-a-hash-set" }
-includeBuild("0003-longest-substring-without-repeating-characters/v2-window-with-last-seen-index") { name = "0003-longest-substring-without-repeating-characters-v2-window-with-last-seen-index" }
-includeBuild("0030-substring-with-concatenation-of-all-words/v1-check-every-start") { name = "0030-substring-with-concatenation-of-all-words-v1-check-every-start" }
-includeBuild("0030-substring-with-concatenation-of-all-words/v2-word-step-sliding-window") { name = "0030-substring-with-concatenation-of-all-words-v2-word-step-sliding-window" }
-includeBuild("0076-minimum-window-substring/v1-sliding-window-with-counts") { name = "0076-minimum-window-substring-v1-sliding-window-with-counts" }
-includeBuild("0036-valid-sudoku/v1-seen-sets-in-one-pass") { name = "0036-valid-sudoku-v1-seen-sets-in-one-pass" }
-includeBuild("0054-spiral-matrix/v1-shrinking-boundaries") { name = "0054-spiral-matrix-v1-shrinking-boundaries" }
-includeBuild("0048-rotate-image/v1-copy-into-a-new-matrix") { name = "0048-rotate-image-v1-copy-into-a-new-matrix" }
-includeBuild("0048-rotate-image/v2-transpose-reverse-rows") { name = "0048-rotate-image-v2-transpose-reverse-rows" }
-includeBuild("0073-set-matrix-zeroes/v1-row-and-column-sets") { name = "0073-set-matrix-zeroes-v1-row-and-column-sets" }
-includeBuild("0073-set-matrix-zeroes/v2-markers-in-row-column-0") { name = "0073-set-matrix-zeroes-v2-markers-in-row-column-0" }
-includeBuild("0289-game-of-life/v1-copy-of-the-board") { name = "0289-game-of-life-v1-copy-of-the-board" }
-includeBuild("0289-game-of-life/v2-in-place-two-bit-states") { name = "0289-game-of-life-v2-in-place-two-bit-states" }
-includeBuild("0383-ransom-note/v1-letter-counts") { name = "0383-ransom-note-v1-letter-counts" }
-includeBuild("0205-isomorphic-strings/v1-two-way-mapping") { name = "0205-isomorphic-strings-v1-two-way-mapping" }
-includeBuild("0290-word-pattern/v1-two-way-mapping") { name = "0290-word-pattern-v1-two-way-mapping" }
-includeBuild("0242-valid-anagram/v1-sort-both-strings") { name = "0242-valid-anagram-v1-sort-both-strings" }
-includeBuild("0242-valid-anagram/v2-letter-counts") { name = "0242-valid-anagram-v2-letter-counts" }
-includeBuild("0049-group-anagrams/v1-sorted-word-key") { name = "0049-group-anagrams-v1-sorted-word-key" }
-includeBuild("0049-group-anagrams/v2-letter-count-key") { name = "0049-group-anagrams-v2-letter-count-key" }
-includeBuild("0001-two-sum/v1-brute-force") { name = "0001-two-sum-v1-brute-force" }
-includeBuild("0001-two-sum/v2-one-pass-hash-map") { name = "0001-two-sum-v2-one-pass-hash-map" }
-includeBuild("0202-happy-number/v1-seen-set") { name = "0202-happy-number-v1-seen-set" }
-includeBuild("0202-happy-number/v2-floyd-cycle-detection") { name = "0202-happy-number-v2-floyd-cycle-detection" }
-includeBuild("0219-contains-duplicate-ii/v1-check-the-next-k-values") { name = "0219-contains-duplicate-ii-v1-check-the-next-k-values" }
-includeBuild("0219-contains-duplicate-ii/v2-last-index-map") { name = "0219-contains-duplicate-ii-v2-last-index-map" }
-includeBuild("0128-longest-consecutive-sequence/v1-sort-and-scan") { name = "0128-longest-consecutive-sequence-v1-sort-and-scan" }
-includeBuild("0128-longest-consecutive-sequence/v2-hash-set-count-from-run-starts") { name = "0128-longest-consecutive-sequence-v2-hash-set-count-from-run-starts" }
-includeBuild("0228-summary-ranges/v1-single-scan") { name = "0228-summary-ranges-v1-single-scan" }
-includeBuild("0056-merge-intervals/v1-sort-then-sweep") { name = "0056-merge-intervals-v1-sort-then-sweep" }
-includeBuild("0057-insert-interval/v1-three-phase-linear-scan") { name = "0057-insert-interval-v1-three-phase-linear-scan" }
-includeBuild("0452-minimum-number-of-arrows-to-burst-balloons/v1-greedy-by-end-point") { name = "0452-minimum-number-of-arrows-to-burst-balloons-v1-greedy-by-end-point" }
-includeBuild("0020-valid-parentheses/v1-stack-of-openers") { name = "0020-valid-parentheses-v1-stack-of-openers" }
-includeBuild("0071-simplify-path/v1-stack-of-directories") { name = "0071-simplify-path-v1-stack-of-directories" }
-includeBuild("0155-min-stack/v1-value-and-minimum-pairs") { name = "0155-min-stack-v1-value-and-minimum-pairs" }
-includeBuild("0150-evaluate-reverse-polish-notation/v1-operand-stack") { name = "0150-evaluate-reverse-polish-notation-v1-operand-stack" }
-includeBuild("0224-basic-calculator/v1-sign-stack") { name = "0224-basic-calculator-v1-sign-stack" }
-includeBuild("0141-linked-list-cycle/v1-visited-node-set") { name = "0141-linked-list-cycle-v1-visited-node-set" }
-includeBuild("0141-linked-list-cycle/v2-floyd-fast-and-slow-pointers") { name = "0141-linked-list-cycle-v2-floyd-fast-and-slow-pointers" }
-includeBuild("0002-add-two-numbers/v1-digit-by-digit-with-carry") { name = "0002-add-two-numbers-v1-digit-by-digit-with-carry" }
-includeBuild("0021-merge-two-sorted-lists/v1-recursive") { name = "0021-merge-two-sorted-lists-v1-recursive" }
-includeBuild("0021-merge-two-sorted-lists/v2-iterative-with-dummy-head") { name = "0021-merge-two-sorted-lists-v2-iterative-with-dummy-head" }
-includeBuild("0138-copy-list-with-random-pointer/v1-old-to-new-hash-map") { name = "0138-copy-list-with-random-pointer-v1-old-to-new-hash-map" }
-includeBuild("0138-copy-list-with-random-pointer/v2-interleaved-copies") { name = "0138-copy-list-with-random-pointer-v2-interleaved-copies" }
-includeBuild("0092-reverse-linked-list-ii/v1-one-pass-head-insertion") { name = "0092-reverse-linked-list-ii-v1-one-pass-head-insertion" }
-includeBuild("0025-reverse-nodes-in-k-group/v1-iterative-group-reversal") { name = "0025-reverse-nodes-in-k-group-v1-iterative-group-reversal" }
-includeBuild("0019-remove-nth-node-from-end-of-list/v1-count-length-then-remove") { name = "0019-remove-nth-node-from-end-of-list-v1-count-length-then-remove" }
-includeBuild("0019-remove-nth-node-from-end-of-list/v2-one-pass-gap-of-n") { name = "0019-remove-nth-node-from-end-of-list-v2-one-pass-gap-of-n" }
-includeBuild("0082-remove-duplicates-from-sorted-list-ii/v1-skip-whole-runs") { name = "0082-remove-duplicates-from-sorted-list-ii-v1-skip-whole-runs" }
-includeBuild("0061-rotate-list/v1-ring-and-cut") { name = "0061-rotate-list-v1-ring-and-cut" }
-includeBuild("0086-partition-list/v1-two-chains") { name = "0086-partition-list-v1-two-chains" }
-includeBuild("0146-lru-cache/v1-hash-map-doubly-linked-list") { name = "0146-lru-cache-v1-hash-map-doubly-linked-list" }
-includeBuild("0104-maximum-depth-of-binary-tree/v1-level-order-bfs") { name = "0104-maximum-depth-of-binary-tree-v1-level-order-bfs" }
-includeBuild("0104-maximum-depth-of-binary-tree/v2-recursive-dfs") { name = "0104-maximum-depth-of-binary-tree-v2-recursive-dfs" }
-includeBuild("0100-same-tree/v1-recursive-comparison") { name = "0100-same-tree-v1-recursive-comparison" }
-includeBuild("0226-invert-binary-tree/v1-iterative-bfs") { name = "0226-invert-binary-tree-v1-iterative-bfs" }
-includeBuild("0226-invert-binary-tree/v2-recursive-swap") { name = "0226-invert-binary-tree-v2-recursive-swap" }
-includeBuild("0101-symmetric-tree/v1-iterative-queue-of-pairs") { name = "0101-symmetric-tree-v1-iterative-queue-of-pairs" }
-includeBuild("0101-symmetric-tree/v2-recursive-mirror-check") { name = "0101-symmetric-tree-v2-recursive-mirror-check" }
-includeBuild("0105-construct-binary-tree-from-preorder-and-inorder-traversal/v1-linear-search-for-the-root") { name = "0105-construct-binary-tree-from-preorder-and-inorder-traversal-v1-linear-search-for-the-root" }
-includeBuild("0105-construct-binary-tree-from-preorder-and-inorder-traversal/v2-hash-map-of-inorder-positions") { name = "0105-construct-binary-tree-from-preorder-and-inorder-traversal-v2-hash-map-of-inorder-positions" }
-includeBuild("0106-construct-binary-tree-from-inorder-and-postorder-traversal/v1-hash-map-walk-postorder-backwards") { name = "0106-construct-binary-tree-from-inorder-and-postorder-traversal-v1-hash-map-walk-postorder-backwards" }
-includeBuild("0117-populating-next-right-pointers-in-each-node-ii/v1-bfs-with-a-queue") { name = "0117-populating-next-right-pointers-in-each-node-ii-v1-bfs-with-a-queue" }
-includeBuild("0117-populating-next-right-pointers-in-each-node-ii/v2-level-walk-with-o-1-space") { name = "0117-populating-next-right-pointers-in-each-node-ii-v2-level-walk-with-o-1-space" }
-includeBuild("0114-flatten-binary-tree-to-linked-list/v1-preorder-list-then-relink") { name = "0114-flatten-binary-tree-to-linked-list-v1-preorder-list-then-relink" }
-includeBuild("0114-flatten-binary-tree-to-linked-list/v2-in-place-splicing-o-1-space") { name = "0114-flatten-binary-tree-to-linked-list-v2-in-place-splicing-o-1-space" }
-includeBuild("0112-path-sum/v1-recursive-dfs") { name = "0112-path-sum-v1-recursive-dfs" }
-includeBuild("0129-sum-root-to-leaf-numbers/v1-dfs-carrying-the-number") { name = "0129-sum-root-to-leaf-numbers-v1-dfs-carrying-the-number" }
-includeBuild("0124-binary-tree-maximum-path-sum/v1-post-order-dfs-with-gains") { name = "0124-binary-tree-maximum-path-sum-v1-post-order-dfs-with-gains" }
-includeBuild("0173-binary-search-tree-iterator/v1-flatten-to-a-list-first") { name = "0173-binary-search-tree-iterator-v1-flatten-to-a-list-first" }
-includeBuild("0173-binary-search-tree-iterator/v2-controlled-stack") { name = "0173-binary-search-tree-iterator-v2-controlled-stack" }
-includeBuild("0222-count-complete-tree-nodes/v1-count-every-node") { name = "0222-count-complete-tree-nodes-v1-count-every-node" }
-includeBuild("0222-count-complete-tree-nodes/v2-perfect-subtree-shortcut") { name = "0222-count-complete-tree-nodes-v2-perfect-subtree-shortcut" }
-includeBuild("0236-lowest-common-ancestor-of-a-binary-tree/v1-parent-map-and-ancestor-set") { name = "0236-lowest-common-ancestor-of-a-binary-tree-v1-parent-map-and-ancestor-set" }
-includeBuild("0236-lowest-common-ancestor-of-a-binary-tree/v2-recursive-search") { name = "0236-lowest-common-ancestor-of-a-binary-tree-v2-recursive-search" }
-includeBuild("0199-binary-tree-right-side-view/v1-right-first-dfs") { name = "0199-binary-tree-right-side-view-v1-right-first-dfs" }
-includeBuild("0199-binary-tree-right-side-view/v2-level-order-bfs") { name = "0199-binary-tree-right-side-view-v2-level-order-bfs" }
-includeBuild("0637-average-of-levels-in-binary-tree/v1-level-order-bfs") { name = "0637-average-of-levels-in-binary-tree-v1-level-order-bfs" }
-includeBuild("0102-binary-tree-level-order-traversal/v1-queue-level-by-level") { name = "0102-binary-tree-level-order-traversal-v1-queue-level-by-level" }
-includeBuild("0103-binary-tree-zigzag-level-order-traversal/v1-bfs-with-alternating-direction") { name = "0103-binary-tree-zigzag-level-order-traversal-v1-bfs-with-alternating-direction" }
-includeBuild("0530-minimum-absolute-difference-in-bst/v1-in-order-with-previous-value") { name = "0530-minimum-absolute-difference-in-bst-v1-in-order-with-previous-value" }
-includeBuild("0230-kth-smallest-element-in-a-bst/v1-full-in-order-list") { name = "0230-kth-smallest-element-in-a-bst-v1-full-in-order-list" }
-includeBuild("0230-kth-smallest-element-in-a-bst/v2-iterative-in-order-stop-early") { name = "0230-kth-smallest-element-in-a-bst-v2-iterative-in-order-stop-early" }
-includeBuild("0098-validate-binary-search-tree/v1-in-order-must-increase") { name = "0098-validate-binary-search-tree-v1-in-order-must-increase" }
-includeBuild("0098-validate-binary-search-tree/v2-bounds-recursion") { name = "0098-validate-binary-search-tree-v2-bounds-recursion" }
-includeBuild("0200-number-of-islands/v1-bfs-flood-fill") { name = "0200-number-of-islands-v1-bfs-flood-fill" }
-includeBuild("0200-number-of-islands/v2-dfs-flood-fill") { name = "0200-number-of-islands-v2-dfs-flood-fill" }
-includeBuild("0130-surrounded-regions/v1-flood-fill-from-the-border") { name = "0130-surrounded-regions-v1-flood-fill-from-the-border" }
-includeBuild("0133-clone-graph/v1-recursive-dfs-with-a-clone-map") { name = "0133-clone-graph-v1-recursive-dfs-with-a-clone-map" }
-includeBuild("0133-clone-graph/v2-bfs-with-a-clone-map") { name = "0133-clone-graph-v2-bfs-with-a-clone-map" }
-includeBuild("0399-evaluate-division/v1-weighted-union-find") { name = "0399-evaluate-division-v1-weighted-union-find" }
-includeBuild("0399-evaluate-division/v2-weighted-graph-dfs") { name = "0399-evaluate-division-v2-weighted-graph-dfs" }
-includeBuild("0207-course-schedule/v1-dfs-cycle-detection") { name = "0207-course-schedule-v1-dfs-cycle-detection" }
-includeBuild("0207-course-schedule/v2-kahn-s-topological-sort") { name = "0207-course-schedule-v2-kahn-s-topological-sort" }
-includeBuild("0210-course-schedule-ii/v1-kahn-s-topological-sort") { name = "0210-course-schedule-ii-v1-kahn-s-topological-sort" }
-includeBuild("0909-snakes-and-ladders/v1-bfs-over-squares") { name = "0909-snakes-and-ladders-v1-bfs-over-squares" }
-includeBuild("0433-minimum-genetic-mutation/v1-bfs-over-gene-strings") { name = "0433-minimum-genetic-mutation-v1-bfs-over-gene-strings" }
-includeBuild("0127-word-ladder/v1-one-directional-bfs") { name = "0127-word-ladder-v1-one-directional-bfs" }
-includeBuild("0127-word-ladder/v2-bidirectional-bfs") { name = "0127-word-ladder-v2-bidirectional-bfs" }
-includeBuild("0208-implement-trie-prefix-tree/v1-array-of-children-trie") { name = "0208-implement-trie-prefix-tree-v1-array-of-children-trie" }
-includeBuild("0211-design-add-and-search-words-data-structure/v1-trie-with-wildcard-dfs") { name = "0211-design-add-and-search-words-data-structure-v1-trie-with-wildcard-dfs" }
-includeBuild("0212-word-search-ii/v1-separate-dfs-for-every-word") { name = "0212-word-search-ii-v1-separate-dfs-for-every-word" }
-includeBuild("0212-word-search-ii/v2-trie-backtracking") { name = "0212-word-search-ii-v2-trie-backtracking" }
-includeBuild("0017-letter-combinations-of-a-phone-number/v1-iterative-expansion") { name = "0017-letter-combinations-of-a-phone-number-v1-iterative-expansion" }
-includeBuild("0017-letter-combinations-of-a-phone-number/v2-backtracking") { name = "0017-letter-combinations-of-a-phone-number-v2-backtracking" }
-includeBuild("0077-combinations/v1-backtracking-with-pruning") { name = "0077-combinations-v1-backtracking-with-pruning" }
-includeBuild("0046-permutations/v1-path-with-used-flags") { name = "0046-permutations-v1-path-with-used-flags" }
-includeBuild("0046-permutations/v2-in-place-swapping") { name = "0046-permutations-v2-in-place-swapping" }
-includeBuild("0039-combination-sum/v1-sorted-backtracking") { name = "0039-combination-sum-v1-sorted-backtracking" }
-includeBuild("0052-n-queens-ii/v1-boolean-arrays") { name = "0052-n-queens-ii-v1-boolean-arrays" }
-includeBuild("0052-n-queens-ii/v2-bitmask-backtracking") { name = "0052-n-queens-ii-v2-bitmask-backtracking" }
-includeBuild("0022-generate-parentheses/v1-backtracking-with-open-close-counts") { name = "0022-generate-parentheses-v1-backtracking-with-open-close-counts" }
-includeBuild("0079-word-search/v1-dfs-backtracking") { name = "0079-word-search-v1-dfs-backtracking" }
-includeBuild("0108-convert-sorted-array-to-binary-search-tree/v1-middle-element-as-root") { name = "0108-convert-sorted-array-to-binary-search-tree-v1-middle-element-as-root" }
-includeBuild("0148-sort-list/v1-top-down-merge-sort") { name = "0148-sort-list-v1-top-down-merge-sort" }
-includeBuild("0148-sort-list/v2-bottom-up-merge-sort-o-1-space") { name = "0148-sort-list-v2-bottom-up-merge-sort-o-1-space" }
-includeBuild("0427-construct-quad-tree/v1-recursive-quadrants") { name = "0427-construct-quad-tree-v1-recursive-quadrants" }
-includeBuild("0023-merge-k-sorted-lists/v1-min-heap-of-list-heads") { name = "0023-merge-k-sorted-lists-v1-min-heap-of-list-heads" }
-includeBuild("0023-merge-k-sorted-lists/v2-pairwise-divide-and-conquer") { name = "0023-merge-k-sorted-lists-v2-pairwise-divide-and-conquer" }
-includeBuild("0053-maximum-subarray/v1-brute-force-over-all-starts") { name = "0053-maximum-subarray-v1-brute-force-over-all-starts" }
-includeBuild("0053-maximum-subarray/v2-kadane-s-algorithm") { name = "0053-maximum-subarray-v2-kadane-s-algorithm" }
-includeBuild("0918-maximum-sum-circular-subarray/v1-max-and-min-kadane") { name = "0918-maximum-sum-circular-subarray-v1-max-and-min-kadane" }
-includeBuild("0035-search-insert-position/v1-lower-bound-binary-search") { name = "0035-search-insert-position-v1-lower-bound-binary-search" }
-includeBuild("0074-search-a-2d-matrix/v1-binary-search-on-the-flattened-index") { name = "0074-search-a-2d-matrix-v1-binary-search-on-the-flattened-index" }
-includeBuild("0162-find-peak-element/v1-linear-scan") { name = "0162-find-peak-element-v1-linear-scan" }
-includeBuild("0162-find-peak-element/v2-binary-search-uphill") { name = "0162-find-peak-element-v2-binary-search-uphill" }
-includeBuild("0033-search-in-rotated-sorted-array/v1-binary-search-on-the-sorted-half") { name = "0033-search-in-rotated-sorted-array-v1-binary-search-on-the-sorted-half" }
-includeBuild("0034-find-first-and-last-position-of-element-in-sorted-array/v1-two-lower-bounds") { name = "0034-find-first-and-last-position-of-element-in-sorted-array-v1-two-lower-bounds" }
-includeBuild("0153-find-minimum-in-rotated-sorted-array/v1-binary-search-against-the-right-end") { name = "0153-find-minimum-in-rotated-sorted-array-v1-binary-search-against-the-right-end" }
-includeBuild("0004-median-of-two-sorted-arrays/v1-merge-until-the-middle") { name = "0004-median-of-two-sorted-arrays-v1-merge-until-the-middle" }
-includeBuild("0004-median-of-two-sorted-arrays/v2-binary-search-on-the-partition") { name = "0004-median-of-two-sorted-arrays-v2-binary-search-on-the-partition" }
-includeBuild("0215-kth-largest-element-in-an-array/v1-sort") { name = "0215-kth-largest-element-in-an-array-v1-sort" }
-includeBuild("0215-kth-largest-element-in-an-array/v2-min-heap-of-size-k") { name = "0215-kth-largest-element-in-an-array-v2-min-heap-of-size-k" }
-includeBuild("0215-kth-largest-element-in-an-array/v3-quickselect") { name = "0215-kth-largest-element-in-an-array-v3-quickselect" }
-includeBuild("0502-ipo/v1-sort-by-capital-max-heap-of-profits") { name = "0502-ipo-v1-sort-by-capital-max-heap-of-profits" }
-includeBuild("0373-find-k-pairs-with-smallest-sums/v1-min-heap-over-row-heads") { name = "0373-find-k-pairs-with-smallest-sums-v1-min-heap-over-row-heads" }
-includeBuild("0295-find-median-from-data-stream/v1-sorted-list-with-binary-insertion") { name = "0295-find-median-from-data-stream-v1-sorted-list-with-binary-insertion" }
-includeBuild("0295-find-median-from-data-stream/v2-two-heaps") { name = "0295-find-median-from-data-stream-v2-two-heaps" }
-includeBuild("0067-add-binary/v1-right-to-left-with-carry") { name = "0067-add-binary-v1-right-to-left-with-carry" }
-includeBuild("0190-reverse-bits/v1-swap-halves-divide-and-conquer") { name = "0190-reverse-bits-v1-swap-halves-divide-and-conquer" }
-includeBuild("0190-reverse-bits/v2-bit-by-bit-shifting") { name = "0190-reverse-bits-v2-bit-by-bit-shifting" }
-includeBuild("0191-number-of-1-bits/v1-check-all-32-bits") { name = "0191-number-of-1-bits-v1-check-all-32-bits" }
-includeBuild("0191-number-of-1-bits/v2-clear-lowest-set-bit") { name = "0191-number-of-1-bits-v2-clear-lowest-set-bit" }
-includeBuild("0136-single-number/v1-hash-set-toggling") { name = "0136-single-number-v1-hash-set-toggling" }
-includeBuild("0136-single-number/v2-xor-everything") { name = "0136-single-number-v2-xor-everything" }
-includeBuild("0137-single-number-ii/v1-count-each-bit-position") { name = "0137-single-number-ii-v1-count-each-bit-position" }
-includeBuild("0137-single-number-ii/v2-ones-twos-bit-counters") { name = "0137-single-number-ii-v2-ones-twos-bit-counters" }
-includeBuild("0201-bitwise-and-of-numbers-range/v1-common-prefix-by-shifting") { name = "0201-bitwise-and-of-numbers-range-v1-common-prefix-by-shifting" }
-includeBuild("0009-palindrome-number/v1-compare-as-a-string") { name = "0009-palindrome-number-v1-compare-as-a-string" }
-includeBuild("0009-palindrome-number/v2-reverse-half-the-digits") { name = "0009-palindrome-number-v2-reverse-half-the-digits" }
-includeBuild("0066-plus-one/v1-carry-from-the-right") { name = "0066-plus-one-v1-carry-from-the-right" }
-includeBuild("0172-factorial-trailing-zeroes/v1-count-factors-of-five") { name = "0172-factorial-trailing-zeroes-v1-count-factors-of-five" }
-includeBuild("0069-sqrtx/v1-binary-search") { name = "0069-sqrtx-v1-binary-search" }
-includeBuild("0069-sqrtx/v2-newton-s-method") { name = "0069-sqrtx-v2-newton-s-method" }
-includeBuild("0050-powx-n/v1-recursive-fast-power") { name = "0050-powx-n-v1-recursive-fast-power" }
-includeBuild("0050-powx-n/v2-iterative-binary-exponentiation") { name = "0050-powx-n-v2-iterative-binary-exponentiation" }
-includeBuild("0149-max-points-on-a-line/v1-slope-counting-per-anchor") { name = "0149-max-points-on-a-line-v1-slope-counting-per-anchor" }
-includeBuild("0070-climbing-stairs/v1-memoized-recursion") { name = "0070-climbing-stairs-v1-memoized-recursion" }
-includeBuild("0070-climbing-stairs/v2-two-rolling-variables") { name = "0070-climbing-stairs-v2-two-rolling-variables" }
-includeBuild("0198-house-robber/v1-dp-table") { name = "0198-house-robber-v1-dp-table" }
-includeBuild("0198-house-robber/v2-two-rolling-variables") { name = "0198-house-robber-v2-two-rolling-variables" }
-includeBuild("0139-word-break/v1-dp-over-prefixes") { name = "0139-word-break-v1-dp-over-prefixes" }
-includeBuild("0322-coin-change/v1-top-down-memoized-recursion") { name = "0322-coin-change-v1-top-down-memoized-recursion" }
-includeBuild("0322-coin-change/v2-bottom-up-dp") { name = "0322-coin-change-v2-bottom-up-dp" }
-includeBuild("0300-longest-increasing-subsequence/v1-quadratic-dp") { name = "0300-longest-increasing-subsequence-v1-quadratic-dp" }
-includeBuild("0300-longest-increasing-subsequence/v2-tails-array-binary-search") { name = "0300-longest-increasing-subsequence-v2-tails-array-binary-search" }
-includeBuild("0120-triangle/v1-bottom-up-with-one-row") { name = "0120-triangle-v1-bottom-up-with-one-row" }
-includeBuild("0064-minimum-path-sum/v1-full-dp-table") { name = "0064-minimum-path-sum-v1-full-dp-table" }
-includeBuild("0064-minimum-path-sum/v2-one-rolling-row") { name = "0064-minimum-path-sum-v2-one-rolling-row" }
-includeBuild("0063-unique-paths-ii/v1-one-rolling-row") { name = "0063-unique-paths-ii-v1-one-rolling-row" }
-includeBuild("0005-longest-palindromic-substring/v1-dp-table") { name = "0005-longest-palindromic-substring-v1-dp-table" }
-includeBuild("0005-longest-palindromic-substring/v2-expand-around-centre") { name = "0005-longest-palindromic-substring-v2-expand-around-centre" }
-includeBuild("0097-interleaving-string/v1-2d-dp-table") { name = "0097-interleaving-string-v1-2d-dp-table" }
-includeBuild("0097-interleaving-string/v2-1d-dp") { name = "0097-interleaving-string-v2-1d-dp" }
-includeBuild("0072-edit-distance/v1-2d-dp-table") { name = "0072-edit-distance-v1-2d-dp-table" }
-includeBuild("0123-best-time-to-buy-and-sell-stock-iii/v1-four-state-machine") { name = "0123-best-time-to-buy-and-sell-stock-iii-v1-four-state-machine" }
-includeBuild("0188-best-time-to-buy-and-sell-stock-iv/v1-k-state-machine") { name = "0188-best-time-to-buy-and-sell-stock-iv-v1-k-state-machine" }
-includeBuild("0221-maximal-square/v1-dp-on-square-sides") { name = "0221-maximal-square-v1-dp-on-square-sides" }
-includeBuild("0217-contains-duplicate/v1-sort-and-compare-neighbours") { name = "0217-contains-duplicate-v1-sort-and-compare-neighbours" }
-includeBuild("0217-contains-duplicate/v2-hash-set") { name = "0217-contains-duplicate-v2-hash-set" }
-includeBuild("0347-top-k-frequent-elements/v1-counting-min-heap-of-size-k") { name = "0347-top-k-frequent-elements-v1-counting-min-heap-of-size-k" }
-includeBuild("0347-top-k-frequent-elements/v2-counting-bucket-sort") { name = "0347-top-k-frequent-elements-v2-counting-bucket-sort" }
-includeBuild("0206-reverse-linked-list/v1-recursive") { name = "0206-reverse-linked-list-v1-recursive" }
-includeBuild("0206-reverse-linked-list/v2-iterative-pointer-reversal") { name = "0206-reverse-linked-list-v2-iterative-pointer-reversal" }
-includeBuild("0704-binary-search/v1-classic-binary-search") { name = "0704-binary-search-v1-classic-binary-search" }
-includeBuild("0283-move-zeroes/v1-swap-with-write-pointer") { name = "0283-move-zeroes-v1-swap-with-write-pointer" }
-includeBuild("0344-reverse-string/v1-two-pointers") { name = "0344-reverse-string-v1-two-pointers" }
-includeBuild("0268-missing-number/v1-gauss-sum") { name = "0268-missing-number-v1-gauss-sum" }
-includeBuild("0268-missing-number/v2-xor-indices-and-values") { name = "0268-missing-number-v2-xor-indices-and-values" }
-includeBuild("0287-find-the-duplicate-number/v1-seen-set") { name = "0287-find-the-duplicate-number-v1-seen-set" }
-includeBuild("0287-find-the-duplicate-number/v2-floyd-cycle-detection") { name = "0287-find-the-duplicate-number-v2-floyd-cycle-detection" }
-includeBuild("0041-first-missing-positive/v1-cyclic-placement") { name = "0041-first-missing-positive-v1-cyclic-placement" }
-includeBuild("0031-next-permutation/v1-pivot-swap-reverse") { name = "0031-next-permutation-v1-pivot-swap-reverse" }
-includeBuild("0075-sort-colors/v1-dutch-national-flag") { name = "0075-sort-colors-v1-dutch-national-flag" }
-includeBuild("0078-subsets/v1-bitmask-enumeration") { name = "0078-subsets-v1-bitmask-enumeration" }
-includeBuild("0078-subsets/v2-backtracking") { name = "0078-subsets-v2-backtracking" }
-includeBuild("0090-subsets-ii/v1-sorted-backtracking-with-skips") { name = "0090-subsets-ii-v1-sorted-backtracking-with-skips" }
-includeBuild("0040-combination-sum-ii/v1-sorted-backtracking-with-skips") { name = "0040-combination-sum-ii-v1-sorted-backtracking-with-skips" }
-includeBuild("0047-permutations-ii/v1-sorted-backtracking-with-used-flags") { name = "0047-permutations-ii-v1-sorted-backtracking-with-used-flags" }
-includeBuild("0051-n-queens/v1-backtracking-with-attack-sets") { name = "0051-n-queens-v1-backtracking-with-attack-sets" }
-includeBuild("0131-palindrome-partitioning/v1-backtracking-over-prefixes") { name = "0131-palindrome-partitioning-v1-backtracking-over-prefixes" }
-includeBuild("0037-sudoku-solver/v1-backtracking-with-bitmasks") { name = "0037-sudoku-solver-v1-backtracking-with-bitmasks" }
-includeBuild("0010-regular-expression-matching/v1-bottom-up-dp") { name = "0010-regular-expression-matching-v1-bottom-up-dp" }
-includeBuild("0044-wildcard-matching/v1-dp-table") { name = "0044-wildcard-matching-v1-dp-table" }
-includeBuild("0044-wildcard-matching/v2-greedy-with-star-backtracking") { name = "0044-wildcard-matching-v2-greedy-with-star-backtracking" }
-includeBuild("0032-longest-valid-parentheses/v1-index-stack-with-sentinel") { name = "0032-longest-valid-parentheses-v1-index-stack-with-sentinel" }
-includeBuild("0084-largest-rectangle-in-histogram/v1-monotonic-stack") { name = "0084-largest-rectangle-in-histogram-v1-monotonic-stack" }
-includeBuild("0085-maximal-rectangle/v1-row-histograms-monotonic-stack") { name = "0085-maximal-rectangle-v1-row-histograms-monotonic-stack" }
-includeBuild("0062-unique-paths/v1-combinatorics") { name = "0062-unique-paths-v1-combinatorics" }
-includeBuild("0062-unique-paths/v2-one-rolling-row") { name = "0062-unique-paths-v2-one-rolling-row" }
-includeBuild("0091-decode-ways/v1-two-rolling-variables") { name = "0091-decode-ways-v1-two-rolling-variables" }
-includeBuild("0096-unique-binary-search-trees/v1-catalan-dp") { name = "0096-unique-binary-search-trees-v1-catalan-dp" }
-includeBuild("0094-binary-tree-inorder-traversal/v1-recursive") { name = "0094-binary-tree-inorder-traversal-v1-recursive" }
-includeBuild("0094-binary-tree-inorder-traversal/v2-iterative-with-a-stack") { name = "0094-binary-tree-inorder-traversal-v2-iterative-with-a-stack" }
-includeBuild("0144-binary-tree-preorder-traversal/v1-iterative-with-a-stack") { name = "0144-binary-tree-preorder-traversal-v1-iterative-with-a-stack" }
-includeBuild("0145-binary-tree-postorder-traversal/v1-reversed-modified-preorder") { name = "0145-binary-tree-postorder-traversal-v1-reversed-modified-preorder" }
-includeBuild("0110-balanced-binary-tree/v1-height-with-early-exit") { name = "0110-balanced-binary-tree-v1-height-with-early-exit" }
-includeBuild("0111-minimum-depth-of-binary-tree/v1-bfs-to-the-first-leaf") { name = "0111-minimum-depth-of-binary-tree-v1-bfs-to-the-first-leaf" }
-includeBuild("0113-path-sum-ii/v1-dfs-with-backtracking") { name = "0113-path-sum-ii-v1-dfs-with-backtracking" }
-includeBuild("0118-pascals-triangle/v1-row-by-row") { name = "0118-pascals-triangle-v1-row-by-row" }
-includeBuild("0115-distinct-subsequences/v1-1d-dp") { name = "0115-distinct-subsequences-v1-1d-dp" }
-includeBuild("0142-linked-list-cycle-ii/v1-visited-node-set") { name = "0142-linked-list-cycle-ii-v1-visited-node-set" }
-includeBuild("0142-linked-list-cycle-ii/v2-floyd-meet-then-find-the-entrance") { name = "0142-linked-list-cycle-ii-v2-floyd-meet-then-find-the-entrance" }
-includeBuild("0143-reorder-list/v1-split-reverse-merge") { name = "0143-reorder-list-v1-split-reverse-merge" }
-includeBuild("0152-maximum-product-subarray/v1-max-and-min-running-products") { name = "0152-maximum-product-subarray-v1-max-and-min-running-products" }
-includeBuild("0160-intersection-of-two-linked-lists/v1-switching-pointers") { name = "0160-intersection-of-two-linked-lists-v1-switching-pointers" }
-includeBuild("0234-palindrome-linked-list/v1-reverse-second-half") { name = "0234-palindrome-linked-list-v1-reverse-second-half" }
-includeBuild("0024-swap-nodes-in-pairs/v1-iterative-re-linking") { name = "0024-swap-nodes-in-pairs-v1-iterative-re-linking" }
-includeBuild("0328-odd-even-linked-list/v1-two-interleaved-chains") { name = "0328-odd-even-linked-list-v1-two-interleaved-chains" }
-includeBuild("0229-majority-element-ii/v1-two-candidate-voting") { name = "0229-majority-element-ii-v1-two-candidate-voting" }
-includeBuild("0239-sliding-window-maximum/v1-monotonic-deque") { name = "0239-sliding-window-maximum-v1-monotonic-deque" }
-includeBuild("0240-search-a-2d-matrix-ii/v1-staircase-from-the-top-right") { name = "0240-search-a-2d-matrix-ii-v1-staircase-from-the-top-right" }
-includeBuild("0279-perfect-squares/v1-dp-over-amounts") { name = "0279-perfect-squares-v1-dp-over-amounts" }
-includeBuild("0309-best-time-to-buy-and-sell-stock-with-cooldown/v1-three-state-machine") { name = "0309-best-time-to-buy-and-sell-stock-with-cooldown-v1-three-state-machine" }
-includeBuild("0714-best-time-to-buy-and-sell-stock-with-transaction-fee/v1-two-state-machine") { name = "0714-best-time-to-buy-and-sell-stock-with-transaction-fee-v1-two-state-machine" }
-includeBuild("0312-burst-balloons/v1-interval-dp-on-the-last-balloon") { name = "0312-burst-balloons-v1-interval-dp-on-the-last-balloon" }
-includeBuild("0329-longest-increasing-path-in-a-matrix/v1-memoized-dfs") { name = "0329-longest-increasing-path-in-a-matrix-v1-memoized-dfs" }
-includeBuild("0213-house-robber-ii/v1-two-linear-passes") { name = "0213-house-robber-ii-v1-two-linear-passes" }
-includeBuild("0337-house-robber-iii/v1-post-order-pair-dp") { name = "0337-house-robber-iii-v1-post-order-pair-dp" }
-includeBuild("0338-counting-bits/v1-dp-on-i-1") { name = "0338-counting-bits-v1-dp-on-i-1" }
-includeBuild("0371-sum-of-two-integers/v1-xor-and-carry") { name = "0371-sum-of-two-integers-v1-xor-and-carry" }
-includeBuild("0416-partition-equal-subset-sum/v1-0-1-knapsack-on-sums") { name = "0416-partition-equal-subset-sum-v1-0-1-knapsack-on-sums" }
-includeBuild("0494-target-sum/v1-subset-count-dp") { name = "0494-target-sum-v1-subset-count-dp" }
-includeBuild("0518-coin-change-ii/v1-unbounded-knapsack-counting") { name = "0518-coin-change-ii-v1-unbounded-knapsack-counting" }
-includeBuild("1143-longest-common-subsequence/v1-2d-dp-table") { name = "1143-longest-common-subsequence-v1-2d-dp-table" }
-includeBuild("0516-longest-palindromic-subsequence/v1-interval-dp") { name = "0516-longest-palindromic-subsequence-v1-interval-dp" }
-includeBuild("0647-palindromic-substrings/v1-expand-around-centres") { name = "0647-palindromic-substrings-v1-expand-around-centres" }
-includeBuild("0438-find-all-anagrams-in-a-string/v1-fixed-sliding-window-with-counts") { name = "0438-find-all-anagrams-in-a-string-v1-fixed-sliding-window-with-counts" }
-includeBuild("0567-permutation-in-string/v1-fixed-window-with-counts") { name = "0567-permutation-in-string-v1-fixed-window-with-counts" }
-includeBuild("0424-longest-repeating-character-replacement/v1-sliding-window-with-max-count") { name = "0424-longest-repeating-character-replacement-v1-sliding-window-with-max-count" }
-includeBuild("0560-subarray-sum-equals-k/v1-prefix-sums-hash-map") { name = "0560-subarray-sum-equals-k-v1-prefix-sums-hash-map" }
-includeBuild("0739-daily-temperatures/v1-monotonic-stack") { name = "0739-daily-temperatures-v1-monotonic-stack" }
-includeBuild("0853-car-fleet/v1-sort-by-position-compare-arrival-times") { name = "0853-car-fleet-v1-sort-by-position-compare-arrival-times" }
-includeBuild("0875-koko-eating-bananas/v1-binary-search-on-the-answer") { name = "0875-koko-eating-bananas-v1-binary-search-on-the-answer" }
-includeBuild("0981-time-based-key-value-store/v1-hash-map-of-sorted-lists") { name = "0981-time-based-key-value-store-v1-hash-map-of-sorted-lists" }
-includeBuild("0543-diameter-of-binary-tree/v1-heights-with-a-running-best") { name = "0543-diameter-of-binary-tree-v1-heights-with-a-running-best" }
-includeBuild("0572-subtree-of-another-tree/v1-same-tree-check-at-every-node") { name = "0572-subtree-of-another-tree-v1-same-tree-check-at-every-node" }
-includeBuild("0297-serialize-and-deserialize-binary-tree/v1-preorder-with-null-markers") { name = "0297-serialize-and-deserialize-binary-tree-v1-preorder-with-null-markers" }
-includeBuild("0235-lowest-common-ancestor-of-a-binary-search-tree/v1-walk-down-by-value") { name = "0235-lowest-common-ancestor-of-a-binary-search-tree-v1-walk-down-by-value" }
-includeBuild("0450-delete-node-in-a-bst/v1-recursive-delete-with-successor") { name = "0450-delete-node-in-a-bst-v1-recursive-delete-with-successor" }
-includeBuild("0700-search-in-a-binary-search-tree/v1-iterative-descent") { name = "0700-search-in-a-binary-search-tree-v1-iterative-descent" }
-includeBuild("0701-insert-into-a-binary-search-tree/v1-iterative-descent") { name = "0701-insert-into-a-binary-search-tree-v1-iterative-descent" }
-includeBuild("0994-rotting-oranges/v1-multi-source-bfs") { name = "0994-rotting-oranges-v1-multi-source-bfs" }
-includeBuild("0695-max-area-of-island/v1-dfs-flood-fill") { name = "0695-max-area-of-island-v1-dfs-flood-fill" }
-includeBuild("0417-pacific-atlantic-water-flow/v1-reverse-bfs-from-both-oceans") { name = "0417-pacific-atlantic-water-flow-v1-reverse-bfs-from-both-oceans" }
-includeBuild("0684-redundant-connection/v1-union-find") { name = "0684-redundant-connection-v1-union-find" }
-includeBuild("0743-network-delay-time/v1-dijkstra-with-a-heap") { name = "0743-network-delay-time-v1-dijkstra-with-a-heap" }
-includeBuild("0787-cheapest-flights-within-k-stops/v1-bellman-ford-with-k-1-rounds") { name = "0787-cheapest-flights-within-k-stops-v1-bellman-ford-with-k-1-rounds" }
-includeBuild("1584-min-cost-to-connect-all-points/v1-prim-s-algorithm-dense-o-n") { name = "1584-min-cost-to-connect-all-points-v1-prim-s-algorithm-dense-o-n" }
-includeBuild("0778-swim-in-rising-water/v1-min-heap-on-path-maximum") { name = "0778-swim-in-rising-water-v1-min-heap-on-path-maximum" }
-includeBuild("0332-reconstruct-itinerary/v1-hierholzer-with-sorted-destinations") { name = "0332-reconstruct-itinerary-v1-hierholzer-with-sorted-destinations" }
-includeBuild("0621-task-scheduler/v1-greedy-simulation-with-a-max-heap") { name = "0621-task-scheduler-v1-greedy-simulation-with-a-max-heap" }
-includeBuild("0621-task-scheduler/v2-counting-formula") { name = "0621-task-scheduler-v2-counting-formula" }
-includeBuild("1046-last-stone-weight/v1-max-heap-simulation") { name = "1046-last-stone-weight-v1-max-heap-simulation" }
-includeBuild("0703-kth-largest-element-in-a-stream/v1-min-heap-of-size-k") { name = "0703-kth-largest-element-in-a-stream-v1-min-heap-of-size-k" }
-includeBuild("0973-k-closest-points-to-origin/v1-max-heap-of-size-k") { name = "0973-k-closest-points-to-origin-v1-max-heap-of-size-k" }
-includeBuild("0355-design-twitter/v1-hash-maps-k-way-merge") { name = "0355-design-twitter-v1-hash-maps-k-way-merge" }
-includeBuild("0763-partition-labels/v1-last-occurrence-greedy") { name = "0763-partition-labels-v1-last-occurrence-greedy" }
-includeBuild("0846-hand-of-straights/v1-sort-counts") { name = "0846-hand-of-straights-v1-sort-counts" }
-includeBuild("0678-valid-parenthesis-string/v1-range-of-open-counts") { name = "0678-valid-parenthesis-string-v1-range-of-open-counts" }
-includeBuild("0435-non-overlapping-intervals/v1-greedy-by-end") { name = "0435-non-overlapping-intervals-v1-greedy-by-end" }
-includeBuild("0007-reverse-integer/v1-digit-popping-with-overflow-check") { name = "0007-reverse-integer-v1-digit-popping-with-overflow-check" }
-includeBuild("0008-string-to-integer-atoi/v1-single-pass-with-clamping") { name = "0008-string-to-integer-atoi-v1-single-pass-with-clamping" }
-includeBuild("0016-3sum-closest/v1-sort-two-pointers") { name = "0016-3sum-closest-v1-sort-two-pointers" }
-includeBuild("0018-4sum/v1-sort-two-loops-two-pointers") { name = "0018-4sum-v1-sort-two-loops-two-pointers" }
-includeBuild("0043-multiply-strings/v1-grade-school-multiplication") { name = "0043-multiply-strings-v1-grade-school-multiplication" }
-includeBuild("0706-design-hashmap/v1-separate-chaining-with-resizing") { name = "0706-design-hashmap-v1-separate-chaining-with-resizing" }
-includeBuild("0232-implement-queue-using-stacks/v1-two-stacks-lazy-transfer") { name = "0232-implement-queue-using-stacks-v1-two-stacks-lazy-transfer" }
-includeBuild("0225-implement-stack-using-queues/v1-one-queue-with-rotation") { name = "0225-implement-stack-using-queues-v1-one-queue-with-rotation" }
-includeBuild("1768-merge-strings-alternately/v1-alternating-pointers") { name = "1768-merge-strings-alternately-v1-alternating-pointers" }
-includeBuild("1071-greatest-common-divisor-of-strings/v1-concatenation-check-gcd") { name = "1071-greatest-common-divisor-of-strings-v1-concatenation-check-gcd" }
-includeBuild("1431-kids-with-the-greatest-number-of-candies/v1-compare-with-the-maximum") { name = "1431-kids-with-the-greatest-number-of-candies-v1-compare-with-the-maximum" }
-includeBuild("0605-can-place-flowers/v1-greedy-left-to-right") { name = "0605-can-place-flowers-v1-greedy-left-to-right" }
-includeBuild("0345-reverse-vowels-of-a-string/v1-two-pointers") { name = "0345-reverse-vowels-of-a-string-v1-two-pointers" }
-includeBuild("0334-increasing-triplet-subsequence/v1-two-smallest-tails") { name = "0334-increasing-triplet-subsequence-v1-two-smallest-tails" }
-includeBuild("0443-string-compression/v1-read-write-pointers") { name = "0443-string-compression-v1-read-write-pointers" }
-includeBuild("1679-max-number-of-k-sum-pairs/v1-hash-map-of-waiting-numbers") { name = "1679-max-number-of-k-sum-pairs-v1-hash-map-of-waiting-numbers" }
-includeBuild("0643-maximum-average-subarray-i/v1-fixed-sliding-window") { name = "0643-maximum-average-subarray-i-v1-fixed-sliding-window" }
-includeBuild("1456-maximum-number-of-vowels-in-a-substring-of-given-length/v1-fixed-sliding-window") { name = "1456-maximum-number-of-vowels-in-a-substring-of-given-length-v1-fixed-sliding-window" }
-includeBuild("1004-max-consecutive-ones-iii/v1-sliding-window-with-a-zero-budget") { name = "1004-max-consecutive-ones-iii-v1-sliding-window-with-a-zero-budget" }
-includeBuild("1493-longest-subarray-of-1s-after-deleting-one-element/v1-sliding-window-with-one-zero") { name = "1493-longest-subarray-of-1s-after-deleting-one-element-v1-sliding-window-with-one-zero" }
-includeBuild("1732-find-the-highest-altitude/v1-running-sum") { name = "1732-find-the-highest-altitude-v1-running-sum" }
-includeBuild("0724-find-pivot-index/v1-total-minus-running-left-sum") { name = "0724-find-pivot-index-v1-total-minus-running-left-sum" }
-includeBuild("2215-find-the-difference-of-two-arrays/v1-two-hash-sets") { name = "2215-find-the-difference-of-two-arrays-v1-two-hash-sets" }
-includeBuild("1207-unique-number-of-occurrences/v1-counts-set-of-counts") { name = "1207-unique-number-of-occurrences-v1-counts-set-of-counts" }
-includeBuild("1657-determine-if-two-strings-are-close/v1-letter-set-sorted-counts") { name = "1657-determine-if-two-strings-are-close-v1-letter-set-sorted-counts" }
-includeBuild("2352-equal-row-and-column-pairs/v1-hash-rows-look-up-columns") { name = "2352-equal-row-and-column-pairs-v1-hash-rows-look-up-columns" }
-includeBuild("2390-removing-stars-from-a-string/v1-stack-via-stringbuilder") { name = "2390-removing-stars-from-a-string-v1-stack-via-stringbuilder" }
-includeBuild("0735-asteroid-collision/v1-stack-of-survivors") { name = "0735-asteroid-collision-v1-stack-of-survivors" }
-includeBuild("0394-decode-string/v1-two-stacks") { name = "0394-decode-string-v1-two-stacks" }
-includeBuild("0933-number-of-recent-calls/v1-sliding-queue") { name = "0933-number-of-recent-calls-v1-sliding-queue" }
-includeBuild("0649-dota2-senate/v1-two-queues-by-turn-order") { name = "0649-dota2-senate-v1-two-queues-by-turn-order" }
-includeBuild("2095-delete-the-middle-node-of-a-linked-list/v1-slow-and-fast-pointers") { name = "2095-delete-the-middle-node-of-a-linked-list-v1-slow-and-fast-pointers" }
-includeBuild("2130-maximum-twin-sum-of-a-linked-list/v1-reverse-second-half") { name = "2130-maximum-twin-sum-of-a-linked-list-v1-reverse-second-half" }
-includeBuild("0872-leaf-similar-trees/v1-collect-leaf-sequences") { name = "0872-leaf-similar-trees-v1-collect-leaf-sequences" }
-includeBuild("1448-count-good-nodes-in-binary-tree/v1-dfs-with-path-maximum") { name = "1448-count-good-nodes-in-binary-tree-v1-dfs-with-path-maximum" }
-includeBuild("0437-path-sum-iii/v1-prefix-sums-on-the-path") { name = "0437-path-sum-iii-v1-prefix-sums-on-the-path" }
-includeBuild("1372-longest-zigzag-path-in-a-binary-tree/v1-dfs-with-two-lengths") { name = "1372-longest-zigzag-path-in-a-binary-tree-v1-dfs-with-two-lengths" }
-includeBuild("1161-maximum-level-sum-of-a-binary-tree/v1-level-order-bfs") { name = "1161-maximum-level-sum-of-a-binary-tree-v1-level-order-bfs" }
-includeBuild("0841-keys-and-rooms/v1-dfs-from-room-0") { name = "0841-keys-and-rooms-v1-dfs-from-room-0" }
-includeBuild("0547-number-of-provinces/v1-union-find") { name = "0547-number-of-provinces-v1-union-find" }
-includeBuild("1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/v1-dfs-from-city-0-counting-outward-roads") { name = "1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero-v1-dfs-from-city-0-counting-outward-roads" }
-includeBuild("1926-nearest-exit-from-entrance-in-maze/v1-bfs-from-the-entrance") { name = "1926-nearest-exit-from-entrance-in-maze-v1-bfs-from-the-entrance" }
-includeBuild("2336-smallest-number-in-infinite-set/v1-counter-min-heap-of-returned-numbers") { name = "2336-smallest-number-in-infinite-set-v1-counter-min-heap-of-returned-numbers" }
-includeBuild("2542-maximum-subsequence-score/v1-sort-by-nums2-min-heap-of-nums1") { name = "2542-maximum-subsequence-score-v1-sort-by-nums2-min-heap-of-nums1" }
-includeBuild("2462-total-cost-to-hire-k-workers/v1-two-heaps-from-both-ends") { name = "2462-total-cost-to-hire-k-workers-v1-two-heaps-from-both-ends" }
-includeBuild("0374-guess-number-higher-or-lower/v1-binary-search-on-the-hint") { name = "0374-guess-number-higher-or-lower-v1-binary-search-on-the-hint" }
-includeBuild("2300-successful-pairs-of-spells-and-potions/v1-sort-binary-search") { name = "2300-successful-pairs-of-spells-and-potions-v1-sort-binary-search" }
-includeBuild("1137-n-th-tribonacci-number/v1-three-rolling-values") { name = "1137-n-th-tribonacci-number-v1-three-rolling-values" }
-includeBuild("0746-min-cost-climbing-stairs/v1-two-rolling-values") { name = "0746-min-cost-climbing-stairs-v1-two-rolling-values" }
-includeBuild("0790-domino-and-tromino-tiling/v1-linear-recurrence") { name = "0790-domino-and-tromino-tiling-v1-linear-recurrence" }
-includeBuild("1318-minimum-flips-to-make-a-or-b-equal-to-c/v1-per-bit-counting") { name = "1318-minimum-flips-to-make-a-or-b-equal-to-c-v1-per-bit-counting" }
-includeBuild("1268-search-suggestions-system/v1-sort-binary-search-per-prefix") { name = "1268-search-suggestions-system-v1-sort-binary-search-per-prefix" }
-includeBuild("0901-online-stock-span/v1-monotonic-stack-with-spans") { name = "0901-online-stock-span-v1-monotonic-stack-with-spans" }
-includeBuild("0509-fibonacci-number/v1-naive-recursion") { name = "0509-fibonacci-number-v1-naive-recursion" }
-includeBuild("0509-fibonacci-number/v2-two-rolling-values") { name = "0509-fibonacci-number-v2-two-rolling-values" }
-includeBuild("0412-fizz-buzz/v1-direct-checks") { name = "0412-fizz-buzz-v1-direct-checks" }
-includeBuild("0387-first-unique-character-in-a-string/v1-counting-array") { name = "0387-first-unique-character-in-a-string-v1-counting-array" }
-includeBuild("0349-intersection-of-two-arrays/v1-hash-sets") { name = "0349-intersection-of-two-arrays-v1-hash-sets" }
-includeBuild("0350-intersection-of-two-arrays-ii/v1-hash-map-counts") { name = "0350-intersection-of-two-arrays-ii-v1-hash-map-counts" }
-includeBuild("0389-find-the-difference/v1-xor-of-characters") { name = "0389-find-the-difference-v1-xor-of-characters" }
-includeBuild("0448-find-all-numbers-disappeared-in-an-array/v1-sign-marking-in-place") { name = "0448-find-all-numbers-disappeared-in-an-array-v1-sign-marking-in-place" }
-includeBuild("0442-find-all-duplicates-in-an-array/v1-sign-marking-in-place") { name = "0442-find-all-duplicates-in-an-array-v1-sign-marking-in-place" }
-includeBuild("0485-max-consecutive-ones/v1-running-count") { name = "0485-max-consecutive-ones-v1-running-count" }
-includeBuild("0496-next-greater-element-i/v1-monotonic-stack-hash-map") { name = "0496-next-greater-element-i-v1-monotonic-stack-hash-map" }
-includeBuild("0503-next-greater-element-ii/v1-monotonic-stack-over-two-passes") { name = "0503-next-greater-element-ii-v1-monotonic-stack-over-two-passes" }
-includeBuild("0556-next-greater-element-iii/v1-next-permutation-of-digits") { name = "0556-next-greater-element-iii-v1-next-permutation-of-digits" }
-includeBuild("0557-reverse-words-in-a-string-iii/v1-reverse-each-word") { name = "0557-reverse-words-in-a-string-iii-v1-reverse-each-word" }
-includeBuild("0561-array-partition/v1-sort-and-take-every-other") { name = "0561-array-partition-v1-sort-and-take-every-other" }
-includeBuild("0566-reshape-the-matrix/v1-row-major-index-mapping") { name = "0566-reshape-the-matrix-v1-row-major-index-mapping" }
-includeBuild("0594-longest-harmonious-subsequence/v1-count-pairs-of-adjacent-values") { name = "0594-longest-harmonious-subsequence-v1-count-pairs-of-adjacent-values" }
-includeBuild("0617-merge-two-binary-trees/v1-recursive-overlay") { name = "0617-merge-two-binary-trees-v1-recursive-overlay" }
-includeBuild("0628-maximum-product-of-three-numbers/v1-track-top-three-and-bottom-two") { name = "0628-maximum-product-of-three-numbers-v1-track-top-three-and-bottom-two" }
-includeBuild("0645-set-mismatch/v1-counting-array") { name = "0645-set-mismatch-v1-counting-array" }
-includeBuild("0653-two-sum-iv-input-is-a-bst/v1-dfs-with-a-seen-set") { name = "0653-two-sum-iv-input-is-a-bst-v1-dfs-with-a-seen-set" }
-includeBuild("0654-maximum-binary-tree/v1-monotonic-stack") { name = "0654-maximum-binary-tree-v1-monotonic-stack" }
-includeBuild("0658-find-k-closest-elements/v1-binary-search-on-the-window-start") { name = "0658-find-k-closest-elements-v1-binary-search-on-the-window-start" }
-includeBuild("0662-maximum-width-of-binary-tree/v1-bfs-with-position-indices") { name = "0662-maximum-width-of-binary-tree-v1-bfs-with-position-indices" }
-includeBuild("0669-trim-a-binary-search-tree/v1-recursive-trimming") { name = "0669-trim-a-binary-search-tree-v1-recursive-trimming" }
-includeBuild("0674-longest-continuous-increasing-subsequence/v1-running-length") { name = "0674-longest-continuous-increasing-subsequence-v1-running-length" }
-includeBuild("0680-valid-palindrome-ii/v1-two-pointers-with-one-skip") { name = "0680-valid-palindrome-ii-v1-two-pointers-with-one-skip" }
-includeBuild("0682-baseball-game/v1-score-stack") { name = "0682-baseball-game-v1-score-stack" }
-includeBuild("0692-top-k-frequent-words/v1-counting-bounded-heap") { name = "0692-top-k-frequent-words-v1-counting-bounded-heap" }
-includeBuild("0705-design-hashset/v1-separate-chaining-with-resizing") { name = "0705-design-hashset-v1-separate-chaining-with-resizing" }
-includeBuild("0709-to-lower-case/v1-character-arithmetic") { name = "0709-to-lower-case-v1-character-arithmetic" }
-includeBuild("0713-subarray-product-less-than-k/v1-sliding-window-on-the-product") { name = "0713-subarray-product-less-than-k-v1-sliding-window-on-the-product" }
-includeBuild("0733-flood-fill/v1-iterative-dfs") { name = "0733-flood-fill-v1-iterative-dfs" }
-includeBuild("0744-find-smallest-letter-greater-than-target/v1-upper-bound-binary-search") { name = "0744-find-smallest-letter-greater-than-target-v1-upper-bound-binary-search" }
-includeBuild("0747-largest-number-at-least-twice-of-others/v1-track-the-top-two") { name = "0747-largest-number-at-least-twice-of-others-v1-track-the-top-two" }
-includeBuild("0771-jewels-and-stones/v1-lookup-table") { name = "0771-jewels-and-stones-v1-lookup-table" }
-includeBuild("0783-minimum-distance-between-bst-nodes/v1-in-order-with-previous-value") { name = "0783-minimum-distance-between-bst-nodes-v1-in-order-with-previous-value" }
-includeBuild("0785-is-graph-bipartite/v1-bfs-two-colouring") { name = "0785-is-graph-bipartite-v1-bfs-two-colouring" }
-includeBuild("0797-all-paths-from-source-to-target/v1-dfs-with-backtracking") { name = "0797-all-paths-from-source-to-target-v1-dfs-with-backtracking" }
-includeBuild("0844-backspace-string-compare/v1-backward-two-pointers") { name = "0844-backspace-string-compare-v1-backward-two-pointers" }
-includeBuild("0852-peak-index-in-a-mountain-array/v1-binary-search-on-the-slope") { name = "0852-peak-index-in-a-mountain-array-v1-binary-search-on-the-slope" }
-includeBuild("0876-middle-of-the-linked-list/v1-slow-and-fast-pointers") { name = "0876-middle-of-the-linked-list-v1-slow-and-fast-pointers" }
-includeBuild("0881-boats-to-save-people/v1-sort-two-pointers") { name = "0881-boats-to-save-people-v1-sort-two-pointers" }
-includeBuild("0912-sort-an-array/v1-heap-sort-in-place") { name = "0912-sort-an-array-v1-heap-sort-in-place" }
-includeBuild("0912-sort-an-array/v2-merge-sort") { name = "0912-sort-an-array-v2-merge-sort" }
-includeBuild("0977-squares-of-a-sorted-array/v1-two-pointers-from-both-ends") { name = "0977-squares-of-a-sorted-array-v1-two-pointers-from-both-ends" }
-includeBuild("0997-find-the-town-judge/v1-trust-score") { name = "0997-find-the-town-judge-v1-trust-score" }
-includeBuild("1047-remove-all-adjacent-duplicates-in-string/v1-stack-via-stringbuilder") { name = "1047-remove-all-adjacent-duplicates-in-string-v1-stack-via-stringbuilder" }
-includeBuild("1009-complement-of-base-10-integer/v1-all-ones-mask") { name = "1009-complement-of-base-10-integer-v1-all-ones-mask" }
-includeBuild("1189-maximum-number-of-balloons/v1-letter-counts") { name = "1189-maximum-number-of-balloons-v1-letter-counts" }
-includeBuild("1260-shift-2d-grid/v1-flat-index-rotation") { name = "1260-shift-2d-grid-v1-flat-index-rotation" }
-includeBuild("1295-find-numbers-with-even-number-of-digits/v1-digit-counting") { name = "1295-find-numbers-with-even-number-of-digits-v1-digit-counting" }
-includeBuild("1299-replace-elements-with-greatest-element-on-right-side/v1-right-to-left-running-maximum") { name = "1299-replace-elements-with-greatest-element-on-right-side-v1-right-to-left-running-maximum" }
-includeBuild("1342-number-of-steps-to-reduce-a-number-to-zero/v1-simulation") { name = "1342-number-of-steps-to-reduce-a-number-to-zero-v1-simulation" }
-includeBuild("1365-how-many-numbers-are-smaller-than-the-current-number/v1-counting-sort-prefix-sums") { name = "1365-how-many-numbers-are-smaller-than-the-current-number-v1-counting-sort-prefix-sums" }
-includeBuild("1480-running-sum-of-1d-array/v1-prefix-sums") { name = "1480-running-sum-of-1d-array-v1-prefix-sums" }
-includeBuild("1512-number-of-good-pairs/v1-running-counts") { name = "1512-number-of-good-pairs-v1-running-counts" }
-includeBuild("0029-divide-two-integers/v1-exponential-subtraction") { name = "0029-divide-two-integers-v1-exponential-subtraction" }
-includeBuild("0038-count-and-say/v1-run-length-encoding") { name = "0038-count-and-say-v1-run-length-encoding" }
-includeBuild("0059-spiral-matrix-ii/v1-shrinking-boundaries") { name = "0059-spiral-matrix-ii-v1-shrinking-boundaries" }
-includeBuild("0060-permutation-sequence/v1-factorial-number-system") { name = "0060-permutation-sequence-v1-factorial-number-system" }
-includeBuild("0065-valid-number/v1-single-scan-with-flags") { name = "0065-valid-number-v1-single-scan-with-flags" }
-includeBuild("0081-search-in-rotated-sorted-array-ii/v1-binary-search-with-duplicate-skipping") { name = "0081-search-in-rotated-sorted-array-ii-v1-binary-search-with-duplicate-skipping" }
-includeBuild("0087-scramble-string/v1-memoized-recursion-with-pruning") { name = "0087-scramble-string-v1-memoized-recursion-with-pruning" }
-includeBuild("0089-gray-code/v1-formula-i-i-1") { name = "0089-gray-code-v1-formula-i-i-1" }
-includeBuild("0093-restore-ip-addresses/v1-backtracking-over-four-parts") { name = "0093-restore-ip-addresses-v1-backtracking-over-four-parts" }
-includeBuild("0095-unique-binary-search-trees-ii/v1-recursive-generation") { name = "0095-unique-binary-search-trees-ii-v1-recursive-generation" }
-includeBuild("0099-recover-binary-search-tree/v1-in-order-scan-for-inversions") { name = "0099-recover-binary-search-tree-v1-in-order-scan-for-inversions" }
-includeBuild("0107-binary-tree-level-order-traversal-ii/v1-bfs-prepend-levels") { name = "0107-binary-tree-level-order-traversal-ii-v1-bfs-prepend-levels" }
-includeBuild("0109-convert-sorted-list-to-binary-search-tree/v1-in-order-simulation") { name = "0109-convert-sorted-list-to-binary-search-tree-v1-in-order-simulation" }
-includeBuild("0116-populating-next-right-pointers-in-each-node/v1-use-the-level-above") { name = "0116-populating-next-right-pointers-in-each-node-v1-use-the-level-above" }
-includeBuild("0119-pascals-triangle-ii/v1-one-row-updated-right-to-left") { name = "0119-pascals-triangle-ii-v1-one-row-updated-right-to-left" }
-includeBuild("0132-palindrome-partitioning-ii/v1-centre-expansion-cut-dp") { name = "0132-palindrome-partitioning-ii-v1-centre-expansion-cut-dp" }
-includeBuild("0140-word-break-ii/v1-memoized-backtracking") { name = "0140-word-break-ii-v1-memoized-backtracking" }
-includeBuild("0147-insertion-sort-list/v1-splice-into-a-sorted-list") { name = "0147-insertion-sort-list-v1-splice-into-a-sorted-list" }
-includeBuild("0154-find-minimum-in-rotated-sorted-array-ii/v1-binary-search-with-duplicate-shrinking") { name = "0154-find-minimum-in-rotated-sorted-array-ii-v1-binary-search-with-duplicate-shrinking" }
-includeBuild("0165-compare-version-numbers/v1-revision-wise-parsing") { name = "0165-compare-version-numbers-v1-revision-wise-parsing" }
-includeBuild("0166-fraction-to-recurring-decimal/v1-long-division-with-a-remainder-map") { name = "0166-fraction-to-recurring-decimal-v1-long-division-with-a-remainder-map" }
-includeBuild("0168-excel-sheet-column-title/v1-bijective-base-26") { name = "0168-excel-sheet-column-title-v1-bijective-base-26" }
-includeBuild("0171-excel-sheet-column-number/v1-horner-s-rule-in-base-26") { name = "0171-excel-sheet-column-number-v1-horner-s-rule-in-base-26" }
-includeBuild("0179-largest-number/v1-sort-by-concatenation-order") { name = "0179-largest-number-v1-sort-by-concatenation-order" }
-includeBuild("0187-repeated-dna-sequences/v1-set-of-substrings") { name = "0187-repeated-dna-sequences-v1-set-of-substrings" }
-includeBuild("0187-repeated-dna-sequences/v2-rolling-2-bit-encoding") { name = "0187-repeated-dna-sequences-v2-rolling-2-bit-encoding" }
-includeBuild("0204-count-primes/v1-trial-division") { name = "0204-count-primes-v1-trial-division" }
-includeBuild("0204-count-primes/v2-sieve-of-eratosthenes") { name = "0204-count-primes-v2-sieve-of-eratosthenes" }
-includeBuild("0216-combination-sum-iii/v1-backtracking-over-digits-1-9") { name = "0216-combination-sum-iii-v1-backtracking-over-digits-1-9" }
-includeBuild("0218-the-skyline-problem/v1-height-at-every-edge") { name = "0218-the-skyline-problem-v1-height-at-every-edge" }
-includeBuild("0218-the-skyline-problem/v2-sweep-line-with-a-max-heap") { name = "0218-the-skyline-problem-v2-sweep-line-with-a-max-heap" }
-includeBuild("0220-contains-duplicate-iii/v1-check-every-nearby-pair") { name = "0220-contains-duplicate-iii-v1-check-every-nearby-pair" }
-includeBuild("0220-contains-duplicate-iii/v2-ordered-window-with-treeset") { name = "0220-contains-duplicate-iii-v2-ordered-window-with-treeset" }
-includeBuild("0220-contains-duplicate-iii/v3-buckets-over-a-sliding-window") { name = "0220-contains-duplicate-iii-v3-buckets-over-a-sliding-window" }
-includeBuild("0223-rectangle-area/v1-inclusion-exclusion") { name = "0223-rectangle-area-v1-inclusion-exclusion" }
-includeBuild("0227-basic-calculator-ii/v1-stack-of-terms") { name = "0227-basic-calculator-ii-v1-stack-of-terms" }
-includeBuild("0227-basic-calculator-ii/v2-running-sum-with-the-last-term") { name = "0227-basic-calculator-ii-v2-running-sum-with-the-last-term" }
-includeBuild("0231-power-of-two/v1-clear-the-lowest-set-bit") { name = "0231-power-of-two-v1-clear-the-lowest-set-bit" }
-includeBuild("0237-delete-node-in-a-linked-list/v1-copy-the-next-node") { name = "0237-delete-node-in-a-linked-list-v1-copy-the-next-node" }
-includeBuild("0257-binary-tree-paths/v1-dfs-carrying-the-path") { name = "0257-binary-tree-paths-v1-dfs-carrying-the-path" }
-includeBuild("0258-add-digits/v1-repeated-digit-sums") { name = "0258-add-digits-v1-repeated-digit-sums" }
-includeBuild("0258-add-digits/v2-digital-root-formula") { name = "0258-add-digits-v2-digital-root-formula" }
-includeBuild("0260-single-number-iii/v1-xor-and-split-by-a-differing-bit") { name = "0260-single-number-iii-v1-xor-and-split-by-a-differing-bit" }
-includeBuild("0263-ugly-number/v1-divide-out-2-3-and-5") { name = "0263-ugly-number-v1-divide-out-2-3-and-5" }
-includeBuild("0264-ugly-number-ii/v1-min-heap-with-a-seen-set") { name = "0264-ugly-number-ii-v1-min-heap-with-a-seen-set" }
-includeBuild("0264-ugly-number-ii/v2-three-pointers") { name = "0264-ugly-number-ii-v2-three-pointers" }
-includeBuild("0273-integer-to-english-words/v1-three-digit-groups") { name = "0273-integer-to-english-words-v1-three-digit-groups" }
-includeBuild("0278-first-bad-version/v1-binary-search-for-the-boundary") { name = "0278-first-bad-version-v1-binary-search-for-the-boundary" }
-includeBuild("0282-expression-add-operators/v1-backtracking-with-the-last-operand") { name = "0282-expression-add-operators-v1-backtracking-with-the-last-operand" }
-includeBuild("0284-peeking-iterator/v1-cache-the-next-element") { name = "0284-peeking-iterator-v1-cache-the-next-element" }
-includeBuild("0292-nim-game/v1-multiples-of-four-lose") { name = "0292-nim-game-v1-multiples-of-four-lose" }
-includeBuild("0299-bulls-and-cows/v1-one-pass-with-a-signed-tally") { name = "0299-bulls-and-cows-v1-one-pass-with-a-signed-tally" }
-includeBuild("0301-remove-invalid-parentheses/v1-bfs-by-number-of-removals") { name = "0301-remove-invalid-parentheses-v1-bfs-by-number-of-removals" }
-includeBuild("0301-remove-invalid-parentheses/v2-dfs-with-counted-removals") { name = "0301-remove-invalid-parentheses-v2-dfs-with-counted-removals" }
-includeBuild("0303-range-sum-query-immutable/v1-prefix-sums") { name = "0303-range-sum-query-immutable-v1-prefix-sums" }
-includeBuild("0304-range-sum-query-2d-immutable/v1-2-d-prefix-sums") { name = "0304-range-sum-query-2d-immutable-v1-2-d-prefix-sums" }
-includeBuild("0307-range-sum-query-mutable/v1-plain-array-sum-on-demand") { name = "0307-range-sum-query-mutable-v1-plain-array-sum-on-demand" }
-includeBuild("0307-range-sum-query-mutable/v2-fenwick-binary-indexed-tree") { name = "0307-range-sum-query-mutable-v2-fenwick-binary-indexed-tree" }
-includeBuild("0313-super-ugly-number/v1-one-pointer-per-prime") { name = "0313-super-ugly-number-v1-one-pointer-per-prime" }
-includeBuild("0315-count-of-smaller-numbers-after-self/v1-brute-force") { name = "0315-count-of-smaller-numbers-after-self-v1-brute-force" }
-includeBuild("0315-count-of-smaller-numbers-after-self/v2-merge-sort-counting-inversions") { name = "0315-count-of-smaller-numbers-after-self-v2-merge-sort-counting-inversions" }
-includeBuild("0318-maximum-product-of-word-lengths/v1-letter-bitmasks") { name = "0318-maximum-product-of-word-lengths-v1-letter-bitmasks" }
-includeBuild("0319-bulb-switcher/v1-count-perfect-squares") { name = "0319-bulb-switcher-v1-count-perfect-squares" }
-includeBuild("0326-power-of-three/v1-repeated-division") { name = "0326-power-of-three-v1-repeated-division" }
-includeBuild("0326-power-of-three/v2-divisor-of-3-19") { name = "0326-power-of-three-v2-divisor-of-3-19" }
-includeBuild("0341-flatten-nested-list-iterator/v1-flatten-up-front") { name = "0341-flatten-nested-list-iterator-v1-flatten-up-front" }
-includeBuild("0341-flatten-nested-list-iterator/v2-lazy-stack-of-iterators") { name = "0341-flatten-nested-list-iterator-v2-lazy-stack-of-iterators" }
-includeBuild("0342-power-of-four/v1-single-bit-at-an-even-position") { name = "0342-power-of-four-v1-single-bit-at-an-even-position" }
-includeBuild("0343-integer-break/v1-dynamic-programming") { name = "0343-integer-break-v1-dynamic-programming" }
-includeBuild("0343-integer-break/v2-greedy-threes") { name = "0343-integer-break-v2-greedy-threes" }
-includeBuild("0367-valid-perfect-square/v1-binary-search-on-the-root") { name = "0367-valid-perfect-square-v1-binary-search-on-the-root" }
-includeBuild("0376-wiggle-subsequence/v1-up-down-greedy") { name = "0376-wiggle-subsequence-v1-up-down-greedy" }
-includeBuild("0377-combination-sum-iv/v1-dp-over-the-target") { name = "0377-combination-sum-iv-v1-dp-over-the-target" }
-includeBuild("0378-kth-smallest-element-in-a-sorted-matrix/v1-min-heap-over-rows") { name = "0378-kth-smallest-element-in-a-sorted-matrix-v1-min-heap-over-rows" }
-includeBuild("0378-kth-smallest-element-in-a-sorted-matrix/v2-binary-search-on-value") { name = "0378-kth-smallest-element-in-a-sorted-matrix-v2-binary-search-on-value" }
-includeBuild("0382-linked-list-random-node/v1-copy-into-an-array") { name = "0382-linked-list-random-node-v1-copy-into-an-array" }
-includeBuild("0382-linked-list-random-node/v2-reservoir-sampling") { name = "0382-linked-list-random-node-v2-reservoir-sampling" }
-includeBuild("0384-shuffle-an-array/v1-fisher-yates-shuffle") { name = "0384-shuffle-an-array-v1-fisher-yates-shuffle" }
-includeBuild("0386-lexicographical-numbers/v1-iterative-pre-order-walk") { name = "0386-lexicographical-numbers-v1-iterative-pre-order-walk" }
-includeBuild("0395-longest-substring-with-at-least-k-repeating-characters/v1-divide-and-conquer-on-rare-letters") { name = "0395-longest-substring-with-at-least-k-repeating-characters-v1-divide-and-conquer-on-rare-letters" }
-includeBuild("0395-longest-substring-with-at-least-k-repeating-characters/v2-sliding-window-per-distinct-count") { name = "0395-longest-substring-with-at-least-k-repeating-characters-v2-sliding-window-per-distinct-count" }
-includeBuild("0402-remove-k-digits/v1-monotonic-increasing-stack") { name = "0402-remove-k-digits-v1-monotonic-increasing-stack" }
-includeBuild("0404-sum-of-left-leaves/v1-dfs-with-an-is-left-flag") { name = "0404-sum-of-left-leaves-v1-dfs-with-an-is-left-flag" }
-includeBuild("0406-queue-reconstruction-by-height/v1-sort-tall-first-insert-at-k") { name = "0406-queue-reconstruction-by-height-v1-sort-tall-first-insert-at-k" }
-includeBuild("0409-longest-palindrome/v1-count-letters") { name = "0409-longest-palindrome-v1-count-letters" }
-includeBuild("0410-split-array-largest-sum/v1-dp-over-prefixes-and-pieces") { name = "0410-split-array-largest-sum-v1-dp-over-prefixes-and-pieces" }
-includeBuild("0410-split-array-largest-sum/v2-binary-search-on-the-cap") { name = "0410-split-array-largest-sum-v2-binary-search-on-the-cap" }
-includeBuild("0413-arithmetic-slices/v1-run-length-dp") { name = "0413-arithmetic-slices-v1-run-length-dp" }
-includeBuild("0415-add-strings/v1-digit-by-digit-with-carry") { name = "0415-add-strings-v1-digit-by-digit-with-carry" }
-includeBuild("0419-battleships-in-a-board/v1-count-ship-heads") { name = "0419-battleships-in-a-board-v1-count-ship-heads" }
-includeBuild("0445-add-two-numbers-ii/v1-two-stacks") { name = "0445-add-two-numbers-ii-v1-two-stacks" }
-includeBuild("0451-sort-characters-by-frequency/v1-bucket-sort-by-count") { name = "0451-sort-characters-by-frequency-v1-bucket-sort-by-count" }
-includeBuild("0454-4sum-ii/v1-try-every-tuple") { name = "0454-4sum-ii-v1-try-every-tuple" }
-includeBuild("0454-4sum-ii/v2-pair-sums-in-a-hash-map") { name = "0454-4sum-ii-v2-pair-sums-in-a-hash-map" }
-includeBuild("0455-assign-cookies/v1-sort-and-two-pointers") { name = "0455-assign-cookies-v1-sort-and-two-pointers" }
-includeBuild("0456-132-pattern/v1-prefix-minimum-check-every-pair") { name = "0456-132-pattern-v1-prefix-minimum-check-every-pair" }
-includeBuild("0456-132-pattern/v2-monotonic-stack-from-the-right") { name = "0456-132-pattern-v2-monotonic-stack-from-the-right" }
-includeBuild("0459-repeated-substring-pattern/v1-doubled-string-trick") { name = "0459-repeated-substring-pattern-v1-doubled-string-trick" }
-includeBuild("0459-repeated-substring-pattern/v2-kmp-prefix-function") { name = "0459-repeated-substring-pattern-v2-kmp-prefix-function" }
-includeBuild("0461-hamming-distance/v1-xor-and-count-bits") { name = "0461-hamming-distance-v1-xor-and-count-bits" }
-includeBuild("0463-island-perimeter/v1-count-cells-and-shared-edges") { name = "0463-island-perimeter-v1-count-cells-and-shared-edges" }
-includeBuild("0513-find-bottom-left-tree-value/v1-right-to-left-bfs") { name = "0513-find-bottom-left-tree-value-v1-right-to-left-bfs" }
-includeBuild("0515-find-largest-value-in-each-tree-row/v1-bfs-with-a-level-maximum") { name = "0515-find-largest-value-in-each-tree-row-v1-bfs-with-a-level-maximum" }
-includeBuild("0523-continuous-subarray-sum/v1-prefix-remainders-in-a-hash-map") { name = "0523-continuous-subarray-sum-v1-prefix-remainders-in-a-hash-map" }
-includeBuild("0525-contiguous-array/v1-earliest-index-of-each-balance") { name = "0525-contiguous-array-v1-earliest-index-of-each-balance" }
-includeBuild("0538-convert-bst-to-greater-tree/v1-reverse-in-order-with-a-running-sum") { name = "0538-convert-bst-to-greater-tree-v1-reverse-in-order-with-a-running-sum" }
-includeBuild("0565-array-nesting/v1-walk-each-cycle-once") { name = "0565-array-nesting-v1-walk-each-cycle-once" }
-includeBuild("0581-shortest-unsorted-continuous-subarray/v1-compare-with-a-sorted-copy") { name = "0581-shortest-unsorted-continuous-subarray-v1-compare-with-a-sorted-copy" }
-includeBuild("0581-shortest-unsorted-continuous-subarray/v2-two-passes-with-running-max-and-min") { name = "0581-shortest-unsorted-continuous-subarray-v2-two-passes-with-running-max-and-min" }
-includeBuild("0583-delete-operation-for-two-strings/v1-longest-common-subsequence") { name = "0583-delete-operation-for-two-strings-v1-longest-common-subsequence" }
-includeBuild("0589-n-ary-tree-preorder-traversal/v1-iterative-with-a-stack") { name = "0589-n-ary-tree-preorder-traversal-v1-iterative-with-a-stack" }
-includeBuild("0559-maximum-depth-of-n-ary-tree/v1-recursive-depth") { name = "0559-maximum-depth-of-n-ary-tree-v1-recursive-depth" }
-includeBuild("0622-design-circular-queue/v1-array-with-head-and-size") { name = "0622-design-circular-queue-v1-array-with-head-and-size" }
-includeBuild("0650-2-keys-keyboard/v1-dynamic-programming-over-divisors") { name = "0650-2-keys-keyboard-v1-dynamic-programming-over-divisors" }
-includeBuild("0650-2-keys-keyboard/v2-sum-of-prime-factors") { name = "0650-2-keys-keyboard-v2-sum-of-prime-factors" }
-includeBuild("0673-number-of-longest-increasing-subsequence/v1-length-and-count-dp") { name = "0673-number-of-longest-increasing-subsequence-v1-length-and-count-dp" }
-includeBuild("0687-longest-univalue-path/v1-dfs-returning-arm-lengths") { name = "0687-longest-univalue-path-v1-dfs-returning-arm-lengths" }
-includeBuild("0712-minimum-ascii-delete-sum-for-two-strings/v1-dp-over-suffixes") { name = "0712-minimum-ascii-delete-sum-for-two-strings-v1-dp-over-suffixes" }
-includeBuild("0752-open-the-lock/v1-bfs-over-combinations") { name = "0752-open-the-lock-v1-bfs-over-combinations" }
-includeBuild("0767-reorganize-string/v1-fill-even-slots-then-odd") { name = "0767-reorganize-string-v1-fill-even-slots-then-odd" }
-includeBuild("0779-k-th-symbol-in-grammar/v1-recursion-on-the-parent") { name = "0779-k-th-symbol-in-grammar-v1-recursion-on-the-parent" }
-includeBuild("0779-k-th-symbol-in-grammar/v2-parity-of-the-bits-of-k-1") { name = "0779-k-th-symbol-in-grammar-v2-parity-of-the-bits-of-k-1" }
-includeBuild("0863-all-nodes-distance-k-in-binary-tree/v1-parent-map-bfs") { name = "0863-all-nodes-distance-k-in-binary-tree-v1-parent-map-bfs" }
-includeBuild("0931-minimum-falling-path-sum/v1-row-by-row-dp") { name = "0931-minimum-falling-path-sum-v1-row-by-row-dp" }
-includeBuild("0946-validate-stack-sequences/v1-simulate-with-a-stack") { name = "0946-validate-stack-sequences-v1-simulate-with-a-stack" }
-includeBuild("0950-reveal-cards-in-increasing-order/v1-simulate-on-indices") { name = "0950-reveal-cards-in-increasing-order-v1-simulate-on-indices" }
-includeBuild("0979-distribute-coins-in-binary-tree/v1-post-order-surplus") { name = "0979-distribute-coins-in-binary-tree-v1-post-order-surplus" }
-includeBuild("1020-number-of-enclaves/v1-flood-fill-from-the-border") { name = "1020-number-of-enclaves-v1-flood-fill-from-the-border" }
-includeBuild("1091-shortest-path-in-binary-matrix/v1-8-direction-bfs") { name = "1091-shortest-path-in-binary-matrix-v1-8-direction-bfs" }
-includeBuild("1162-as-far-from-land-as-possible/v1-multi-source-bfs") { name = "1162-as-far-from-land-as-possible-v1-multi-source-bfs" }
-includeBuild("1219-path-with-maximum-gold/v1-backtracking-from-every-cell") { name = "1219-path-with-maximum-gold-v1-backtracking-from-every-cell" }
-includeBuild("1254-number-of-closed-islands/v1-sink-border-islands-then-count") { name = "1254-number-of-closed-islands-v1-sink-border-islands-then-count" }
-includeBuild("1283-find-the-smallest-divisor-given-a-threshold/v1-binary-search-on-the-divisor") { name = "1283-find-the-smallest-divisor-given-a-threshold-v1-binary-search-on-the-divisor" }
-includeBuild("1291-sequential-digits/v1-enumerate-by-length-and-start") { name = "1291-sequential-digits-v1-enumerate-by-length-and-start" }
-includeBuild("1304-find-n-unique-integers-sum-up-to-zero/v1-symmetric-pairs") { name = "1304-find-n-unique-integers-sum-up-to-zero-v1-symmetric-pairs" }
-includeBuild("1305-all-elements-in-two-binary-search-trees/v1-in-order-lists-then-merge") { name = "1305-all-elements-in-two-binary-search-trees-v1-in-order-lists-then-merge" }
-includeBuild("1325-delete-leaves-with-a-given-value/v1-post-order-pruning") { name = "1325-delete-leaves-with-a-given-value-v1-post-order-pruning" }
-includeBuild("1337-the-k-weakest-rows-in-a-matrix/v1-binary-search-counts-sort") { name = "1337-the-k-weakest-rows-in-a-matrix-v1-binary-search-counts-sort" }
-includeBuild("1351-count-negative-numbers-in-a-sorted-matrix/v1-staircase-walk") { name = "1351-count-negative-numbers-in-a-sorted-matrix-v1-staircase-walk" }
-includeBuild("1376-time-needed-to-inform-all-employees/v1-bfs-down-the-management-tree") { name = "1376-time-needed-to-inform-all-employees-v1-bfs-down-the-management-tree" }
-includeBuild("1381-design-a-stack-with-increment-operation/v1-lazy-increments") { name = "1381-design-a-stack-with-increment-operation-v1-lazy-increments" }
-includeBuild("1396-design-underground-system/v1-two-hash-maps") { name = "1396-design-underground-system-v1-two-hash-maps" }
-includeBuild("1405-longest-happy-string/v1-greedy-by-remaining-count") { name = "1405-longest-happy-string-v1-greedy-by-remaining-count" }
-includeBuild("1424-diagonal-traverse-ii/v1-buckets-by-i-j") { name = "1424-diagonal-traverse-ii-v1-buckets-by-i-j" }
-includeBuild("1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/v1-window-with-max-min-deques") { name = "1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit-v1-window-with-max-min-deques" }
-includeBuild("1462-course-schedule-iv/v1-transitive-closure") { name = "1462-course-schedule-iv-v1-transitive-closure" }
-includeBuild("1470-shuffle-the-array/v1-interleave-halves") { name = "1470-shuffle-the-array-v1-interleave-halves" }
-includeBuild("1475-final-prices-with-a-special-discount-in-a-shop/v1-next-smaller-or-equal-with-a-stack") { name = "1475-final-prices-with-a-special-discount-in-a-shop-v1-next-smaller-or-equal-with-a-stack" }
-includeBuild("1491-average-salary-excluding-the-minimum-and-maximum-salary/v1-single-pass") { name = "1491-average-salary-excluding-the-minimum-and-maximum-salary-v1-single-pass" }
-includeBuild("1498-number-of-subsequences-that-satisfy-the-given-sum-condition/v1-sort-two-pointers-powers-of-two") { name = "1498-number-of-subsequences-that-satisfy-the-given-sum-condition-v1-sort-two-pointers-powers-of-two" }
-includeBuild("1514-path-with-maximum-probability/v1-dijkstra-with-a-max-heap") { name = "1514-path-with-maximum-probability-v1-dijkstra-with-a-max-heap" }
-includeBuild("1523-count-odd-numbers-in-an-interval-range/v1-prefix-count-formula") { name = "1523-count-odd-numbers-in-an-interval-range-v1-prefix-count-formula" }
-includeBuild("1539-kth-missing-positive-number/v1-binary-search-on-missing-counts") { name = "1539-kth-missing-positive-number-v1-binary-search-on-missing-counts" }
-includeBuild("1544-make-the-string-great/v1-stack-of-letters") { name = "1544-make-the-string-great-v1-stack-of-letters" }
-includeBuild("1572-matrix-diagonal-sum/v1-one-pass-over-rows") { name = "1572-matrix-diagonal-sum-v1-one-pass-over-rows" }
-includeBuild("1588-sum-of-all-odd-length-subarrays/v1-prefix-sums-over-every-odd-length") { name = "1588-sum-of-all-odd-length-subarrays-v1-prefix-sums-over-every-odd-length" }
-includeBuild("1588-sum-of-all-odd-length-subarrays/v2-contribution-counting") { name = "1588-sum-of-all-odd-length-subarrays-v2-contribution-counting" }
-includeBuild("1609-even-odd-tree/v1-level-order-checks") { name = "1609-even-odd-tree-v1-level-order-checks" }
-includeBuild("1631-path-with-minimum-effort/v1-dijkstra-on-the-max-edge") { name = "1631-path-with-minimum-effort-v1-dijkstra-on-the-max-edge" }
-includeBuild("1658-minimum-operations-to-reduce-x-to-zero/v1-longest-middle-window") { name = "1658-minimum-operations-to-reduce-x-to-zero-v1-longest-middle-window" }
-includeBuild("1672-richest-customer-wealth/v1-row-sums") { name = "1672-richest-customer-wealth-v1-row-sums" }
-includeBuild("1700-number-of-students-unable-to-eat-lunch/v1-count-preferences") { name = "1700-number-of-students-unable-to-eat-lunch-v1-count-preferences" }
-includeBuild("1710-maximum-units-on-a-truck/v1-greedy-by-units-per-box") { name = "1710-maximum-units-on-a-truck-v1-greedy-by-units-per-box" }
-includeBuild("1721-swapping-nodes-in-a-linked-list/v1-two-pointers-swap-values") { name = "1721-swapping-nodes-in-a-linked-list-v1-two-pointers-swap-values" }
-includeBuild("1791-find-center-of-star-graph/v1-compare-two-edges") { name = "1791-find-center-of-star-graph-v1-compare-two-edges" }
-includeBuild("1838-frequency-of-the-most-frequent-element/v1-sort-sliding-window") { name = "1838-frequency-of-the-most-frequent-element-v1-sort-sliding-window" }
-includeBuild("1929-concatenation-of-array/v1-write-both-copies") { name = "1929-concatenation-of-array-v1-write-both-copies" }
-includeBuild("1971-find-if-path-exists-in-graph/v1-union-find") { name = "1971-find-if-path-exists-in-graph-v1-union-find" }
-includeBuild("2108-find-first-palindromic-string-in-the-array/v1-two-pointer-check-per-word") { name = "2108-find-first-palindromic-string-in-the-array-v1-two-pointer-check-per-word" }
-includeBuild("1029-two-city-scheduling/v1-sort-by-cost-difference") { name = "1029-two-city-scheduling-v1-sort-by-cost-difference" }
-includeBuild("1094-car-pooling/v1-difference-array-sweep") { name = "1094-car-pooling-v1-difference-array-sweep" }
-includeBuild("1110-delete-nodes-and-return-forest/v1-post-order-with-a-delete-set") { name = "1110-delete-nodes-and-return-forest-v1-post-order-with-a-delete-set" }
-includeBuild("1155-number-of-dice-rolls-with-target-sum/v1-dp-over-dice-and-sums") { name = "1155-number-of-dice-rolls-with-target-sum-v1-dp-over-dice-and-sums" }
-includeBuild("1209-remove-all-adjacent-duplicates-in-string-ii/v1-stack-of-runs") { name = "1209-remove-all-adjacent-duplicates-in-string-ii-v1-stack-of-runs" }
-includeBuild("1249-minimum-remove-to-make-valid-parentheses/v1-stack-of-open-indices") { name = "1249-minimum-remove-to-make-valid-parentheses-v1-stack-of-open-indices" }
+val projects = listOf(
+    "0088-merge-sorted-array/v1-copy-and-sort",
+    "0088-merge-sorted-array/v2-three-pointers-from-the-back",
+    "0027-remove-element/v1-read-write-pointers",
+    "0026-remove-duplicates-from-sorted-array/v1-two-pointers",
+    "0080-remove-duplicates-from-sorted-array-ii/v1-compare-two-back",
+    "0169-majority-element/v1-hash-map-counting",
+    "0169-majority-element/v2-sort-and-take-the-middle",
+    "0169-majority-element/v3-boyer-moore-voting",
+    "0189-rotate-array/v1-extra-array",
+    "0189-rotate-array/v2-triple-reversal",
+    "0121-best-time-to-buy-and-sell-stock/v1-brute-force",
+    "0121-best-time-to-buy-and-sell-stock/v2-one-pass-running-minimum",
+    "0122-best-time-to-buy-and-sell-stock-ii/v1-greedy-daily-gains",
+    "0055-jump-game/v1-greedy-reach",
+    "0045-jump-game-ii/v1-dynamic-programming",
+    "0045-jump-game-ii/v2-greedy-windows",
+    "0274-h-index/v1-sort-descending",
+    "0274-h-index/v2-counting-buckets",
+    "0380-insert-delete-getrandom-o1/v1-array-plus-hash-map",
+    "0238-product-of-array-except-self/v1-prefix-and-suffix-arrays",
+    "0238-product-of-array-except-self/v2-output-array-running-suffix",
+    "0134-gas-station/v1-simulate-every-start",
+    "0134-gas-station/v2-greedy-single-pass",
+    "0135-candy/v1-two-passes",
+    "0042-trapping-rain-water/v1-prefix-suffix-maximum-arrays",
+    "0042-trapping-rain-water/v2-two-pointers",
+    "0013-roman-to-integer/v1-look-one-ahead",
+    "0012-integer-to-roman/v1-greedy-value-table",
+    "0058-length-of-last-word/v1-backward-scan",
+    "0014-longest-common-prefix/v1-vertical-scan",
+    "0151-reverse-words-in-a-string/v1-split-reverse-join",
+    "0151-reverse-words-in-a-string/v2-manual-right-to-left-scan",
+    "0006-zigzag-conversion/v1-row-simulation",
+    "0028-find-the-index-of-the-first-occurrence-in-a-string/v1-brute-force",
+    "0028-find-the-index-of-the-first-occurrence-in-a-string/v2-kmp",
+    "0068-text-justification/v1-greedy-line-packing",
+    "0125-valid-palindrome/v1-two-pointers",
+    "0392-is-subsequence/v1-two-pointers",
+    "0167-two-sum-ii-input-array-is-sorted/v1-binary-search-for-the-partner",
+    "0167-two-sum-ii-input-array-is-sorted/v2-two-pointers",
+    "0011-container-with-most-water/v1-brute-force",
+    "0011-container-with-most-water/v2-two-pointers",
+    "0015-3sum/v1-hash-set-per-fixed-number",
+    "0015-3sum/v2-sort-two-pointers",
+    "0209-minimum-size-subarray-sum/v1-prefix-sums-binary-search",
+    "0209-minimum-size-subarray-sum/v2-sliding-window",
+    "0003-longest-substring-without-repeating-characters/v1-window-with-a-hash-set",
+    "0003-longest-substring-without-repeating-characters/v2-window-with-last-seen-index",
+    "0030-substring-with-concatenation-of-all-words/v1-check-every-start",
+    "0030-substring-with-concatenation-of-all-words/v2-word-step-sliding-window",
+    "0076-minimum-window-substring/v1-sliding-window-with-counts",
+    "0036-valid-sudoku/v1-seen-sets-in-one-pass",
+    "0054-spiral-matrix/v1-shrinking-boundaries",
+    "0048-rotate-image/v1-copy-into-a-new-matrix",
+    "0048-rotate-image/v2-transpose-reverse-rows",
+    "0073-set-matrix-zeroes/v1-row-and-column-sets",
+    "0073-set-matrix-zeroes/v2-markers-in-row-column-0",
+    "0289-game-of-life/v1-copy-of-the-board",
+    "0289-game-of-life/v2-in-place-two-bit-states",
+    "0383-ransom-note/v1-letter-counts",
+    "0205-isomorphic-strings/v1-two-way-mapping",
+    "0290-word-pattern/v1-two-way-mapping",
+    "0242-valid-anagram/v1-sort-both-strings",
+    "0242-valid-anagram/v2-letter-counts",
+    "0049-group-anagrams/v1-sorted-word-key",
+    "0049-group-anagrams/v2-letter-count-key",
+    "0001-two-sum/v1-brute-force",
+    "0001-two-sum/v2-one-pass-hash-map",
+    "0202-happy-number/v1-seen-set",
+    "0202-happy-number/v2-floyd-cycle-detection",
+    "0219-contains-duplicate-ii/v1-check-the-next-k-values",
+    "0219-contains-duplicate-ii/v2-last-index-map",
+    "0128-longest-consecutive-sequence/v1-sort-and-scan",
+    "0128-longest-consecutive-sequence/v2-hash-set-count-from-run-starts",
+    "0228-summary-ranges/v1-single-scan",
+    "0056-merge-intervals/v1-sort-then-sweep",
+    "0057-insert-interval/v1-three-phase-linear-scan",
+    "0452-minimum-number-of-arrows-to-burst-balloons/v1-greedy-by-end-point",
+    "0020-valid-parentheses/v1-stack-of-openers",
+    "0071-simplify-path/v1-stack-of-directories",
+    "0155-min-stack/v1-value-and-minimum-pairs",
+    "0150-evaluate-reverse-polish-notation/v1-operand-stack",
+    "0224-basic-calculator/v1-sign-stack",
+    "0141-linked-list-cycle/v1-visited-node-set",
+    "0141-linked-list-cycle/v2-floyd-fast-and-slow-pointers",
+    "0002-add-two-numbers/v1-digit-by-digit-with-carry",
+    "0021-merge-two-sorted-lists/v1-recursive",
+    "0021-merge-two-sorted-lists/v2-iterative-with-dummy-head",
+    "0138-copy-list-with-random-pointer/v1-old-to-new-hash-map",
+    "0138-copy-list-with-random-pointer/v2-interleaved-copies",
+    "0092-reverse-linked-list-ii/v1-one-pass-head-insertion",
+    "0025-reverse-nodes-in-k-group/v1-iterative-group-reversal",
+    "0019-remove-nth-node-from-end-of-list/v1-count-length-then-remove",
+    "0019-remove-nth-node-from-end-of-list/v2-one-pass-gap-of-n",
+    "0082-remove-duplicates-from-sorted-list-ii/v1-skip-whole-runs",
+    "0061-rotate-list/v1-ring-and-cut",
+    "0086-partition-list/v1-two-chains",
+    "0146-lru-cache/v1-hash-map-doubly-linked-list",
+    "0104-maximum-depth-of-binary-tree/v1-level-order-bfs",
+    "0104-maximum-depth-of-binary-tree/v2-recursive-dfs",
+    "0100-same-tree/v1-recursive-comparison",
+    "0226-invert-binary-tree/v1-iterative-bfs",
+    "0226-invert-binary-tree/v2-recursive-swap",
+    "0101-symmetric-tree/v1-iterative-queue-of-pairs",
+    "0101-symmetric-tree/v2-recursive-mirror-check",
+    "0105-construct-binary-tree-from-preorder-and-inorder-traversal/v1-linear-search-for-the-root",
+    "0105-construct-binary-tree-from-preorder-and-inorder-traversal/v2-hash-map-of-inorder-positions",
+    "0106-construct-binary-tree-from-inorder-and-postorder-traversal/v1-hash-map-walk-postorder-backwards",
+    "0117-populating-next-right-pointers-in-each-node-ii/v1-bfs-with-a-queue",
+    "0117-populating-next-right-pointers-in-each-node-ii/v2-level-walk-with-o-1-space",
+    "0114-flatten-binary-tree-to-linked-list/v1-preorder-list-then-relink",
+    "0114-flatten-binary-tree-to-linked-list/v2-in-place-splicing-o-1-space",
+    "0112-path-sum/v1-recursive-dfs",
+    "0129-sum-root-to-leaf-numbers/v1-dfs-carrying-the-number",
+    "0124-binary-tree-maximum-path-sum/v1-post-order-dfs-with-gains",
+    "0173-binary-search-tree-iterator/v1-flatten-to-a-list-first",
+    "0173-binary-search-tree-iterator/v2-controlled-stack",
+    "0222-count-complete-tree-nodes/v1-count-every-node",
+    "0222-count-complete-tree-nodes/v2-perfect-subtree-shortcut",
+    "0236-lowest-common-ancestor-of-a-binary-tree/v1-parent-map-and-ancestor-set",
+    "0236-lowest-common-ancestor-of-a-binary-tree/v2-recursive-search",
+    "0199-binary-tree-right-side-view/v1-right-first-dfs",
+    "0199-binary-tree-right-side-view/v2-level-order-bfs",
+    "0637-average-of-levels-in-binary-tree/v1-level-order-bfs",
+    "0102-binary-tree-level-order-traversal/v1-queue-level-by-level",
+    "0103-binary-tree-zigzag-level-order-traversal/v1-bfs-with-alternating-direction",
+    "0530-minimum-absolute-difference-in-bst/v1-in-order-with-previous-value",
+    "0230-kth-smallest-element-in-a-bst/v1-full-in-order-list",
+    "0230-kth-smallest-element-in-a-bst/v2-iterative-in-order-stop-early",
+    "0098-validate-binary-search-tree/v1-in-order-must-increase",
+    "0098-validate-binary-search-tree/v2-bounds-recursion",
+    "0200-number-of-islands/v1-bfs-flood-fill",
+    "0200-number-of-islands/v2-dfs-flood-fill",
+    "0130-surrounded-regions/v1-flood-fill-from-the-border",
+    "0133-clone-graph/v1-recursive-dfs-with-a-clone-map",
+    "0133-clone-graph/v2-bfs-with-a-clone-map",
+    "0399-evaluate-division/v1-weighted-union-find",
+    "0399-evaluate-division/v2-weighted-graph-dfs",
+    "0207-course-schedule/v1-dfs-cycle-detection",
+    "0207-course-schedule/v2-kahn-s-topological-sort",
+    "0210-course-schedule-ii/v1-kahn-s-topological-sort",
+    "0909-snakes-and-ladders/v1-bfs-over-squares",
+    "0433-minimum-genetic-mutation/v1-bfs-over-gene-strings",
+    "0127-word-ladder/v1-one-directional-bfs",
+    "0127-word-ladder/v2-bidirectional-bfs",
+    "0208-implement-trie-prefix-tree/v1-array-of-children-trie",
+    "0211-design-add-and-search-words-data-structure/v1-trie-with-wildcard-dfs",
+    "0212-word-search-ii/v1-separate-dfs-for-every-word",
+    "0212-word-search-ii/v2-trie-backtracking",
+    "0017-letter-combinations-of-a-phone-number/v1-iterative-expansion",
+    "0017-letter-combinations-of-a-phone-number/v2-backtracking",
+    "0077-combinations/v1-backtracking-with-pruning",
+    "0046-permutations/v1-path-with-used-flags",
+    "0046-permutations/v2-in-place-swapping",
+    "0039-combination-sum/v1-sorted-backtracking",
+    "0052-n-queens-ii/v1-boolean-arrays",
+    "0052-n-queens-ii/v2-bitmask-backtracking",
+    "0022-generate-parentheses/v1-backtracking-with-open-close-counts",
+    "0079-word-search/v1-dfs-backtracking",
+    "0108-convert-sorted-array-to-binary-search-tree/v1-middle-element-as-root",
+    "0148-sort-list/v1-top-down-merge-sort",
+    "0148-sort-list/v2-bottom-up-merge-sort-o-1-space",
+    "0427-construct-quad-tree/v1-recursive-quadrants",
+    "0023-merge-k-sorted-lists/v1-min-heap-of-list-heads",
+    "0023-merge-k-sorted-lists/v2-pairwise-divide-and-conquer",
+    "0053-maximum-subarray/v1-brute-force-over-all-starts",
+    "0053-maximum-subarray/v2-kadane-s-algorithm",
+    "0918-maximum-sum-circular-subarray/v1-max-and-min-kadane",
+    "0035-search-insert-position/v1-lower-bound-binary-search",
+    "0074-search-a-2d-matrix/v1-binary-search-on-the-flattened-index",
+    "0162-find-peak-element/v1-linear-scan",
+    "0162-find-peak-element/v2-binary-search-uphill",
+    "0033-search-in-rotated-sorted-array/v1-binary-search-on-the-sorted-half",
+    "0034-find-first-and-last-position-of-element-in-sorted-array/v1-two-lower-bounds",
+    "0153-find-minimum-in-rotated-sorted-array/v1-binary-search-against-the-right-end",
+    "0004-median-of-two-sorted-arrays/v1-merge-until-the-middle",
+    "0004-median-of-two-sorted-arrays/v2-binary-search-on-the-partition",
+    "0215-kth-largest-element-in-an-array/v1-sort",
+    "0215-kth-largest-element-in-an-array/v2-min-heap-of-size-k",
+    "0215-kth-largest-element-in-an-array/v3-quickselect",
+    "0502-ipo/v1-sort-by-capital-max-heap-of-profits",
+    "0373-find-k-pairs-with-smallest-sums/v1-min-heap-over-row-heads",
+    "0295-find-median-from-data-stream/v1-sorted-list-with-binary-insertion",
+    "0295-find-median-from-data-stream/v2-two-heaps",
+    "0067-add-binary/v1-right-to-left-with-carry",
+    "0190-reverse-bits/v1-swap-halves-divide-and-conquer",
+    "0190-reverse-bits/v2-bit-by-bit-shifting",
+    "0191-number-of-1-bits/v1-check-all-32-bits",
+    "0191-number-of-1-bits/v2-clear-lowest-set-bit",
+    "0136-single-number/v1-hash-set-toggling",
+    "0136-single-number/v2-xor-everything",
+    "0137-single-number-ii/v1-count-each-bit-position",
+    "0137-single-number-ii/v2-ones-twos-bit-counters",
+    "0201-bitwise-and-of-numbers-range/v1-common-prefix-by-shifting",
+    "0009-palindrome-number/v1-compare-as-a-string",
+    "0009-palindrome-number/v2-reverse-half-the-digits",
+    "0066-plus-one/v1-carry-from-the-right",
+    "0172-factorial-trailing-zeroes/v1-count-factors-of-five",
+    "0069-sqrtx/v1-binary-search",
+    "0069-sqrtx/v2-newton-s-method",
+    "0050-powx-n/v1-recursive-fast-power",
+    "0050-powx-n/v2-iterative-binary-exponentiation",
+    "0149-max-points-on-a-line/v1-slope-counting-per-anchor",
+    "0070-climbing-stairs/v1-memoized-recursion",
+    "0070-climbing-stairs/v2-two-rolling-variables",
+    "0198-house-robber/v1-dp-table",
+    "0198-house-robber/v2-two-rolling-variables",
+    "0139-word-break/v1-dp-over-prefixes",
+    "0322-coin-change/v1-top-down-memoized-recursion",
+    "0322-coin-change/v2-bottom-up-dp",
+    "0300-longest-increasing-subsequence/v1-quadratic-dp",
+    "0300-longest-increasing-subsequence/v2-tails-array-binary-search",
+    "0120-triangle/v1-bottom-up-with-one-row",
+    "0064-minimum-path-sum/v1-full-dp-table",
+    "0064-minimum-path-sum/v2-one-rolling-row",
+    "0063-unique-paths-ii/v1-one-rolling-row",
+    "0005-longest-palindromic-substring/v1-dp-table",
+    "0005-longest-palindromic-substring/v2-expand-around-centre",
+    "0097-interleaving-string/v1-2d-dp-table",
+    "0097-interleaving-string/v2-1d-dp",
+    "0072-edit-distance/v1-2d-dp-table",
+    "0123-best-time-to-buy-and-sell-stock-iii/v1-four-state-machine",
+    "0188-best-time-to-buy-and-sell-stock-iv/v1-k-state-machine",
+    "0221-maximal-square/v1-dp-on-square-sides",
+    "0217-contains-duplicate/v1-sort-and-compare-neighbours",
+    "0217-contains-duplicate/v2-hash-set",
+    "0347-top-k-frequent-elements/v1-counting-min-heap-of-size-k",
+    "0347-top-k-frequent-elements/v2-counting-bucket-sort",
+    "0206-reverse-linked-list/v1-recursive",
+    "0206-reverse-linked-list/v2-iterative-pointer-reversal",
+    "0704-binary-search/v1-classic-binary-search",
+    "0283-move-zeroes/v1-swap-with-write-pointer",
+    "0344-reverse-string/v1-two-pointers",
+    "0268-missing-number/v1-gauss-sum",
+    "0268-missing-number/v2-xor-indices-and-values",
+    "0287-find-the-duplicate-number/v1-seen-set",
+    "0287-find-the-duplicate-number/v2-floyd-cycle-detection",
+    "0041-first-missing-positive/v1-cyclic-placement",
+    "0031-next-permutation/v1-pivot-swap-reverse",
+    "0075-sort-colors/v1-dutch-national-flag",
+    "0078-subsets/v1-bitmask-enumeration",
+    "0078-subsets/v2-backtracking",
+    "0090-subsets-ii/v1-sorted-backtracking-with-skips",
+    "0040-combination-sum-ii/v1-sorted-backtracking-with-skips",
+    "0047-permutations-ii/v1-sorted-backtracking-with-used-flags",
+    "0051-n-queens/v1-backtracking-with-attack-sets",
+    "0131-palindrome-partitioning/v1-backtracking-over-prefixes",
+    "0037-sudoku-solver/v1-backtracking-with-bitmasks",
+    "0010-regular-expression-matching/v1-bottom-up-dp",
+    "0044-wildcard-matching/v1-dp-table",
+    "0044-wildcard-matching/v2-greedy-with-star-backtracking",
+    "0032-longest-valid-parentheses/v1-index-stack-with-sentinel",
+    "0084-largest-rectangle-in-histogram/v1-monotonic-stack",
+    "0085-maximal-rectangle/v1-row-histograms-monotonic-stack",
+    "0062-unique-paths/v1-combinatorics",
+    "0062-unique-paths/v2-one-rolling-row",
+    "0091-decode-ways/v1-two-rolling-variables",
+    "0096-unique-binary-search-trees/v1-catalan-dp",
+    "0094-binary-tree-inorder-traversal/v1-recursive",
+    "0094-binary-tree-inorder-traversal/v2-iterative-with-a-stack",
+    "0144-binary-tree-preorder-traversal/v1-iterative-with-a-stack",
+    "0145-binary-tree-postorder-traversal/v1-reversed-modified-preorder",
+    "0110-balanced-binary-tree/v1-height-with-early-exit",
+    "0111-minimum-depth-of-binary-tree/v1-bfs-to-the-first-leaf",
+    "0113-path-sum-ii/v1-dfs-with-backtracking",
+    "0118-pascals-triangle/v1-row-by-row",
+    "0115-distinct-subsequences/v1-1d-dp",
+    "0142-linked-list-cycle-ii/v1-visited-node-set",
+    "0142-linked-list-cycle-ii/v2-floyd-meet-then-find-the-entrance",
+    "0143-reorder-list/v1-split-reverse-merge",
+    "0152-maximum-product-subarray/v1-max-and-min-running-products",
+    "0160-intersection-of-two-linked-lists/v1-switching-pointers",
+    "0234-palindrome-linked-list/v1-reverse-second-half",
+    "0024-swap-nodes-in-pairs/v1-iterative-re-linking",
+    "0328-odd-even-linked-list/v1-two-interleaved-chains",
+    "0229-majority-element-ii/v1-two-candidate-voting",
+    "0239-sliding-window-maximum/v1-monotonic-deque",
+    "0240-search-a-2d-matrix-ii/v1-staircase-from-the-top-right",
+    "0279-perfect-squares/v1-dp-over-amounts",
+    "0309-best-time-to-buy-and-sell-stock-with-cooldown/v1-three-state-machine",
+    "0714-best-time-to-buy-and-sell-stock-with-transaction-fee/v1-two-state-machine",
+    "0312-burst-balloons/v1-interval-dp-on-the-last-balloon",
+    "0329-longest-increasing-path-in-a-matrix/v1-memoized-dfs",
+    "0213-house-robber-ii/v1-two-linear-passes",
+    "0337-house-robber-iii/v1-post-order-pair-dp",
+    "0338-counting-bits/v1-dp-on-i-1",
+    "0371-sum-of-two-integers/v1-xor-and-carry",
+    "0416-partition-equal-subset-sum/v1-0-1-knapsack-on-sums",
+    "0494-target-sum/v1-subset-count-dp",
+    "0518-coin-change-ii/v1-unbounded-knapsack-counting",
+    "1143-longest-common-subsequence/v1-2d-dp-table",
+    "0516-longest-palindromic-subsequence/v1-interval-dp",
+    "0647-palindromic-substrings/v1-expand-around-centres",
+    "0438-find-all-anagrams-in-a-string/v1-fixed-sliding-window-with-counts",
+    "0567-permutation-in-string/v1-fixed-window-with-counts",
+    "0424-longest-repeating-character-replacement/v1-sliding-window-with-max-count",
+    "0560-subarray-sum-equals-k/v1-prefix-sums-hash-map",
+    "0739-daily-temperatures/v1-monotonic-stack",
+    "0853-car-fleet/v1-sort-by-position-compare-arrival-times",
+    "0875-koko-eating-bananas/v1-binary-search-on-the-answer",
+    "0981-time-based-key-value-store/v1-hash-map-of-sorted-lists",
+    "0543-diameter-of-binary-tree/v1-heights-with-a-running-best",
+    "0572-subtree-of-another-tree/v1-same-tree-check-at-every-node",
+    "0297-serialize-and-deserialize-binary-tree/v1-preorder-with-null-markers",
+    "0235-lowest-common-ancestor-of-a-binary-search-tree/v1-walk-down-by-value",
+    "0450-delete-node-in-a-bst/v1-recursive-delete-with-successor",
+    "0700-search-in-a-binary-search-tree/v1-iterative-descent",
+    "0701-insert-into-a-binary-search-tree/v1-iterative-descent",
+    "0994-rotting-oranges/v1-multi-source-bfs",
+    "0695-max-area-of-island/v1-dfs-flood-fill",
+    "0417-pacific-atlantic-water-flow/v1-reverse-bfs-from-both-oceans",
+    "0684-redundant-connection/v1-union-find",
+    "0743-network-delay-time/v1-dijkstra-with-a-heap",
+    "0787-cheapest-flights-within-k-stops/v1-bellman-ford-with-k-1-rounds",
+    "1584-min-cost-to-connect-all-points/v1-prim-s-algorithm-dense-o-n",
+    "0778-swim-in-rising-water/v1-min-heap-on-path-maximum",
+    "0332-reconstruct-itinerary/v1-hierholzer-with-sorted-destinations",
+    "0621-task-scheduler/v1-greedy-simulation-with-a-max-heap",
+    "0621-task-scheduler/v2-counting-formula",
+    "1046-last-stone-weight/v1-max-heap-simulation",
+    "0703-kth-largest-element-in-a-stream/v1-min-heap-of-size-k",
+    "0973-k-closest-points-to-origin/v1-max-heap-of-size-k",
+    "0355-design-twitter/v1-hash-maps-k-way-merge",
+    "0763-partition-labels/v1-last-occurrence-greedy",
+    "0846-hand-of-straights/v1-sort-counts",
+    "0678-valid-parenthesis-string/v1-range-of-open-counts",
+    "0435-non-overlapping-intervals/v1-greedy-by-end",
+    "0007-reverse-integer/v1-digit-popping-with-overflow-check",
+    "0008-string-to-integer-atoi/v1-single-pass-with-clamping",
+    "0016-3sum-closest/v1-sort-two-pointers",
+    "0018-4sum/v1-sort-two-loops-two-pointers",
+    "0043-multiply-strings/v1-grade-school-multiplication",
+    "0706-design-hashmap/v1-separate-chaining-with-resizing",
+    "0232-implement-queue-using-stacks/v1-two-stacks-lazy-transfer",
+    "0225-implement-stack-using-queues/v1-one-queue-with-rotation",
+    "1768-merge-strings-alternately/v1-alternating-pointers",
+    "1071-greatest-common-divisor-of-strings/v1-concatenation-check-gcd",
+    "1431-kids-with-the-greatest-number-of-candies/v1-compare-with-the-maximum",
+    "0605-can-place-flowers/v1-greedy-left-to-right",
+    "0345-reverse-vowels-of-a-string/v1-two-pointers",
+    "0334-increasing-triplet-subsequence/v1-two-smallest-tails",
+    "0443-string-compression/v1-read-write-pointers",
+    "1679-max-number-of-k-sum-pairs/v1-hash-map-of-waiting-numbers",
+    "0643-maximum-average-subarray-i/v1-fixed-sliding-window",
+    "1456-maximum-number-of-vowels-in-a-substring-of-given-length/v1-fixed-sliding-window",
+    "1004-max-consecutive-ones-iii/v1-sliding-window-with-a-zero-budget",
+    "1493-longest-subarray-of-1s-after-deleting-one-element/v1-sliding-window-with-one-zero",
+    "1732-find-the-highest-altitude/v1-running-sum",
+    "0724-find-pivot-index/v1-total-minus-running-left-sum",
+    "2215-find-the-difference-of-two-arrays/v1-two-hash-sets",
+    "1207-unique-number-of-occurrences/v1-counts-set-of-counts",
+    "1657-determine-if-two-strings-are-close/v1-letter-set-sorted-counts",
+    "2352-equal-row-and-column-pairs/v1-hash-rows-look-up-columns",
+    "2390-removing-stars-from-a-string/v1-stack-via-stringbuilder",
+    "0735-asteroid-collision/v1-stack-of-survivors",
+    "0394-decode-string/v1-two-stacks",
+    "0933-number-of-recent-calls/v1-sliding-queue",
+    "0649-dota2-senate/v1-two-queues-by-turn-order",
+    "2095-delete-the-middle-node-of-a-linked-list/v1-slow-and-fast-pointers",
+    "2130-maximum-twin-sum-of-a-linked-list/v1-reverse-second-half",
+    "0872-leaf-similar-trees/v1-collect-leaf-sequences",
+    "1448-count-good-nodes-in-binary-tree/v1-dfs-with-path-maximum",
+    "0437-path-sum-iii/v1-prefix-sums-on-the-path",
+    "1372-longest-zigzag-path-in-a-binary-tree/v1-dfs-with-two-lengths",
+    "1161-maximum-level-sum-of-a-binary-tree/v1-level-order-bfs",
+    "0841-keys-and-rooms/v1-dfs-from-room-0",
+    "0547-number-of-provinces/v1-union-find",
+    "1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/v1-dfs-from-city-0-counting-outward-roads",
+    "1926-nearest-exit-from-entrance-in-maze/v1-bfs-from-the-entrance",
+    "2336-smallest-number-in-infinite-set/v1-counter-min-heap-of-returned-numbers",
+    "2542-maximum-subsequence-score/v1-sort-by-nums2-min-heap-of-nums1",
+    "2462-total-cost-to-hire-k-workers/v1-two-heaps-from-both-ends",
+    "0374-guess-number-higher-or-lower/v1-binary-search-on-the-hint",
+    "2300-successful-pairs-of-spells-and-potions/v1-sort-binary-search",
+    "1137-n-th-tribonacci-number/v1-three-rolling-values",
+    "0746-min-cost-climbing-stairs/v1-two-rolling-values",
+    "0790-domino-and-tromino-tiling/v1-linear-recurrence",
+    "1318-minimum-flips-to-make-a-or-b-equal-to-c/v1-per-bit-counting",
+    "1268-search-suggestions-system/v1-sort-binary-search-per-prefix",
+    "0901-online-stock-span/v1-monotonic-stack-with-spans",
+    "0509-fibonacci-number/v1-naive-recursion",
+    "0509-fibonacci-number/v2-two-rolling-values",
+    "0412-fizz-buzz/v1-direct-checks",
+    "0387-first-unique-character-in-a-string/v1-counting-array",
+    "0349-intersection-of-two-arrays/v1-hash-sets",
+    "0350-intersection-of-two-arrays-ii/v1-hash-map-counts",
+    "0389-find-the-difference/v1-xor-of-characters",
+    "0448-find-all-numbers-disappeared-in-an-array/v1-sign-marking-in-place",
+    "0442-find-all-duplicates-in-an-array/v1-sign-marking-in-place",
+    "0485-max-consecutive-ones/v1-running-count",
+    "0496-next-greater-element-i/v1-monotonic-stack-hash-map",
+    "0503-next-greater-element-ii/v1-monotonic-stack-over-two-passes",
+    "0556-next-greater-element-iii/v1-next-permutation-of-digits",
+    "0557-reverse-words-in-a-string-iii/v1-reverse-each-word",
+    "0561-array-partition/v1-sort-and-take-every-other",
+    "0566-reshape-the-matrix/v1-row-major-index-mapping",
+    "0594-longest-harmonious-subsequence/v1-count-pairs-of-adjacent-values",
+    "0617-merge-two-binary-trees/v1-recursive-overlay",
+    "0628-maximum-product-of-three-numbers/v1-track-top-three-and-bottom-two",
+    "0645-set-mismatch/v1-counting-array",
+    "0653-two-sum-iv-input-is-a-bst/v1-dfs-with-a-seen-set",
+    "0654-maximum-binary-tree/v1-monotonic-stack",
+    "0658-find-k-closest-elements/v1-binary-search-on-the-window-start",
+    "0662-maximum-width-of-binary-tree/v1-bfs-with-position-indices",
+    "0669-trim-a-binary-search-tree/v1-recursive-trimming",
+    "0674-longest-continuous-increasing-subsequence/v1-running-length",
+    "0680-valid-palindrome-ii/v1-two-pointers-with-one-skip",
+    "0682-baseball-game/v1-score-stack",
+    "0692-top-k-frequent-words/v1-counting-bounded-heap",
+    "0705-design-hashset/v1-separate-chaining-with-resizing",
+    "0709-to-lower-case/v1-character-arithmetic",
+    "0713-subarray-product-less-than-k/v1-sliding-window-on-the-product",
+    "0733-flood-fill/v1-iterative-dfs",
+    "0744-find-smallest-letter-greater-than-target/v1-upper-bound-binary-search",
+    "0747-largest-number-at-least-twice-of-others/v1-track-the-top-two",
+    "0771-jewels-and-stones/v1-lookup-table",
+    "0783-minimum-distance-between-bst-nodes/v1-in-order-with-previous-value",
+    "0785-is-graph-bipartite/v1-bfs-two-colouring",
+    "0797-all-paths-from-source-to-target/v1-dfs-with-backtracking",
+    "0844-backspace-string-compare/v1-backward-two-pointers",
+    "0852-peak-index-in-a-mountain-array/v1-binary-search-on-the-slope",
+    "0876-middle-of-the-linked-list/v1-slow-and-fast-pointers",
+    "0881-boats-to-save-people/v1-sort-two-pointers",
+    "0912-sort-an-array/v1-heap-sort-in-place",
+    "0912-sort-an-array/v2-merge-sort",
+    "0977-squares-of-a-sorted-array/v1-two-pointers-from-both-ends",
+    "0997-find-the-town-judge/v1-trust-score",
+    "1047-remove-all-adjacent-duplicates-in-string/v1-stack-via-stringbuilder",
+    "1009-complement-of-base-10-integer/v1-all-ones-mask",
+    "1189-maximum-number-of-balloons/v1-letter-counts",
+    "1260-shift-2d-grid/v1-flat-index-rotation",
+    "1295-find-numbers-with-even-number-of-digits/v1-digit-counting",
+    "1299-replace-elements-with-greatest-element-on-right-side/v1-right-to-left-running-maximum",
+    "1342-number-of-steps-to-reduce-a-number-to-zero/v1-simulation",
+    "1365-how-many-numbers-are-smaller-than-the-current-number/v1-counting-sort-prefix-sums",
+    "1480-running-sum-of-1d-array/v1-prefix-sums",
+    "1512-number-of-good-pairs/v1-running-counts",
+    "0029-divide-two-integers/v1-exponential-subtraction",
+    "0038-count-and-say/v1-run-length-encoding",
+    "0059-spiral-matrix-ii/v1-shrinking-boundaries",
+    "0060-permutation-sequence/v1-factorial-number-system",
+    "0065-valid-number/v1-single-scan-with-flags",
+    "0081-search-in-rotated-sorted-array-ii/v1-binary-search-with-duplicate-skipping",
+    "0087-scramble-string/v1-memoized-recursion-with-pruning",
+    "0089-gray-code/v1-formula-i-i-1",
+    "0093-restore-ip-addresses/v1-backtracking-over-four-parts",
+    "0095-unique-binary-search-trees-ii/v1-recursive-generation",
+    "0099-recover-binary-search-tree/v1-in-order-scan-for-inversions",
+    "0107-binary-tree-level-order-traversal-ii/v1-bfs-prepend-levels",
+    "0109-convert-sorted-list-to-binary-search-tree/v1-in-order-simulation",
+    "0116-populating-next-right-pointers-in-each-node/v1-use-the-level-above",
+    "0119-pascals-triangle-ii/v1-one-row-updated-right-to-left",
+    "0132-palindrome-partitioning-ii/v1-centre-expansion-cut-dp",
+    "0140-word-break-ii/v1-memoized-backtracking",
+    "0147-insertion-sort-list/v1-splice-into-a-sorted-list",
+    "0154-find-minimum-in-rotated-sorted-array-ii/v1-binary-search-with-duplicate-shrinking",
+    "0165-compare-version-numbers/v1-revision-wise-parsing",
+    "0166-fraction-to-recurring-decimal/v1-long-division-with-a-remainder-map",
+    "0168-excel-sheet-column-title/v1-bijective-base-26",
+    "0171-excel-sheet-column-number/v1-horner-s-rule-in-base-26",
+    "0179-largest-number/v1-sort-by-concatenation-order",
+    "0187-repeated-dna-sequences/v1-set-of-substrings",
+    "0187-repeated-dna-sequences/v2-rolling-2-bit-encoding",
+    "0204-count-primes/v1-trial-division",
+    "0204-count-primes/v2-sieve-of-eratosthenes",
+    "0216-combination-sum-iii/v1-backtracking-over-digits-1-9",
+    "0218-the-skyline-problem/v1-height-at-every-edge",
+    "0218-the-skyline-problem/v2-sweep-line-with-a-max-heap",
+    "0220-contains-duplicate-iii/v1-check-every-nearby-pair",
+    "0220-contains-duplicate-iii/v2-ordered-window-with-treeset",
+    "0220-contains-duplicate-iii/v3-buckets-over-a-sliding-window",
+    "0223-rectangle-area/v1-inclusion-exclusion",
+    "0227-basic-calculator-ii/v1-stack-of-terms",
+    "0227-basic-calculator-ii/v2-running-sum-with-the-last-term",
+    "0231-power-of-two/v1-clear-the-lowest-set-bit",
+    "0237-delete-node-in-a-linked-list/v1-copy-the-next-node",
+    "0257-binary-tree-paths/v1-dfs-carrying-the-path",
+    "0258-add-digits/v1-repeated-digit-sums",
+    "0258-add-digits/v2-digital-root-formula",
+    "0260-single-number-iii/v1-xor-and-split-by-a-differing-bit",
+    "0263-ugly-number/v1-divide-out-2-3-and-5",
+    "0264-ugly-number-ii/v1-min-heap-with-a-seen-set",
+    "0264-ugly-number-ii/v2-three-pointers",
+    "0273-integer-to-english-words/v1-three-digit-groups",
+    "0278-first-bad-version/v1-binary-search-for-the-boundary",
+    "0282-expression-add-operators/v1-backtracking-with-the-last-operand",
+    "0284-peeking-iterator/v1-cache-the-next-element",
+    "0292-nim-game/v1-multiples-of-four-lose",
+    "0299-bulls-and-cows/v1-one-pass-with-a-signed-tally",
+    "0301-remove-invalid-parentheses/v1-bfs-by-number-of-removals",
+    "0301-remove-invalid-parentheses/v2-dfs-with-counted-removals",
+    "0303-range-sum-query-immutable/v1-prefix-sums",
+    "0304-range-sum-query-2d-immutable/v1-2-d-prefix-sums",
+    "0307-range-sum-query-mutable/v1-plain-array-sum-on-demand",
+    "0307-range-sum-query-mutable/v2-fenwick-binary-indexed-tree",
+    "0313-super-ugly-number/v1-one-pointer-per-prime",
+    "0315-count-of-smaller-numbers-after-self/v1-brute-force",
+    "0315-count-of-smaller-numbers-after-self/v2-merge-sort-counting-inversions",
+    "0318-maximum-product-of-word-lengths/v1-letter-bitmasks",
+    "0319-bulb-switcher/v1-count-perfect-squares",
+    "0326-power-of-three/v1-repeated-division",
+    "0326-power-of-three/v2-divisor-of-3-19",
+    "0341-flatten-nested-list-iterator/v1-flatten-up-front",
+    "0341-flatten-nested-list-iterator/v2-lazy-stack-of-iterators",
+    "0342-power-of-four/v1-single-bit-at-an-even-position",
+    "0343-integer-break/v1-dynamic-programming",
+    "0343-integer-break/v2-greedy-threes",
+    "0367-valid-perfect-square/v1-binary-search-on-the-root",
+    "0376-wiggle-subsequence/v1-up-down-greedy",
+    "0377-combination-sum-iv/v1-dp-over-the-target",
+    "0378-kth-smallest-element-in-a-sorted-matrix/v1-min-heap-over-rows",
+    "0378-kth-smallest-element-in-a-sorted-matrix/v2-binary-search-on-value",
+    "0382-linked-list-random-node/v1-copy-into-an-array",
+    "0382-linked-list-random-node/v2-reservoir-sampling",
+    "0384-shuffle-an-array/v1-fisher-yates-shuffle",
+    "0386-lexicographical-numbers/v1-iterative-pre-order-walk",
+    "0395-longest-substring-with-at-least-k-repeating-characters/v1-divide-and-conquer-on-rare-letters",
+    "0395-longest-substring-with-at-least-k-repeating-characters/v2-sliding-window-per-distinct-count",
+    "0402-remove-k-digits/v1-monotonic-increasing-stack",
+    "0404-sum-of-left-leaves/v1-dfs-with-an-is-left-flag",
+    "0406-queue-reconstruction-by-height/v1-sort-tall-first-insert-at-k",
+    "0409-longest-palindrome/v1-count-letters",
+    "0410-split-array-largest-sum/v1-dp-over-prefixes-and-pieces",
+    "0410-split-array-largest-sum/v2-binary-search-on-the-cap",
+    "0413-arithmetic-slices/v1-run-length-dp",
+    "0415-add-strings/v1-digit-by-digit-with-carry",
+    "0419-battleships-in-a-board/v1-count-ship-heads",
+    "0445-add-two-numbers-ii/v1-two-stacks",
+    "0451-sort-characters-by-frequency/v1-bucket-sort-by-count",
+    "0454-4sum-ii/v1-try-every-tuple",
+    "0454-4sum-ii/v2-pair-sums-in-a-hash-map",
+    "0455-assign-cookies/v1-sort-and-two-pointers",
+    "0456-132-pattern/v1-prefix-minimum-check-every-pair",
+    "0456-132-pattern/v2-monotonic-stack-from-the-right",
+    "0459-repeated-substring-pattern/v1-doubled-string-trick",
+    "0459-repeated-substring-pattern/v2-kmp-prefix-function",
+    "0461-hamming-distance/v1-xor-and-count-bits",
+    "0463-island-perimeter/v1-count-cells-and-shared-edges",
+    "0513-find-bottom-left-tree-value/v1-right-to-left-bfs",
+    "0515-find-largest-value-in-each-tree-row/v1-bfs-with-a-level-maximum",
+    "0523-continuous-subarray-sum/v1-prefix-remainders-in-a-hash-map",
+    "0525-contiguous-array/v1-earliest-index-of-each-balance",
+    "0538-convert-bst-to-greater-tree/v1-reverse-in-order-with-a-running-sum",
+    "0565-array-nesting/v1-walk-each-cycle-once",
+    "0581-shortest-unsorted-continuous-subarray/v1-compare-with-a-sorted-copy",
+    "0581-shortest-unsorted-continuous-subarray/v2-two-passes-with-running-max-and-min",
+    "0583-delete-operation-for-two-strings/v1-longest-common-subsequence",
+    "0589-n-ary-tree-preorder-traversal/v1-iterative-with-a-stack",
+    "0559-maximum-depth-of-n-ary-tree/v1-recursive-depth",
+    "0622-design-circular-queue/v1-array-with-head-and-size",
+    "0650-2-keys-keyboard/v1-dynamic-programming-over-divisors",
+    "0650-2-keys-keyboard/v2-sum-of-prime-factors",
+    "0673-number-of-longest-increasing-subsequence/v1-length-and-count-dp",
+    "0687-longest-univalue-path/v1-dfs-returning-arm-lengths",
+    "0712-minimum-ascii-delete-sum-for-two-strings/v1-dp-over-suffixes",
+    "0752-open-the-lock/v1-bfs-over-combinations",
+    "0767-reorganize-string/v1-fill-even-slots-then-odd",
+    "0779-k-th-symbol-in-grammar/v1-recursion-on-the-parent",
+    "0779-k-th-symbol-in-grammar/v2-parity-of-the-bits-of-k-1",
+    "0863-all-nodes-distance-k-in-binary-tree/v1-parent-map-bfs",
+    "0931-minimum-falling-path-sum/v1-row-by-row-dp",
+    "0946-validate-stack-sequences/v1-simulate-with-a-stack",
+    "0950-reveal-cards-in-increasing-order/v1-simulate-on-indices",
+    "0979-distribute-coins-in-binary-tree/v1-post-order-surplus",
+    "1020-number-of-enclaves/v1-flood-fill-from-the-border",
+    "1091-shortest-path-in-binary-matrix/v1-8-direction-bfs",
+    "1162-as-far-from-land-as-possible/v1-multi-source-bfs",
+    "1219-path-with-maximum-gold/v1-backtracking-from-every-cell",
+    "1254-number-of-closed-islands/v1-sink-border-islands-then-count",
+    "1283-find-the-smallest-divisor-given-a-threshold/v1-binary-search-on-the-divisor",
+    "1291-sequential-digits/v1-enumerate-by-length-and-start",
+    "1304-find-n-unique-integers-sum-up-to-zero/v1-symmetric-pairs",
+    "1305-all-elements-in-two-binary-search-trees/v1-in-order-lists-then-merge",
+    "1325-delete-leaves-with-a-given-value/v1-post-order-pruning",
+    "1337-the-k-weakest-rows-in-a-matrix/v1-binary-search-counts-sort",
+    "1351-count-negative-numbers-in-a-sorted-matrix/v1-staircase-walk",
+    "1376-time-needed-to-inform-all-employees/v1-bfs-down-the-management-tree",
+    "1381-design-a-stack-with-increment-operation/v1-lazy-increments",
+    "1396-design-underground-system/v1-two-hash-maps",
+    "1405-longest-happy-string/v1-greedy-by-remaining-count",
+    "1424-diagonal-traverse-ii/v1-buckets-by-i-j",
+    "1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/v1-window-with-max-min-deques",
+    "1462-course-schedule-iv/v1-transitive-closure",
+    "1470-shuffle-the-array/v1-interleave-halves",
+    "1475-final-prices-with-a-special-discount-in-a-shop/v1-next-smaller-or-equal-with-a-stack",
+    "1491-average-salary-excluding-the-minimum-and-maximum-salary/v1-single-pass",
+    "1498-number-of-subsequences-that-satisfy-the-given-sum-condition/v1-sort-two-pointers-powers-of-two",
+    "1514-path-with-maximum-probability/v1-dijkstra-with-a-max-heap",
+    "1523-count-odd-numbers-in-an-interval-range/v1-prefix-count-formula",
+    "1539-kth-missing-positive-number/v1-binary-search-on-missing-counts",
+    "1544-make-the-string-great/v1-stack-of-letters",
+    "1572-matrix-diagonal-sum/v1-one-pass-over-rows",
+    "1588-sum-of-all-odd-length-subarrays/v1-prefix-sums-over-every-odd-length",
+    "1588-sum-of-all-odd-length-subarrays/v2-contribution-counting",
+    "1609-even-odd-tree/v1-level-order-checks",
+    "1631-path-with-minimum-effort/v1-dijkstra-on-the-max-edge",
+    "1658-minimum-operations-to-reduce-x-to-zero/v1-longest-middle-window",
+    "1672-richest-customer-wealth/v1-row-sums",
+    "1700-number-of-students-unable-to-eat-lunch/v1-count-preferences",
+    "1710-maximum-units-on-a-truck/v1-greedy-by-units-per-box",
+    "1721-swapping-nodes-in-a-linked-list/v1-two-pointers-swap-values",
+    "1791-find-center-of-star-graph/v1-compare-two-edges",
+    "1838-frequency-of-the-most-frequent-element/v1-sort-sliding-window",
+    "1929-concatenation-of-array/v1-write-both-copies",
+    "1971-find-if-path-exists-in-graph/v1-union-find",
+    "2108-find-first-palindromic-string-in-the-array/v1-two-pointer-check-per-word",
+    "1029-two-city-scheduling/v1-sort-by-cost-difference",
+    "1094-car-pooling/v1-difference-array-sweep",
+    "1110-delete-nodes-and-return-forest/v1-post-order-with-a-delete-set",
+    "1155-number-of-dice-rolls-with-target-sum/v1-dp-over-dice-and-sums",
+    "1209-remove-all-adjacent-duplicates-in-string-ii/v1-stack-of-runs",
+    "1249-minimum-remove-to-make-valid-parentheses/v1-stack-of-open-indices",
+)
+
+val batches = projects.chunked(34)
+gradle.extra["batchCount"] = batches.size
+val batch = providers.gradleProperty("batch").orNull?.toInt()
+val included = when {
+    batch != null -> batches[batch - 1]
+    gradle.startParameter.taskNames.any { it.removePrefix(":") == "testAll" } -> emptyList()
+    else -> projects
+}
+included.forEach { dir -> includeBuild(dir) { name = dir.replace('/', '-') } }

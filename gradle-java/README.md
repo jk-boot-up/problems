@@ -38,7 +38,7 @@ approach project and every animation. The table at the end of this file lists th
 
 ```bash
 cd 0001-two-sum/v2-one-pass-hash-map && ./gradlew test   # one standalone project
-./gradlew testAll                                         # everything (composite build, run from gradle-java/)
+./gradlew testAll                                         # everything, in batches (run from gradle-java/)
 ```
 
 The Gradle toolchain asks for JDK 25; the foojay resolver plugin downloads it if it is not installed.

@@ -499,20 +499,71 @@ def generate_project(p):
 
 
 def generate_root(probs):
-    includes = "\n".join(f'includeBuild("{dir_name(p)}/{v["dir"]}") {{ name = "{dir_name(p)}-{v["dir"]}" }}' for p in probs for v in variants(p))
-    write(ROOT / "settings.gradle.kts", f"""// Composite build for convenience only: every solution folder is a standalone Gradle project.
-// Including them here lets `./gradlew testAll` (run from gradle-java/) test all of them in one go.
+    projects = "\n".join(f'    "{dir_name(p)}/{v["dir"]}",' for p in probs for v in variants(p))
+    write(ROOT / "settings.gradle.kts", """// Composite build for convenience only: every solution folder is a standalone Gradle project.
+// `./gradlew testAll` (run from gradle-java/) tests all of them in one go. One process cannot hold every project
+// (it runs out of native threads), so testAll starts one nested build per batch: `./gradlew testBatch -Pbatch=N`.
 rootProject.name = "leetcode-top-500"
 
-{includes}
+val projects = listOf(
+""" + projects + """
+)
+
+val batches = projects.chunked(34)
+gradle.extra["batchCount"] = batches.size
+val batch = providers.gradleProperty("batch").orNull?.toInt()
+val included = when {
+    batch != null -> batches[batch - 1]
+    gradle.startParameter.taskNames.any { it.removePrefix(":") == "testAll" } -> emptyList()
+    else -> projects
+}
+included.forEach { dir -> includeBuild(dir) { name = dir.replace('/', '-') } }
 """)
-    write(ROOT / "build.gradle.kts", """tasks.register("testAll") {
+    write(ROOT / "build.gradle.kts", """import javax.inject.Inject
+import org.gradle.process.ExecOperations
+
+abstract class TestAll @Inject constructor(private val execOps: ExecOperations) : DefaultTask() {
+    @get:Input abstract val batchCount: Property<Int>
+    @get:Input abstract val extraArgs: ListProperty<String>
+    @get:Internal abstract val rootDir: DirectoryProperty
+
+    @TaskAction
+    fun run() {
+        val dir = rootDir.get().asFile
+        val windows = System.getProperty("os.name").startsWith("Windows")
+        val wrapper = dir.resolve(if (windows) "gradlew.bat" else "gradlew").path
+        val failed = (1..batchCount.get()).filter { n ->
+            logger.lifecycle("=== batch $n of ${batchCount.get()}")
+            execOps.exec {
+                workingDir = dir
+                commandLine(listOf(wrapper, "testBatch", "-Pbatch=$n", "--continue", "--console=plain") + extraArgs.get())
+                isIgnoreExitValue = true
+            }.exitValue != 0
+        }
+        if (failed.isNotEmpty()) throw GradleException("Tests failed in batches $failed (rerun one: ./gradlew testBatch -Pbatch=N)")
+    }
+}
+
+tasks.register<TestAll>("testAll") {
     group = "verification"
-    description = "Runs the tests of every standalone solution project."
+    description = "Runs the tests of every standalone solution project, batch by batch."
+    batchCount = gradle.extra["batchCount"] as Int
+    extraArgs = if (gradle.startParameter.isRerunTasks) listOf("--rerun-tasks") else emptyList()
+    rootDir = layout.projectDirectory
+}
+
+tasks.register("testBatch") {
+    group = "verification"
+    description = "Runs the tests of one batch of projects: -Pbatch=N."
     dependsOn(gradle.includedBuilds.map { it.task(":test") })
 }
 """)
     write(ROOT / ".gitignore", GITIGNORE)
+    # A batch of included builds needs more than Gradle's default 512 MB heap.
+    write(ROOT / "gradle.properties", """org.gradle.jvmargs=-Xmx1g -XX:MaxMetaspaceSize=512m
+org.gradle.parallel=true
+org.gradle.workers.max=4
+""")
     shutil.copytree(TOOLS / "wrapper", ROOT, dirs_exist_ok=True)
     data = []
     for i, p in enumerate(probs, 1):
@@ -568,7 +619,7 @@ approach project and every animation. The table at the end of this file lists th
 
 ```bash
 cd 0001-two-sum/v2-one-pass-hash-map && ./gradlew test   # one standalone project
-./gradlew testAll                                         # everything (composite build, run from gradle-java/)
+./gradlew testAll                                         # everything, in batches (run from gradle-java/)
 ```
 
 The Gradle toolchain asks for JDK {JAVA}; the foojay resolver plugin downloads it if it is not installed.
