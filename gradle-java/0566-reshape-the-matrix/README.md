@@ -17,9 +17,10 @@ mat = [[1,2],[3,4]], r = 2, c = 4 → [[1,2],[3,4]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-row-major-index-mapping](v1-row-major-index-mapping/README.md) | Row-major index mapping | `O(m·n)` | `O(m·n)` | [▶ animation](v1-row-major-index-mapping/animation/index.html) |
+| [v1-put-everything-into-one-row](v1-put-everything-into-one-row/README.md) | Put everything into one row | `O(m · n)` | `O(m · n)` | [▶ animation](v1-put-everything-into-one-row/animation/index.html) |
+| [v2-row-major-index-mapping](v2-row-major-index-mapping/README.md) | Row-major index mapping | `O(m·n)` | `O(m·n)` | [▶ animation](v2-row-major-index-mapping/animation/index.html) |

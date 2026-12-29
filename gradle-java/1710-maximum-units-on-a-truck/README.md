@@ -17,9 +17,10 @@ boxTypes = [[5,10],[2,5],[4,7],[3,9]], truckSize = 10 → 91
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-by-units-per-box](v1-greedy-by-units-per-box/README.md) | Greedy by units per box | `O(n + U)` | `O(U)` | [▶ animation](v1-greedy-by-units-per-box/animation/index.html) |
+| [v1-sort-the-box-types](v1-sort-the-box-types/README.md) | Sort the box types | `O(n log n)` | `O(1)` | [▶ animation](v1-sort-the-box-types/animation/index.html) |
+| [v2-greedy-by-units-per-box](v2-greedy-by-units-per-box/README.md) | Greedy by units per box | `O(n + U)` | `O(U)` | [▶ animation](v2-greedy-by-units-per-box/animation/index.html) |

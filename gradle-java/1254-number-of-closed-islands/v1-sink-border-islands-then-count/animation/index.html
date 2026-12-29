@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-sink-border-islands-then-count/animation/index.html">v1 · Sink border islands, then count</a><a class="" href="../../v2-ask-each-island-once/animation/index.html">v2 · Ask each island once</a></nav>
   </nav>
 </header>
 <main>
@@ -281,7 +281,7 @@ public class NumberOfClosedIslands {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-sink-border-islands-then-count/animation/index.html">v1</a></td><td>Sink border islands, then count</td><td><code>O(mn)</code></td><td><code>O(mn)</code></td></tr><tr class=""><td><a href="../../v2-ask-each-island-once/animation/index.html">v2</a></td><td>Ask each island once</td><td><code>O(m · n)</code></td><td><code>O(m · n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Two flood fills.</strong> First sink (turn into water) every island reachable from a border land cell; those are not closed. Then every remaining island is closed: count them, sinking each as it is found. Work on a copy so the input is untouched.</p>
 <ul><li>Time: <strong>O(mn)</strong>.</li><li>Space: <strong>O(mn)</strong> — the copy and the fill stack.</li></ul></div>
   </section>

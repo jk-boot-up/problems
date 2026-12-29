@@ -18,9 +18,10 @@ cell twice and never enter an empty cell. Return the most gold you can collect.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-backtracking-from-every-cell](v1-backtracking-from-every-cell/README.md) | Backtracking from every cell | `O(k · 3ᵏ)` | `O(k)` | [▶ animation](v1-backtracking-from-every-cell/animation/index.html) |
+| [v2-remember-sets-of-visited-cells](v2-remember-sets-of-visited-cells/README.md) | Remember sets of visited cells | `O(k · 2ᵏ)` | `O(k · 2ᵏ)` | [▶ animation](v2-remember-sets-of-visited-cells/animation/index.html) |

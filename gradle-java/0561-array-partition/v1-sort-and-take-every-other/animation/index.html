@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-sort-and-take-every-other/animation/index.html">v1 · Sort and take every other</a><a class="" href="../../v2-count-the-values/animation/index.html">v2 · Count the values</a></nav>
   </nav>
 </header>
 <main>
@@ -251,7 +251,7 @@ public class ArrayPartition {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-sort-and-take-every-other/animation/index.html">v1</a></td><td>Sort and take every other</td><td><code>O(n log n)</code></td><td><code>O(log n)</code></td></tr><tr class=""><td><a href="../../v2-count-the-values/animation/index.html">v2</a></td><td>Count the values</td><td><code>O(n + R)</code></td><td><code>O(R)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Pair neighbours after sorting.</strong> The smallest element is a minimum anyway, so pair it with the next smallest to waste as little as possible; repeat. The answer is the sum of elements at even indices of the sorted array.</p>
 <ul><li>Time: <strong>O(n log n)</strong> — sorting.</li><li>Space: <strong>O(log n)</strong> — the sort's stack.</li></ul></div>
   </section>

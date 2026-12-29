@@ -19,9 +19,10 @@ nums = [9], target = 3 → 0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dp-over-the-target](v1-dp-over-the-target/README.md) | DP over the target | `O(target · n)` | `O(target)` | [▶ animation](v1-dp-over-the-target/animation/index.html) |
+| [v1-recursion-with-memory](v1-recursion-with-memory/README.md) | Recursion with memory | `O(target · n)` | `O(target)` | [▶ animation](v1-recursion-with-memory/animation/index.html) |
+| [v2-dp-over-the-target](v2-dp-over-the-target/README.md) | DP over the target | `O(target · n)` | `O(target)` | [▶ animation](v2-dp-over-the-target/animation/index.html) |

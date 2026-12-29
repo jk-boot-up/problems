@@ -24,9 +24,10 @@ Output: 1 → 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-chains](v1-two-chains/README.md) | Two chains | `O(n)` | `O(1)` | [▶ animation](v1-two-chains/animation/index.html) |
+| [v1-collect-the-values](v1-collect-the-values/README.md) | Collect the values | `O(n)` | `O(n)` | [▶ animation](v1-collect-the-values/animation/index.html) |
+| [v2-two-chains](v2-two-chains/README.md) | Two chains | `O(n)` | `O(1)` | [▶ animation](v2-two-chains/animation/index.html) |

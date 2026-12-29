@@ -17,9 +17,10 @@ Process operations: an integer records that score; `"+"` records the sum of the 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-score-stack](v1-score-stack/README.md) | Score stack | `O(n)` | `O(n)` | [▶ animation](v1-score-stack/animation/index.html) |
+| [v2-array-with-a-pointer](v2-array-with-a-pointer/README.md) | Array with a pointer | `O(n)` | `O(n)` | [▶ animation](v2-array-with-a-pointer/animation/index.html) |

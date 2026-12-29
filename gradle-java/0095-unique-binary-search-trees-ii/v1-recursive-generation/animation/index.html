@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-recursive-generation/animation/index.html">v1 · Recursive generation</a><a class="" href="../../v2-insert-the-largest-number/animation/index.html">v2 · Insert the largest number</a></nav>
   </nav>
 </header>
 <main>
@@ -261,7 +261,7 @@ public class UniqueBSTsII {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-recursive-generation/animation/index.html">v1</a></td><td>Recursive generation</td><td><code>O(n · Cₙ)</code></td><td><code>O(n · Cₙ)</code></td></tr><tr class=""><td><a href="../../v2-insert-the-largest-number/animation/index.html">v2</a></td><td>Insert the largest number</td><td><code>O(n · Cₙ)</code></td><td><code>O(n · Cₙ)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Divide by the root.</strong> <code>build(lo, hi)</code> returns all BSTs of <code>lo..hi</code>: for each root <code>r</code>, pair every tree of <code>build(lo, r-1)</code> with every tree of <code>build(r+1, hi)</code> (subtrees are shared between results, which is fine because they are never modified).</p>
 <ul><li>Time: <strong>O(n · Cₙ)</strong> — Cₙ (the n-th Catalan number) trees, each assembled with O(n) work.</li><li>Space: <strong>O(n · Cₙ)</strong> — the trees produced.</li></ul></div>
   </section>

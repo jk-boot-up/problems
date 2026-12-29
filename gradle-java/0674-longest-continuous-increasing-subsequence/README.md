@@ -16,9 +16,10 @@ Return the length of the longest strictly increasing **contiguous** subarray.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-running-length](v1-running-length/README.md) | Running length | `O(n)` | `O(1)` | [▶ animation](v1-running-length/animation/index.html) |
+| [v1-extend-from-every-start](v1-extend-from-every-start/README.md) | Extend from every start | `O(n²)` | `O(1)` | [▶ animation](v1-extend-from-every-start/animation/index.html) |
+| [v2-running-length](v2-running-length/README.md) | Running length | `O(n)` | `O(1)` | [▶ animation](v2-running-length/animation/index.html) |

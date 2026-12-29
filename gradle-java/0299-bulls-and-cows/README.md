@@ -18,9 +18,10 @@ secret = "1123", guess = "0111" → "1A1B"
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-one-pass-with-a-signed-tally](v1-one-pass-with-a-signed-tally/README.md) | One pass with a signed tally | `O(n)` | `O(1)` | [▶ animation](v1-one-pass-with-a-signed-tally/animation/index.html) |
+| [v1-bulls-first-then-cows](v1-bulls-first-then-cows/README.md) | Bulls first, then cows | `O(n²)` | `O(n)` | [▶ animation](v1-bulls-first-then-cows/animation/index.html) |
+| [v2-one-pass-with-a-signed-tally](v2-one-pass-with-a-signed-tally/README.md) | One pass with a signed tally | `O(n)` | `O(1)` | [▶ animation](v2-one-pass-with-a-signed-tally/animation/index.html) |

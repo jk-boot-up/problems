@@ -17,9 +17,10 @@ n = 2 → [0,1,3,2],   n = 1 → [0,1]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-formula-i-i-1](v1-formula-i-i-1/README.md) | Formula i ^ (i >> 1) | `O(2ⁿ)` | `O(1)` | [▶ animation](v1-formula-i-i-1/animation/index.html) |
+| [v1-mirror-the-list](v1-mirror-the-list/README.md) | Mirror the list | `O(2ⁿ)` | `O(1)` | [▶ animation](v1-mirror-the-list/animation/index.html) |
+| [v2-formula-i-i-1](v2-formula-i-i-1/README.md) | Formula i ^ (i >> 1) | `O(2ⁿ)` | `O(1)` | [▶ animation](v2-formula-i-i-1/animation/index.html) |

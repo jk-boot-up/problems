@@ -17,9 +17,10 @@ Return the sum of a square matrix's primary diagonal and secondary diagonal, cou
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-one-pass-over-rows](v1-one-pass-over-rows/README.md) | One pass over rows | `O(n)` | `O(1)` | [▶ animation](v1-one-pass-over-rows/animation/index.html) |
+| [v1-look-at-all-cells](v1-look-at-all-cells/README.md) | Look at all cells | `O(n²)` | `O(1)` | [▶ animation](v1-look-at-all-cells/animation/index.html) |
+| [v2-one-pass-over-rows](v2-one-pass-over-rows/README.md) | One pass over rows | `O(n)` | `O(1)` | [▶ animation](v2-one-pass-over-rows/animation/index.html) |

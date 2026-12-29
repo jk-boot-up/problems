@@ -20,9 +20,10 @@ num = "3456237490", target = 9191 → []
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-backtracking-with-the-last-operand](v1-backtracking-with-the-last-operand/README.md) | Backtracking with the last operand | `O(4ⁿ · n)` | `O(n)` | [▶ animation](v1-backtracking-with-the-last-operand/animation/index.html) |
+| [v1-build-and-evaluate-all-expressions](v1-build-and-evaluate-all-expressions/README.md) | Build and evaluate all expressions | `O(4ⁿ · n)` | `O(n)` | [▶ animation](v1-build-and-evaluate-all-expressions/animation/index.html) |
+| [v2-backtracking-with-the-last-operand](v2-backtracking-with-the-last-operand/README.md) | Backtracking with the last operand | `O(4ⁿ · n)` | `O(n)` | [▶ animation](v2-backtracking-with-the-last-operand/animation/index.html) |

@@ -19,9 +19,10 @@ n = 1,  primes = [2,3,5]     → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-one-pointer-per-prime](v1-one-pointer-per-prime/README.md) | One pointer per prime | `O(n · k)` | `O(n + k)` | [▶ animation](v1-one-pointer-per-prime/animation/index.html) |
+| [v1-heap-of-candidates](v1-heap-of-candidates/README.md) | Heap of candidates | `O(n · k · log(n · k))` | `O(n · k)` | [▶ animation](v1-heap-of-candidates/animation/index.html) |
+| [v2-one-pointer-per-prime](v2-one-pointer-per-prime/README.md) | One pointer per prime | `O(n · k)` | `O(n + k)` | [▶ animation](v2-one-pointer-per-prime/animation/index.html) |

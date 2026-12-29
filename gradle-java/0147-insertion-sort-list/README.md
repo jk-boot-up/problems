@@ -16,9 +16,10 @@ Sort a linked list using insertion sort and return its head.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-splice-into-a-sorted-list](v1-splice-into-a-sorted-list/README.md) | Splice into a sorted list | `O(n²)` | `O(1)` | [▶ animation](v1-splice-into-a-sorted-list/animation/index.html) |
+| [v1-sort-the-values-in-an-array](v1-sort-the-values-in-an-array/README.md) | Sort the values in an array | `O(n²)` | `O(n)` | [▶ animation](v1-sort-the-values-in-an-array/animation/index.html) |
+| [v2-splice-into-a-sorted-list](v2-splice-into-a-sorted-list/README.md) | Splice into a sorted list | `O(n²)` | `O(1)` | [▶ animation](v2-splice-into-a-sorted-list/animation/index.html) |

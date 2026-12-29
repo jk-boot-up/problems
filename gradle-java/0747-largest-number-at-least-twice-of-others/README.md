@@ -16,9 +16,10 @@ The largest value in `nums` is unique. Return its index if it is at least twice 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-track-the-top-two](v1-track-the-top-two/README.md) | Track the top two | `O(n)` | `O(1)` | [▶ animation](v1-track-the-top-two/animation/index.html) |
+| [v1-test-each-number](v1-test-each-number/README.md) | Test each number | `O(n²)` | `O(1)` | [▶ animation](v1-test-each-number/animation/index.html) |
+| [v2-track-the-top-two](v2-track-the-top-two/README.md) | Track the top two | `O(n)` | `O(1)` | [▶ animation](v2-track-the-top-two/animation/index.html) |

@@ -16,9 +16,10 @@ A sorted array that may contain **duplicates** was rotated. Return its minimum v
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-with-duplicate-shrinking](v1-binary-search-with-duplicate-shrinking/README.md) | Binary search with duplicate shrinking | `O(n)` | `O(1)` | [▶ animation](v1-binary-search-with-duplicate-shrinking/animation/index.html) |
+| [v1-search-the-drop](v1-search-the-drop/README.md) | Search the drop | `O(n)` | `O(1)` | [▶ animation](v1-search-the-drop/animation/index.html) |
+| [v2-binary-search-with-duplicate-shrinking](v2-binary-search-with-duplicate-shrinking/README.md) | Binary search with duplicate shrinking | `O(n)` | `O(1)` | [▶ animation](v2-binary-search-with-duplicate-shrinking/animation/index.html) |

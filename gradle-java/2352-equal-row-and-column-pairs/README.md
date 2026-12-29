@@ -17,9 +17,10 @@ Given an `n × n` grid, return the number of pairs `(r, c)` such that row `r` an
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-rows-look-up-columns](v1-hash-rows-look-up-columns/README.md) | Hash rows, look up columns | `O(n²)` | `O(n²)` | [▶ animation](v1-hash-rows-look-up-columns/animation/index.html) |
+| [v1-compare-each-row-with-each-column](v1-compare-each-row-with-each-column/README.md) | Compare each row with each column | `O(n³)` | `O(1)` | [▶ animation](v1-compare-each-row-with-each-column/animation/index.html) |
+| [v2-hash-rows-look-up-columns](v2-hash-rows-look-up-columns/README.md) | Hash rows, look up columns | `O(n²)` | `O(n²)` | [▶ animation](v2-hash-rows-look-up-columns/animation/index.html) |

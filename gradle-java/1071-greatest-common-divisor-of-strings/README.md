@@ -16,9 +16,10 @@
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-concatenation-check-gcd](v1-concatenation-check-gcd/README.md) | Concatenation check + gcd | `O(m + n)` | `O(m + n)` | [▶ animation](v1-concatenation-check-gcd/animation/index.html) |
+| [v1-try-all-beginnings](v1-try-all-beginnings/README.md) | Try all beginnings | `O(min(m, n) · (m + n))` | `O(m + n)` | [▶ animation](v1-try-all-beginnings/animation/index.html) |
+| [v2-concatenation-check-gcd](v2-concatenation-check-gcd/README.md) | Concatenation check + gcd | `O(m + n)` | `O(m + n)` | [▶ animation](v2-concatenation-check-gcd/animation/index.html) |

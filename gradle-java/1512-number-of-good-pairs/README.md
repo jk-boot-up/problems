@@ -16,9 +16,10 @@ A pair `(i, j)` is good if `nums[i] == nums[j]` and `i < j`. Return the number o
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-running-counts](v1-running-counts/README.md) | Running counts | `O(n)` | `O(1)` | [▶ animation](v1-running-counts/animation/index.html) |
+| [v1-compare-all-pairs](v1-compare-all-pairs/README.md) | Compare all pairs | `O(n²)` | `O(1)` | [▶ animation](v1-compare-all-pairs/animation/index.html) |
+| [v2-running-counts](v2-running-counts/README.md) | Running counts | `O(n)` | `O(1)` | [▶ animation](v2-running-counts/animation/index.html) |

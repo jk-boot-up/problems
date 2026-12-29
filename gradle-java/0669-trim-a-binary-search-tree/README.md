@@ -17,9 +17,10 @@ root = [3,0,4,null,2,null,null,1], low = 1, high = 3 → [3,2,null,1]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-recursive-trimming](v1-recursive-trimming/README.md) | Recursive trimming | `O(n)` | `O(h)` | [▶ animation](v1-recursive-trimming/animation/index.html) |
+| [v2-two-walks-without-recursion](v2-two-walks-without-recursion/README.md) | Two walks without recursion | `O(h)` | `O(1)` | [▶ animation](v2-two-walks-without-recursion/animation/index.html) |

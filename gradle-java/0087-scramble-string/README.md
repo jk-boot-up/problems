@@ -17,9 +17,10 @@ A string is scrambled by splitting it into two non-empty parts, optionally swapp
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-memoized-recursion-with-pruning](v1-memoized-recursion-with-pruning/README.md) | Memoized recursion with pruning | `O(n⁴)` | `O(n³)` | [▶ animation](v1-memoized-recursion-with-pruning/animation/index.html) |
+| [v2-table-by-length](v2-table-by-length/README.md) | Table by length | `O(n⁴)` | `O(n³)` | [▶ animation](v2-table-by-length/animation/index.html) |

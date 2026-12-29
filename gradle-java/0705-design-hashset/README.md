@@ -17,9 +17,11 @@ add(1); add(2); contains(1) → true; contains(3) → false; add(2); contains(2)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-separate-chaining-with-resizing](v1-separate-chaining-with-resizing/README.md) | Separate chaining with resizing | `O(1)` | `O(n)` | [▶ animation](v1-separate-chaining-with-resizing/animation/index.html) |
+| [v1-unsorted-list](v1-unsorted-list/README.md) | Unsorted list | `O(n)` | `O(n)` | [▶ animation](v1-unsorted-list/animation/index.html) |
+| [v2-separate-chaining-with-resizing](v2-separate-chaining-with-resizing/README.md) | Separate chaining with resizing | `O(1)` | `O(n)` | [▶ animation](v2-separate-chaining-with-resizing/animation/index.html) |
+| [v3-one-bit-per-possible-key](v3-one-bit-per-possible-key/README.md) | One bit per possible key | `O(1)` | `O(R)` | [▶ animation](v3-one-bit-per-possible-key/animation/index.html) |

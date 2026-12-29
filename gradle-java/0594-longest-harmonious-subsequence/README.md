@@ -17,9 +17,11 @@ subsequence of `nums`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-count-pairs-of-adjacent-values](v1-count-pairs-of-adjacent-values/README.md) | Count pairs of adjacent values | `O(n)` | `O(n)` | [▶ animation](v1-count-pairs-of-adjacent-values/animation/index.html) |
+| [v1-try-each-number-as-the-smaller-one](v1-try-each-number-as-the-smaller-one/README.md) | Try each number as the smaller one | `O(n²)` | `O(1)` | [▶ animation](v1-try-each-number-as-the-smaller-one/animation/index.html) |
+| [v2-sort-and-slide-a-window](v2-sort-and-slide-a-window/README.md) | Sort and slide a window | `O(n log n)` | `O(1)` | [▶ animation](v2-sort-and-slide-a-window/animation/index.html) |
+| [v3-count-pairs-of-adjacent-values](v3-count-pairs-of-adjacent-values/README.md) | Count pairs of adjacent values | `O(n)` | `O(n)` | [▶ animation](v3-count-pairs-of-adjacent-values/animation/index.html) |

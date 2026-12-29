@@ -18,9 +18,10 @@ nums = [2,3,3,4,6,7], target = 12 → 61
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-two-pointers-powers-of-two](v1-sort-two-pointers-powers-of-two/README.md) | Sort, two pointers, powers of two | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-two-pointers-powers-of-two/animation/index.html) |
+| [v1-fixed-smallest-number](v1-fixed-smallest-number/README.md) | Fixed smallest number | `O(n²)` | `O(1)` | [▶ animation](v1-fixed-smallest-number/animation/index.html) |
+| [v2-sort-two-pointers-powers-of-two](v2-sort-two-pointers-powers-of-two/README.md) | Sort, two pointers, powers of two | `O(n log n)` | `O(n)` | [▶ animation](v2-sort-two-pointers-powers-of-two/animation/index.html) |

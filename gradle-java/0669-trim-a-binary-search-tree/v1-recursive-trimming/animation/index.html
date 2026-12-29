@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-recursive-trimming/animation/index.html">v1 · Recursive trimming</a><a class="" href="../../v2-two-walks-without-recursion/animation/index.html">v2 · Two walks without recursion</a></nav>
   </nav>
 </header>
 <main>
@@ -253,7 +253,7 @@ public class TrimBST {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-recursive-trimming/animation/index.html">v1</a></td><td>Recursive trimming</td><td><code>O(n)</code></td><td><code>O(h)</code></td></tr><tr class=""><td><a href="../../v2-two-walks-without-recursion/animation/index.html">v2</a></td><td>Two walks without recursion</td><td><code>O(h)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Recursion.</strong> If <code>node.val &lt; low</code>, its whole left subtree is too small: return <code>trim(node.right)</code>. If <code>node.val &gt; high</code>, return <code>trim(node.left)</code>. Otherwise trim both children and keep the node.</p>
 <ul><li>Time: <strong>O(n)</strong> — each node once.</li><li>Space: <strong>O(h)</strong> — the recursion stack.</li></ul></div>
   </section>

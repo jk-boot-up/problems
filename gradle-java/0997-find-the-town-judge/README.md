@@ -19,9 +19,10 @@ n = 3, trust = [[1,3],[2,3],[3,1]] → -1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-trust-score](v1-trust-score/README.md) | Trust score | `O(n + t)` | `O(n)` | [▶ animation](v1-trust-score/animation/index.html) |
+| [v1-matrix-of-trust](v1-matrix-of-trust/README.md) | Matrix of trust | `O(n² + t)` | `O(n²)` | [▶ animation](v1-matrix-of-trust/animation/index.html) |
+| [v2-trust-score](v2-trust-score/README.md) | Trust score | `O(n + t)` | `O(n)` | [▶ animation](v2-trust-score/animation/index.html) |

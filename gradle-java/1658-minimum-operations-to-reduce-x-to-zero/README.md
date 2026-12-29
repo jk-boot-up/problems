@@ -19,9 +19,10 @@ nums = [3,2,20,1,1,3], x = 10 → 5
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-longest-middle-window](v1-longest-middle-window/README.md) | Longest middle window | `O(n)` | `O(1)` | [▶ animation](v1-longest-middle-window/animation/index.html) |
+| [v1-look-up-the-matching-start](v1-look-up-the-matching-start/README.md) | Look up the matching start | `O(n)` | `O(n)` | [▶ animation](v1-look-up-the-matching-start/animation/index.html) |
+| [v2-longest-middle-window](v2-longest-middle-window/README.md) | Longest middle window | `O(n)` | `O(1)` | [▶ animation](v2-longest-middle-window/animation/index.html) |

@@ -17,9 +17,10 @@
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-row-sums](v1-row-sums/README.md) | Row sums | `O(mn)` | `O(1)` | [▶ animation](v1-row-sums/animation/index.html) |
+| [v1-store-all-totals](v1-store-all-totals/README.md) | Store all totals | `O(m · n)` | `O(m)` | [▶ animation](v1-store-all-totals/animation/index.html) |
+| [v2-row-sums](v2-row-sums/README.md) | Row sums | `O(mn)` | `O(1)` | [▶ animation](v2-row-sums/animation/index.html) |

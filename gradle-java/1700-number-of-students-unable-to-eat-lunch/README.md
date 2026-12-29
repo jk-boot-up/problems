@@ -19,9 +19,10 @@ students = [1,1,1,0,0,1], sandwiches = [1,0,0,0,1,1] → 3
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-count-preferences](v1-count-preferences/README.md) | Count preferences | `O(n)` | `O(1)` | [▶ animation](v1-count-preferences/animation/index.html) |
+| [v1-simulate-the-queue](v1-simulate-the-queue/README.md) | Simulate the queue | `O(n²)` | `O(n)` | [▶ animation](v1-simulate-the-queue/animation/index.html) |
+| [v2-count-preferences](v2-count-preferences/README.md) | Count preferences | `O(n)` | `O(1)` | [▶ animation](v2-count-preferences/animation/index.html) |

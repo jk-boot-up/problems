@@ -18,9 +18,10 @@ contiguous subarrays of `nums`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-run-length-dp](v1-run-length-dp/README.md) | Run length DP | `O(n)` | `O(1)` | [▶ animation](v1-run-length-dp/animation/index.html) |
+| [v1-extend-from-every-start](v1-extend-from-every-start/README.md) | Extend from every start | `O(n²)` | `O(1)` | [▶ animation](v1-extend-from-every-start/animation/index.html) |
+| [v2-run-length-dp](v2-run-length-dp/README.md) | Run length DP | `O(n)` | `O(1)` | [▶ animation](v2-run-length-dp/animation/index.html) |

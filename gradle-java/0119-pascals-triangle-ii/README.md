@@ -18,9 +18,11 @@ Return row `rowIndex` (0-based) of Pascal's triangle.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-one-row-updated-right-to-left](v1-one-row-updated-right-to-left/README.md) | One row, updated right to left | `O(k²)` | `O(k)` | [▶ animation](v1-one-row-updated-right-to-left/animation/index.html) |
+| [v1-build-the-whole-triangle](v1-build-the-whole-triangle/README.md) | Build the whole triangle | `O(k²)` | `O(k²)` | [▶ animation](v1-build-the-whole-triangle/animation/index.html) |
+| [v2-one-row-updated-right-to-left](v2-one-row-updated-right-to-left/README.md) | One row, updated right to left | `O(k²)` | `O(k)` | [▶ animation](v2-one-row-updated-right-to-left/animation/index.html) |
+| [v3-direct-formula](v3-direct-formula/README.md) | Direct formula | `O(k)` | `O(k)` | [▶ animation](v3-direct-formula/animation/index.html) |

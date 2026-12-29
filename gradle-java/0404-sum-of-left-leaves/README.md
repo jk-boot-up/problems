@@ -17,9 +17,10 @@ Return the sum of all **left leaves**: leaves that are the left child of their p
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-dfs-with-an-is-left-flag](v1-dfs-with-an-is-left-flag/README.md) | DFS with an is-left flag | `O(n)` | `O(h)` | [▶ animation](v1-dfs-with-an-is-left-flag/animation/index.html) |
+| [v2-stack-of-nodes](v2-stack-of-nodes/README.md) | Stack of nodes | `O(n)` | `O(h)` | [▶ animation](v2-stack-of-nodes/animation/index.html) |

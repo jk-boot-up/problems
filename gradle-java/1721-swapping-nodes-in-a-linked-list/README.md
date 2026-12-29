@@ -17,9 +17,10 @@ head = [7,9,6,6,7,8,3,0,9,5], k = 5 → [7,9,6,6,8,7,3,0,9,5]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-pointers-swap-values](v1-two-pointers-swap-values/README.md) | Two pointers, swap values | `O(n)` | `O(1)` | [▶ animation](v1-two-pointers-swap-values/animation/index.html) |
+| [v1-nodes-in-an-array](v1-nodes-in-an-array/README.md) | Nodes in an array | `O(n)` | `O(n)` | [▶ animation](v1-nodes-in-an-array/animation/index.html) |
+| [v2-two-pointers-swap-values](v2-two-pointers-swap-values/README.md) | Two pointers, swap values | `O(n)` | `O(1)` | [▶ animation](v2-two-pointers-swap-values/animation/index.html) |

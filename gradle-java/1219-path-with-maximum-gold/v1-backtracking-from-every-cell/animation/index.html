@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-backtracking-from-every-cell/animation/index.html">v1 · Backtracking from every cell</a><a class="" href="../../v2-remember-sets-of-visited-cells/animation/index.html">v2 · Remember sets of visited cells</a></nav>
   </nav>
 </header>
 <main>
@@ -261,7 +261,7 @@ public class PathWithMaximumGold {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-backtracking-from-every-cell/animation/index.html">v1</a></td><td>Backtracking from every cell</td><td><code>O(k · 3ᵏ)</code></td><td><code>O(k)</code></td></tr><tr class=""><td><a href="../../v2-remember-sets-of-visited-cells/animation/index.html">v2</a></td><td>Remember sets of visited cells</td><td><code>O(k · 2ᵏ)</code></td><td><code>O(k · 2ᵏ)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>DFS with undo.</strong> From a cell, take its gold, set it to 0 so the path cannot reuse it, try the four neighbours, then restore it. Run this from every gold cell and keep the best total.</p>
 <ul><li>Time: <strong>O(k · 3ᵏ)</strong> — <code>k &lt;= 25</code> gold cells; after the first move each step has at most 3 new directions.</li><li>Space: <strong>O(k)</strong> — recursion depth.</li></ul></div>
   </section>

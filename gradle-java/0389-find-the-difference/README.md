@@ -16,9 +16,11 @@ s = "abcd", t = "abcde" → 'e',   s = "", t = "y" → 'y'
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-xor-of-characters](v1-xor-of-characters/README.md) | XOR of characters | `O(n)` | `O(1)` | [▶ animation](v1-xor-of-characters/animation/index.html) |
+| [v1-sort-both-texts](v1-sort-both-texts/README.md) | Sort both texts | `O(n log n)` | `O(n)` | [▶ animation](v1-sort-both-texts/animation/index.html) |
+| [v2-count-the-letters](v2-count-the-letters/README.md) | Count the letters | `O(n)` | `O(1)` | [▶ animation](v2-count-the-letters/animation/index.html) |
+| [v3-xor-of-characters](v3-xor-of-characters/README.md) | XOR of characters | `O(n)` | `O(1)` | [▶ animation](v3-xor-of-characters/animation/index.html) |

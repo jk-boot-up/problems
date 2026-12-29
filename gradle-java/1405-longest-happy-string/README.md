@@ -18,9 +18,10 @@ a = 7, b = 1, c = 0 → "aabaa"     (length 5)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-greedy-by-remaining-count](v1-greedy-by-remaining-count/README.md) | Greedy by remaining count | `O(a + b + c)` | `O(1)` | [▶ animation](v1-greedy-by-remaining-count/animation/index.html) |
+| [v1-heap-of-letters](v1-heap-of-letters/README.md) | Heap of letters | `O(a + b + c)` | `O(1)` | [▶ animation](v1-heap-of-letters/animation/index.html) |
+| [v2-greedy-by-remaining-count](v2-greedy-by-remaining-count/README.md) | Greedy by remaining count | `O(a + b + c)` | `O(1)` | [▶ animation](v2-greedy-by-remaining-count/animation/index.html) |

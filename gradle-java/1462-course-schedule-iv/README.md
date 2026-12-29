@@ -18,9 +18,10 @@ numCourses = 3, prerequisites = [[1,2],[1,0],[2,0]], queries = [[1,0],[1,2]] →
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-transitive-closure](v1-transitive-closure/README.md) | Transitive closure | `O(n³ + q)` | `O(n²)` | [▶ animation](v1-transitive-closure/animation/index.html) |
+| [v1-search-for-each-question](v1-search-for-each-question/README.md) | Search for each question | `O(q · (n + E))` | `O(n + E)` | [▶ animation](v1-search-for-each-question/animation/index.html) |
+| [v2-transitive-closure](v2-transitive-closure/README.md) | Transitive closure | `O(n³ + q)` | `O(n²)` | [▶ animation](v2-transitive-closure/animation/index.html) |

@@ -21,9 +21,10 @@ increment(5,100); increment(2,100); pop() → 103; pop() → 202; pop() → 201;
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-lazy-increments](v1-lazy-increments/README.md) | Lazy increments | `O(1)` | `O(maxSize)` | [▶ animation](v1-lazy-increments/animation/index.html) |
+| [v1-change-the-values-directly](v1-change-the-values-directly/README.md) | Change the values directly | `O(k)` | `O(maxSize)` | [▶ animation](v1-change-the-values-directly/animation/index.html) |
+| [v2-lazy-increments](v2-lazy-increments/README.md) | Lazy increments | `O(1)` | `O(maxSize)` | [▶ animation](v2-lazy-increments/animation/index.html) |

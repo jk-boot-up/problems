@@ -16,9 +16,10 @@ Repeatedly halve `num` if it is even, or subtract 1 if it is odd, until it is 0.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-simulation](v1-simulation/README.md) | Simulation | `O(log n)` | `O(1)` | [▶ animation](v1-simulation/animation/index.html) |
+| [v2-read-the-bits](v2-read-the-bits/README.md) | Read the bits | `O(1)` | `O(1)` | [▶ animation](v2-read-the-bits/animation/index.html) |

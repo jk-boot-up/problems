@@ -1,0 +1,59 @@
+# 419. Battleships in a Board — v1: Sink each ship
+
+**Difficulty:** Medium &nbsp;|&nbsp; **Topic:** Matrix &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/battleships-in-a-board/)
+
+## Problem
+
+A board of `'X'` (ship) and `'.'` (water) holds straight horizontal or vertical ships, never touching each other. Count the ships in one
+pass, using O(1) extra memory and without modifying the board.
+
+**Example**
+```
+X . . X
+. . . X    → 2
+. . . X
+```
+
+**Constraints**
+* `1 <= m, n <= 200`
+
+## Approach: Sink each ship
+
+> Find a ship, count it and mark all of its cells.
+
+**Flood fill.** This also works for ships of any shape. Here, it needs more than necessary: a copy of the marks and a visit of every ship cell from its neighbours.
+
+* Time: **O(m · n)** — each cell is marked at most once.
+* Space: **O(m · n)** — the marks.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0419/v1/BattleshipsInBoard.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0419/v1/BattleshipsInBoardTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-count-ship-heads](../v2-count-ship-heads/README.md): Count ship heads (`O(mn)` time, `O(1)` space)

@@ -18,9 +18,10 @@ through the root.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-returning-arm-lengths](v1-dfs-returning-arm-lengths/README.md) | DFS returning arm lengths | `O(n)` | `O(h)` | [▶ animation](v1-dfs-returning-arm-lengths/animation/index.html) |
+| [v1-measure-at-every-node](v1-measure-at-every-node/README.md) | Measure at every node | `O(n²)` | `O(h)` | [▶ animation](v1-measure-at-every-node/animation/index.html) |
+| [v2-dfs-returning-arm-lengths](v2-dfs-returning-arm-lengths/README.md) | DFS returning arm lengths | `O(n)` | `O(h)` | [▶ animation](v2-dfs-returning-arm-lengths/animation/index.html) |

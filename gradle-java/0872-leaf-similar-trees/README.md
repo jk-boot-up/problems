@@ -18,9 +18,10 @@ are leaf-similar.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-collect-leaf-sequences](v1-collect-leaf-sequences/README.md) | Collect leaf sequences | `O(n + m)` | `O(n + m)` | [▶ animation](v1-collect-leaf-sequences/animation/index.html) |
+| [v2-compare-leaf-by-leaf](v2-compare-leaf-by-leaf/README.md) | Compare leaf by leaf | `O(n + m)` | `O(h)` | [▶ animation](v2-compare-leaf-by-leaf/animation/index.html) |

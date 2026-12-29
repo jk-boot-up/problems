@@ -16,9 +16,10 @@ Group `2n` integers into `n` pairs to maximize the sum of `min(a, b)` over all p
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-sort-and-take-every-other](v1-sort-and-take-every-other/README.md) | Sort and take every other | `O(n log n)` | `O(log n)` | [▶ animation](v1-sort-and-take-every-other/animation/index.html) |
+| [v2-count-the-values](v2-count-the-values/README.md) | Count the values | `O(n + R)` | `O(R)` | [▶ animation](v2-count-the-values/animation/index.html) |

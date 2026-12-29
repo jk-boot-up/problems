@@ -18,9 +18,10 @@ n = 5, connections = [[1,0],[1,2],[3,2],[3,4]]       → 2
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-from-city-0-counting-outward-roads](v1-dfs-from-city-0-counting-outward-roads/README.md) | DFS from city 0 counting outward roads | `O(n)` | `O(n)` | [▶ animation](v1-dfs-from-city-0-counting-outward-roads/animation/index.html) |
+| [v1-repeated-passes-over-the-roads](v1-repeated-passes-over-the-roads/README.md) | Repeated passes over the roads | `O(n²)` | `O(n)` | [▶ animation](v1-repeated-passes-over-the-roads/animation/index.html) |
+| [v2-dfs-from-city-0-counting-outward-roads](v2-dfs-from-city-0-counting-outward-roads/README.md) | DFS from city 0 counting outward roads | `O(n)` | `O(n)` | [▶ animation](v2-dfs-from-city-0-counting-outward-roads/animation/index.html) |

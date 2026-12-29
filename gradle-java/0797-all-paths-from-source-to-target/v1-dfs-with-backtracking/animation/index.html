@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-dfs-with-backtracking/animation/index.html">v1 · DFS with backtracking</a><a class="" href="../../v2-queue-of-paths/animation/index.html">v2 · Queue of paths</a></nav>
   </nav>
 </header>
 <main>
@@ -263,7 +263,7 @@ public class AllPathsSourceTarget {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-dfs-with-backtracking/animation/index.html">v1</a></td><td>DFS with backtracking</td><td><code>O(2ⁿ · n)</code></td><td><code>O(n)</code></td></tr><tr class=""><td><a href="../../v2-queue-of-paths/animation/index.html">v2</a></td><td>Queue of paths</td><td><code>O(2ⁿ · n)</code></td><td><code>O(2ⁿ · n)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Backtracking.</strong> Extend the path with each next node; at <code>n - 1</code>, record a copy. No visited set is needed because the graph has no cycles.</p>
 <ul><li>Time: <strong>O(2ⁿ · n)</strong> — up to 2ⁿ⁻² paths, each copied in O(n).</li><li>Space: <strong>O(n)</strong> — the path and recursion.</li></ul></div>
   </section>

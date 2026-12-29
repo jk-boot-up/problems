@@ -17,9 +17,10 @@ n = 1 → [0]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-symmetric-pairs](v1-symmetric-pairs/README.md) | Symmetric pairs | `O(n)` | `O(1)` | [▶ animation](v1-symmetric-pairs/animation/index.html) |
+| [v2-balance-with-the-last-number](v2-balance-with-the-last-number/README.md) | Balance with the last number | `O(n)` | `O(1)` | [▶ animation](v2-balance-with-the-last-number/animation/index.html) |

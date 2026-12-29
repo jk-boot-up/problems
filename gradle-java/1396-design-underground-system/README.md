@@ -23,9 +23,10 @@ getAverageTime("Leyton","Waterloo") → 11.0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-hash-maps](v1-two-hash-maps/README.md) | Two hash maps | `O(L)` | `O(P + S²)` | [▶ animation](v1-two-hash-maps/animation/index.html) |
+| [v1-list-of-all-trips](v1-list-of-all-trips/README.md) | List of all trips | `O(P)` | `O(P)` | [▶ animation](v1-list-of-all-trips/animation/index.html) |
+| [v2-two-hash-maps](v2-two-hash-maps/README.md) | Two hash maps | `O(L)` | `O(P + S²)` | [▶ animation](v2-two-hash-maps/animation/index.html) |

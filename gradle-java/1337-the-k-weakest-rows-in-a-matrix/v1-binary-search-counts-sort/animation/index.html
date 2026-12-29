@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-binary-search-counts-sort/animation/index.html">v1 · Binary search counts + sort</a><a class="" href="../../v2-column-by-column/animation/index.html">v2 · Column by column</a></nav>
   </nav>
 </header>
 <main>
@@ -267,7 +267,7 @@ public class KWeakestRows {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-binary-search-counts-sort/animation/index.html">v1</a></td><td>Binary search counts + sort</td><td><code>O(m log n + m log m)</code></td><td><code>O(m)</code></td></tr><tr class=""><td><a href="../../v2-column-by-column/animation/index.html">v2</a></td><td>Column by column</td><td><code>O(m · n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Count, then order.</strong> Binary search each row for the first <code>0</code>; its index is the soldier count. Encode each row as <code>count * m + index</code> so a plain integer sort orders by count, then by index, and take the first <code>k</code>.</p>
 <ul><li>Time: <strong>O(m log n + m log m)</strong>.</li><li>Space: <strong>O(m)</strong>.</li></ul></div>
   </section>

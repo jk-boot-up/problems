@@ -21,9 +21,10 @@ or the same number and `i < j`. Return the indices of the `k` weakest rows, weak
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-binary-search-counts-sort](v1-binary-search-counts-sort/README.md) | Binary search counts + sort | `O(m log n + m log m)` | `O(m)` | [▶ animation](v1-binary-search-counts-sort/animation/index.html) |
+| [v2-column-by-column](v2-column-by-column/README.md) | Column by column | `O(m · n)` | `O(1)` | [▶ animation](v2-column-by-column/animation/index.html) |

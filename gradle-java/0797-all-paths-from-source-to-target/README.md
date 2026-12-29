@@ -17,9 +17,10 @@ Given a **DAG** of `n` nodes where `graph[i]` lists the nodes reachable from `i`
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-dfs-with-backtracking](v1-dfs-with-backtracking/README.md) | DFS with backtracking | `O(2ⁿ · n)` | `O(n)` | [▶ animation](v1-dfs-with-backtracking/animation/index.html) |
+| [v2-queue-of-paths](v2-queue-of-paths/README.md) | Queue of paths | `O(2ⁿ · n)` | `O(2ⁿ · n)` | [▶ animation](v2-queue-of-paths/animation/index.html) |

@@ -16,9 +16,10 @@ jewels = "aA", stones = "aAAbbbb" → 3,   jewels = "z", stones = "ZZ" → 0
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-lookup-table](v1-lookup-table/README.md) | Lookup table | `O(j + s)` | `O(1)` | [▶ animation](v1-lookup-table/animation/index.html) |
+| [v1-search-each-stone-among-the-jewels](v1-search-each-stone-among-the-jewels/README.md) | Search each stone among the jewels | `O(j · s)` | `O(1)` | [▶ animation](v1-search-each-stone-among-the-jewels/animation/index.html) |
+| [v2-lookup-table](v2-lookup-table/README.md) | Lookup table | `O(j + s)` | `O(1)` | [▶ animation](v2-lookup-table/animation/index.html) |

@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-collect-leaf-sequences/animation/index.html">v1 · Collect leaf sequences</a><a class="" href="../../v2-compare-leaf-by-leaf/animation/index.html">v2 · Compare leaf by leaf</a></nav>
   </nav>
 </header>
 <main>
@@ -258,7 +258,7 @@ public class LeafSimilarTrees {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-collect-leaf-sequences/animation/index.html">v1</a></td><td>Collect leaf sequences</td><td><code>O(n + m)</code></td><td><code>O(n + m)</code></td></tr><tr class=""><td><a href="../../v2-compare-leaf-by-leaf/animation/index.html">v2</a></td><td>Compare leaf by leaf</td><td><code>O(n + m)</code></td><td><code>O(h)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>DFS to the leaves.</strong> A left-first DFS lists leaves in left-to-right order; compare the two lists.</p>
 <ul><li>Time: <strong>O(n + m)</strong> — both trees once.</li><li>Space: <strong>O(n + m)</strong> — the leaf lists and recursion.</li></ul></div>
   </section>

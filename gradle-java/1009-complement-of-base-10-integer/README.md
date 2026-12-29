@@ -16,9 +16,10 @@ The complement flips every bit of a number's binary representation (without lead
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-all-ones-mask](v1-all-ones-mask/README.md) | All-ones mask | `O(log n)` | `O(1)` | [▶ animation](v1-all-ones-mask/animation/index.html) |
+| [v1-turn-each-bit-around](v1-turn-each-bit-around/README.md) | Turn each bit around | `O(log n)` | `O(1)` | [▶ animation](v1-turn-each-bit-around/animation/index.html) |
+| [v2-all-ones-mask](v2-all-ones-mask/README.md) | All-ones mask | `O(log n)` | `O(1)` | [▶ animation](v2-all-ones-mask/animation/index.html) |

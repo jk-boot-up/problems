@@ -16,9 +16,10 @@ Using each character of `text` at most once, how many times can you form the wor
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-letter-counts](v1-letter-counts/README.md) | Letter counts | `O(n)` | `O(1)` | [▶ animation](v1-letter-counts/animation/index.html) |
+| [v1-take-out-one-word-after-the-other](v1-take-out-one-word-after-the-other/README.md) | Take out one word after the other | `O(n²)` | `O(n)` | [▶ animation](v1-take-out-one-word-after-the-other/animation/index.html) |
+| [v2-letter-counts](v2-letter-counts/README.md) | Letter counts | `O(n)` | `O(1)` | [▶ animation](v2-letter-counts/animation/index.html) |

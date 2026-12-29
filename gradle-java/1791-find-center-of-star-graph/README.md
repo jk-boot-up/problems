@@ -17,9 +17,10 @@ An undirected **star** graph has one centre connected to every other node, and n
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-compare-two-edges](v1-compare-two-edges/README.md) | Compare two edges | `O(1)` | `O(1)` | [▶ animation](v1-compare-two-edges/animation/index.html) |
+| [v1-count-the-edges-of-each-node](v1-count-the-edges-of-each-node/README.md) | Count the edges of each node | `O(n)` | `O(n)` | [▶ animation](v1-count-the-edges-of-each-node/animation/index.html) |
+| [v2-compare-two-edges](v2-compare-two-edges/README.md) | Compare two edges | `O(1)` | `O(1)` | [▶ animation](v2-compare-two-edges/animation/index.html) |

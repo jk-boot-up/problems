@@ -17,9 +17,11 @@ n = 2  → [1,2]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-iterative-pre-order-walk](v1-iterative-pre-order-walk/README.md) | Iterative pre-order walk | `O(n)` | `O(1)` | [▶ animation](v1-iterative-pre-order-walk/animation/index.html) |
+| [v1-sort-as-texts](v1-sort-as-texts/README.md) | Sort as texts | `O(n log n · log n)` | `O(n)` | [▶ animation](v1-sort-as-texts/animation/index.html) |
+| [v2-recursion-over-the-digits](v2-recursion-over-the-digits/README.md) | Recursion over the digits | `O(n)` | `O(log n)` | [▶ animation](v2-recursion-over-the-digits/animation/index.html) |
+| [v3-iterative-pre-order-walk](v3-iterative-pre-order-walk/README.md) | Iterative pre-order walk | `O(n)` | `O(1)` | [▶ animation](v3-iterative-pre-order-walk/animation/index.html) |

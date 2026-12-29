@@ -17,9 +17,10 @@ Return the minimum number of single-character deletions (from either string) nee
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-longest-common-subsequence](v1-longest-common-subsequence/README.md) | Longest common subsequence | `O(mn)` | `O(n)` | [▶ animation](v1-longest-common-subsequence/animation/index.html) |
+| [v1-table-of-deletions](v1-table-of-deletions/README.md) | Table of deletions | `O(m · n)` | `O(m · n)` | [▶ animation](v1-table-of-deletions/animation/index.html) |
+| [v2-longest-common-subsequence](v2-longest-common-subsequence/README.md) | Longest common subsequence | `O(mn)` | `O(n)` | [▶ animation](v2-longest-common-subsequence/animation/index.html) |

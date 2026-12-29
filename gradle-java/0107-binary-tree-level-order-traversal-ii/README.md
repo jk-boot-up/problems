@@ -16,9 +16,10 @@ Return the level-order traversal from the **bottom** level up (each level left t
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-bfs-prepend-levels](v1-bfs-prepend-levels/README.md) | BFS, prepend levels | `O(n)` | `O(w)` | [▶ animation](v1-bfs-prepend-levels/animation/index.html) |
+| [v2-depth-first-search](v2-depth-first-search/README.md) | Depth-first search | `O(n)` | `O(h)` | [▶ animation](v2-depth-first-search/animation/index.html) |

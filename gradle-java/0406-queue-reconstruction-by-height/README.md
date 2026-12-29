@@ -17,9 +17,10 @@ list.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-sort-tall-first-insert-at-k](v1-sort-tall-first-insert-at-k/README.md) | Sort tall-first, insert at k | `O(n²)` | `O(n)` | [▶ animation](v1-sort-tall-first-insert-at-k/animation/index.html) |
+| [v2-fill-the-free-places](v2-fill-the-free-places/README.md) | Fill the free places | `O(n²)` | `O(n)` | [▶ animation](v2-fill-the-free-places/animation/index.html) |

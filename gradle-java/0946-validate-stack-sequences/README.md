@@ -18,9 +18,10 @@ pushed = [1,2,3,4,5], popped = [4,3,5,1,2] → false
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-simulate-with-a-stack](v1-simulate-with-a-stack/README.md) | Simulate with a stack | `O(n)` | `O(n)` | [▶ animation](v1-simulate-with-a-stack/animation/index.html) |
+| [v2-use-the-input-as-the-stack](v2-use-the-input-as-the-stack/README.md) | Use the input as the stack | `O(n)` | `O(1)` | [▶ animation](v2-use-the-input-as-the-stack/animation/index.html) |

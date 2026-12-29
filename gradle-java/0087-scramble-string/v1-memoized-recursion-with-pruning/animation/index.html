@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-memoized-recursion-with-pruning/animation/index.html">v1 · Memoized recursion with pruning</a><a class="" href="../../v2-table-by-length/animation/index.html">v2 · Table by length</a></nav>
   </nav>
 </header>
 <main>
@@ -271,7 +271,7 @@ public class ScrambleString {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-memoized-recursion-with-pruning/animation/index.html">v1</a></td><td>Memoized recursion with pruning</td><td><code>O(n⁴)</code></td><td><code>O(n³)</code></td></tr><tr class=""><td><a href="../../v2-table-by-length/animation/index.html">v2</a></td><td>Table by length</td><td><code>O(n⁴)</code></td><td><code>O(n³)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Recursion + memo.</strong> <code>scr(a, b)</code>: equal strings are true; different letter counts are false. Otherwise try every split length <code>k</code>: (<code>a[..k]</code> ~ <code>b[..k]</code> and <code>a[k..]</code> ~ <code>b[k..]</code>) or (<code>a[..k]</code> ~ <code>b[n-k..]</code> and <code>a[k..]</code> ~ <code>b[..n-k]</code>). Memoize on <code>(a, b)</code> in a <code>MyHashMap</code>.</p>
 <ul><li>Time: <strong>O(n⁴)</strong> — O(n³) distinct substring pairs, each trying O(n) splits.</li><li>Space: <strong>O(n³)</strong> — the memo.</li></ul></div>
   </section>

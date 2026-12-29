@@ -19,9 +19,10 @@ addBack(1); popSmallest() → 1; popSmallest() → 4; popSmallest() → 5
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-counter-min-heap-of-returned-numbers](v1-counter-min-heap-of-returned-numbers/README.md) | Counter + min-heap of returned numbers | `O(log n)` | `O(n)` | [▶ animation](v1-counter-min-heap-of-returned-numbers/animation/index.html) |
+| [v1-set-of-removed-numbers](v1-set-of-removed-numbers/README.md) | Set of removed numbers | `O(n)` | `O(n)` | [▶ animation](v1-set-of-removed-numbers/animation/index.html) |
+| [v2-counter-min-heap-of-returned-numbers](v2-counter-min-heap-of-returned-numbers/README.md) | Counter + min-heap of returned numbers | `O(log n)` | `O(n)` | [▶ animation](v2-counter-min-heap-of-returned-numbers/animation/index.html) |

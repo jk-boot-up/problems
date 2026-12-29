@@ -18,9 +18,10 @@ Letters are case-sensitive (`"Aa"` is not a palindrome).
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-count-letters](v1-count-letters/README.md) | Count letters | `O(n)` | `O(1)` | [▶ animation](v1-count-letters/animation/index.html) |
+| [v2-set-of-open-letters](v2-set-of-open-letters/README.md) | Set of open letters | `O(n)` | `O(1)` | [▶ animation](v2-set-of-open-letters/animation/index.html) |
