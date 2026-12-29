@@ -25,9 +25,10 @@ Output: 7, nums = [0,0,1,1,2,3,3,_,_]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-compare-two-back](v1-compare-two-back/README.md) | Compare two back | `O(n)` | `O(1)` | [▶ animation](v1-compare-two-back/animation/index.html) |
+| [v1-count-the-values](v1-count-the-values/README.md) | Count the values | `O(n)` | `O(n)` | [▶ animation](v1-count-the-values/animation/index.html) |
+| [v2-compare-two-back](v2-compare-two-back/README.md) | Compare two back | `O(n)` | `O(1)` | [▶ animation](v2-compare-two-back/animation/index.html) |

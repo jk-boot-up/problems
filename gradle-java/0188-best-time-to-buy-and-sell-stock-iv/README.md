@@ -17,9 +17,10 @@ k = 2, prices = [3,2,6,5,0,3]   → 7
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-k-state-machine](v1-k-state-machine/README.md) | k-state machine | `O(n·k)` | `O(k)` | [▶ animation](v1-k-state-machine/animation/index.html) |
+| [v1-table-of-trades-and-days](v1-table-of-trades-and-days/README.md) | Table of trades and days | `O(n · k)` | `O(n · k)` | [▶ animation](v1-table-of-trades-and-days/animation/index.html) |
+| [v2-k-state-machine](v2-k-state-machine/README.md) | k-state machine | `O(n·k)` | `O(k)` | [▶ animation](v2-k-state-machine/animation/index.html) |

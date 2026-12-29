@@ -26,9 +26,10 @@ Output: 5, nums = [0,1,3,0,4,_,_,_]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-read-write-pointers](v1-read-write-pointers/README.md) | Read-write pointers | `O(n)` | `O(1)` | [▶ animation](v1-read-write-pointers/animation/index.html) |
+| [v1-shift-the-rest](v1-shift-the-rest/README.md) | Shift the rest | `O(n²)` | `O(1)` | [▶ animation](v1-shift-the-rest/animation/index.html) |
+| [v2-read-write-pointers](v2-read-write-pointers/README.md) | Read-write pointers | `O(n)` | `O(1)` | [▶ animation](v2-read-write-pointers/animation/index.html) |

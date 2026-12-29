@@ -16,9 +16,10 @@ KthLargest(3, [4,5,8,2]); add(3) → 4; add(5) → 5; add(10) → 5; add(9) → 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-min-heap-of-size-k](v1-min-heap-of-size-k/README.md) | Min-heap of size k | `O(log k)` | `O(k)` | [▶ animation](v1-min-heap-of-size-k/animation/index.html) |
+| [v1-sorted-list](v1-sorted-list/README.md) | Sorted list | `O(n)` | `O(n)` | [▶ animation](v1-sorted-list/animation/index.html) |
+| [v2-min-heap-of-size-k](v2-min-heap-of-size-k/README.md) | Min-heap of size k | `O(log k)` | `O(k)` | [▶ animation](v2-min-heap-of-size-k/animation/index.html) |

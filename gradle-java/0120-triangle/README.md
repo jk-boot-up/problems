@@ -23,9 +23,10 @@ Output: 11   (2 + 3 + 5 + 1)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bottom-up-with-one-row](v1-bottom-up-with-one-row/README.md) | Bottom-up with one row | `O(n²)` | `O(n)` | [▶ animation](v1-bottom-up-with-one-row/animation/index.html) |
+| [v1-recursion](v1-recursion/README.md) | Recursion | `O(2ⁿ)` | `O(n)` | [▶ animation](v1-recursion/animation/index.html) |
+| [v2-bottom-up-with-one-row](v2-bottom-up-with-one-row/README.md) | Bottom-up with one row | `O(n²)` | `O(n)` | [▶ animation](v2-bottom-up-with-one-row/animation/index.html) |

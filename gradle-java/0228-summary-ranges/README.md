@@ -24,9 +24,10 @@ Output: ["0","2->4","6","8->9"]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-single-scan](v1-single-scan/README.md) | Single scan | `O(n)` | `O(1)` | [▶ animation](v1-single-scan/animation/index.html) |
+| [v2-jump-to-the-end-of-each-run](v2-jump-to-the-end-of-each-run/README.md) | Jump to the end of each run | `O(r · log n)` | `O(1)` | [▶ animation](v2-jump-to-the-end-of-each-run/animation/index.html) |

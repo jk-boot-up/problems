@@ -16,9 +16,11 @@ n = 3 → 5,   n = 1 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-catalan-dp](v1-catalan-dp/README.md) | Catalan DP | `O(n²)` | `O(n)` | [▶ animation](v1-catalan-dp/animation/index.html) |
+| [v1-recursion-over-the-root](v1-recursion-over-the-root/README.md) | Recursion over the root | `O(3ⁿ)` | `O(n)` | [▶ animation](v1-recursion-over-the-root/animation/index.html) |
+| [v2-catalan-dp](v2-catalan-dp/README.md) | Catalan DP | `O(n²)` | `O(n)` | [▶ animation](v2-catalan-dp/animation/index.html) |
+| [v3-catalan-formula](v3-catalan-formula/README.md) | Catalan formula | `O(n)` | `O(1)` | [▶ animation](v3-catalan-formula/animation/index.html) |

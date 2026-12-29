@@ -1,0 +1,57 @@
+# 350. Intersection of Two Arrays II — v1: Strike out matches
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Arrays & Hashing &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/intersection-of-two-arrays-ii/)
+
+## Problem
+
+Return the intersection of `nums1` and `nums2`, where each value appears as many times as it shows in **both** arrays, in any order.
+
+**Example**
+```
+[1,2,2,1], [2,2] → [2,2],   [4,9,5], [9,4,9,8,4] → [4,9]
+```
+
+**Constraints**
+* `1 <= length <= 1000`
+
+## Approach: Strike out matches
+
+> Search each number in the other array and mark the place as used.
+
+**Brute force.** Every place of `nums2` can be used only once, so a number appears as often as it occurs in both arrays.
+
+* Time: **O(m · n)** — one search per number.
+* Space: **O(n)** — marks for `nums2`, besides the result.
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0350/v1/IntersectionOfTwoArraysII.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0350/v1/IntersectionOfTwoArraysIITest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-sort-and-walk-together](../v2-sort-and-walk-together/README.md): Sort and walk together (`O(m log m + n log n)` time, `O(m + n)` space)
+* [v3-hash-map-counts](../v3-hash-map-counts/README.md): Hash map counts (`O(m + n)` time, `O(m)` space)

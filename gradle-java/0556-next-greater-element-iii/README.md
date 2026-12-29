@@ -16,9 +16,10 @@ Return the smallest integer greater than `n` that uses exactly the same digits, 
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-next-permutation-of-digits](v1-next-permutation-of-digits/README.md) | Next permutation of digits | `O(d)` | `O(d)` | [▶ animation](v1-next-permutation-of-digits/animation/index.html) |
+| [v1-try-all-orders-of-the-digits](v1-try-all-orders-of-the-digits/README.md) | Try all orders of the digits | `O(d! · d)` | `O(d)` | [▶ animation](v1-try-all-orders-of-the-digits/animation/index.html) |
+| [v2-next-permutation-of-digits](v2-next-permutation-of-digits/README.md) | Next permutation of digits | `O(d)` | `O(d)` | [▶ animation](v2-next-permutation-of-digits/animation/index.html) |

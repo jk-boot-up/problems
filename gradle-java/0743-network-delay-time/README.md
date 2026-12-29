@@ -18,9 +18,10 @@ times = [[1,2,1]], n = 2, k = 2                  → -1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dijkstra-with-a-heap](v1-dijkstra-with-a-heap/README.md) | Dijkstra with a heap | `O(E log V)` | `O(V + E)` | [▶ animation](v1-dijkstra-with-a-heap/animation/index.html) |
+| [v1-improve-in-rounds](v1-improve-in-rounds/README.md) | Improve in rounds | `O(V · E)` | `O(V)` | [▶ animation](v1-improve-in-rounds/animation/index.html) |
+| [v2-dijkstra-with-a-heap](v2-dijkstra-with-a-heap/README.md) | Dijkstra with a heap | `O(E log V)` | `O(V + E)` | [▶ animation](v2-dijkstra-with-a-heap/animation/index.html) |

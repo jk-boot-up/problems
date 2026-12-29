@@ -18,9 +18,10 @@ height difference between two consecutive cells. Return the minimum effort.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dijkstra-on-the-max-edge](v1-dijkstra-on-the-max-edge/README.md) | Dijkstra on the max edge | `O(mn log(mn))` | `O(mn)` | [▶ animation](v1-dijkstra-on-the-max-edge/animation/index.html) |
+| [v1-binary-search-with-a-flood](v1-binary-search-with-a-flood/README.md) | Binary search with a flood | `O(m · n · log H)` | `O(m · n)` | [▶ animation](v1-binary-search-with-a-flood/animation/index.html) |
+| [v2-dijkstra-on-the-max-edge](v2-dijkstra-on-the-max-edge/README.md) | Dijkstra on the max edge | `O(mn log(mn))` | `O(mn)` | [▶ animation](v2-dijkstra-on-the-max-edge/animation/index.html) |

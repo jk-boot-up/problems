@@ -19,9 +19,10 @@ Given a positive integer `columnNumber`, return its column title as it appears i
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bijective-base-26](v1-bijective-base-26/README.md) | Bijective base-26 | `O(log₂₆ n)` | `O(1)` | [▶ animation](v1-bijective-base-26/animation/index.html) |
+| [v1-length-first](v1-length-first/README.md) | Length first | `O(log n)` | `O(1)` | [▶ animation](v1-length-first/animation/index.html) |
+| [v2-bijective-base-26](v2-bijective-base-26/README.md) | Bijective base-26 | `O(log₂₆ n)` | `O(1)` | [▶ animation](v2-bijective-base-26/animation/index.html) |

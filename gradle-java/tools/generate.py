@@ -11,6 +11,7 @@ import importlib.util
 import os
 import shutil
 import stat
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
@@ -704,8 +705,8 @@ def main():
     probs = load_problems()
     nums = [p["num"] for p in probs]
     assert len(nums) == len(set(nums)), "duplicate problem numbers"
-    for p in probs:
-        generate_project(p)
+    with ThreadPoolExecutor(max_workers=4) as pool:  # mostly waiting for the disk; every problem has its own folder
+        list(pool.map(generate_project, probs))
     generate_root(probs)
     print(f"generated {len(probs)} problems, {sum(len(variants(p)) for p in probs)} versions")
 

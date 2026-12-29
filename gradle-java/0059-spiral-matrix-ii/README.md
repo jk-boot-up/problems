@@ -16,9 +16,10 @@ n = 3 → [[1,2,3],[8,9,4],[7,6,5]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-shrinking-boundaries](v1-shrinking-boundaries/README.md) | Shrinking boundaries | `O(n²)` | `O(1)` | [▶ animation](v1-shrinking-boundaries/animation/index.html) |
+| [v1-turn-at-obstacles](v1-turn-at-obstacles/README.md) | Turn at obstacles | `O(n²)` | `O(1)` | [▶ animation](v1-turn-at-obstacles/animation/index.html) |
+| [v2-shrinking-boundaries](v2-shrinking-boundaries/README.md) | Shrinking boundaries | `O(n²)` | `O(1)` | [▶ animation](v2-shrinking-boundaries/animation/index.html) |

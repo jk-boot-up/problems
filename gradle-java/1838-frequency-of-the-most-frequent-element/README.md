@@ -18,9 +18,10 @@ nums = [3,9,6],    k = 2 → 1
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-sort-sliding-window](v1-sort-sliding-window/README.md) | Sort + sliding window | `O(n log n)` | `O(1)` | [▶ animation](v1-sort-sliding-window/animation/index.html) |
+| [v1-raise-to-each-number](v1-raise-to-each-number/README.md) | Raise to each number | `O(n²)` | `O(1)` | [▶ animation](v1-raise-to-each-number/animation/index.html) |
+| [v2-sort-sliding-window](v2-sort-sliding-window/README.md) | Sort + sliding window | `O(n log n)` | `O(1)` | [▶ animation](v2-sort-sliding-window/animation/index.html) |

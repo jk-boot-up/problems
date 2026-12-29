@@ -17,9 +17,10 @@ root = [5,4,8,11,null,13,4,7,2,null,null,5,1], targetSum = 22
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-dfs-with-backtracking](v1-dfs-with-backtracking/README.md) | DFS with backtracking | `O(n · h)` | `O(h)` | [▶ animation](v1-dfs-with-backtracking/animation/index.html) |
+| [v1-queue-with-whole-paths](v1-queue-with-whole-paths/README.md) | Queue with whole paths | `O(n · h)` | `O(n · h)` | [▶ animation](v1-queue-with-whole-paths/animation/index.html) |
+| [v2-dfs-with-backtracking](v2-dfs-with-backtracking/README.md) | DFS with backtracking | `O(n · h)` | `O(h)` | [▶ animation](v2-dfs-with-backtracking/animation/index.html) |

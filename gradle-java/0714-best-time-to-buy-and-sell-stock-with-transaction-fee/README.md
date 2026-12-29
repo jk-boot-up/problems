@@ -16,9 +16,10 @@ prices = [1,3,2,8,4,9], fee = 2 → 8   ((8 − 1 − 2) + (9 − 4 − 2))
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-two-state-machine](v1-two-state-machine/README.md) | Two-state machine | `O(n)` | `O(1)` | [▶ animation](v1-two-state-machine/animation/index.html) |
+| [v1-table-over-sale-days](v1-table-over-sale-days/README.md) | Table over sale days | `O(n²)` | `O(n)` | [▶ animation](v1-table-over-sale-days/animation/index.html) |
+| [v2-two-state-machine](v2-two-state-machine/README.md) | Two-state machine | `O(n)` | `O(1)` | [▶ animation](v2-two-state-machine/animation/index.html) |

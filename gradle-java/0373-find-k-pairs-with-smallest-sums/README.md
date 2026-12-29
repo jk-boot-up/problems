@@ -18,9 +18,10 @@ Output: [[1,2],[1,4],[1,6]]
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-min-heap-over-row-heads](v1-min-heap-over-row-heads/README.md) | Min-heap over row heads | `O(k log k)` | `O(k)` | [▶ animation](v1-min-heap-over-row-heads/animation/index.html) |
+| [v1-sort-all-pairs](v1-sort-all-pairs/README.md) | Sort all pairs | `O(m · n · log(m · n))` | `O(m · n)` | [▶ animation](v1-sort-all-pairs/animation/index.html) |
+| [v2-min-heap-over-row-heads](v2-min-heap-over-row-heads/README.md) | Min-heap over row heads | `O(k log k)` | `O(k)` | [▶ animation](v2-min-heap-over-row-heads/animation/index.html) |

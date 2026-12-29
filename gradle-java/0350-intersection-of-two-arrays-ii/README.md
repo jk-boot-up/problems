@@ -16,9 +16,11 @@ Return the intersection of `nums1` and `nums2`, where each value appears as many
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-hash-map-counts](v1-hash-map-counts/README.md) | Hash map counts | `O(m + n)` | `O(m)` | [▶ animation](v1-hash-map-counts/animation/index.html) |
+| [v1-strike-out-matches](v1-strike-out-matches/README.md) | Strike out matches | `O(m · n)` | `O(n)` | [▶ animation](v1-strike-out-matches/animation/index.html) |
+| [v2-sort-and-walk-together](v2-sort-and-walk-together/README.md) | Sort and walk together | `O(m log m + n log n)` | `O(m + n)` | [▶ animation](v2-sort-and-walk-together/animation/index.html) |
+| [v3-hash-map-counts](v3-hash-map-counts/README.md) | Hash map counts | `O(m + n)` | `O(m)` | [▶ animation](v3-hash-map-counts/animation/index.html) |

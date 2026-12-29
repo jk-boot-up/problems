@@ -17,9 +17,10 @@ counts as 0. Return `-1`, `0` or `1`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-revision-wise-parsing](v1-revision-wise-parsing/README.md) | Revision-wise parsing | `O(m + n)` | `O(1)` | [▶ animation](v1-revision-wise-parsing/animation/index.html) |
+| [v1-split-at-the-points](v1-split-at-the-points/README.md) | Split at the points | `O(m + n)` | `O(m + n)` | [▶ animation](v1-split-at-the-points/animation/index.html) |
+| [v2-revision-wise-parsing](v2-revision-wise-parsing/README.md) | Revision-wise parsing | `O(m + n)` | `O(1)` | [▶ animation](v2-revision-wise-parsing/animation/index.html) |

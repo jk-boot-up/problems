@@ -17,9 +17,10 @@ Return the number of provinces.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-union-find](v1-union-find/README.md) | Union-find | `O(n²·α(n))` | `O(n)` | [▶ animation](v1-union-find/animation/index.html) |
+| [v1-depth-first-search](v1-depth-first-search/README.md) | Depth-first search | `O(n²)` | `O(n)` | [▶ animation](v1-depth-first-search/animation/index.html) |
+| [v2-union-find](v2-union-find/README.md) | Union-find | `O(n²·α(n))` | `O(n)` | [▶ animation](v2-union-find/animation/index.html) |

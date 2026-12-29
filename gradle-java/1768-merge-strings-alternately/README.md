@@ -17,9 +17,10 @@ Merge `word1` and `word2` by alternating their letters, starting with `word1`. I
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-alternating-pointers](v1-alternating-pointers/README.md) | Alternating pointers | `O(m + n)` | `O(m + n)` | [▶ animation](v1-alternating-pointers/animation/index.html) |
+| [v2-one-index-for-both](v2-one-index-for-both/README.md) | One index for both | `O(m + n)` | `O(m + n)` | [▶ animation](v2-one-index-for-both/animation/index.html) |

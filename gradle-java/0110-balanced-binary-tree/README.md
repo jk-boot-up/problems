@@ -17,9 +17,10 @@ Return `true` if a binary tree is **height-balanced**: for every node, the heigh
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-height-with-early-exit](v1-height-with-early-exit/README.md) | Height with early exit | `O(n)` | `O(h)` | [▶ animation](v1-height-with-early-exit/animation/index.html) |
+| [v1-measure-heights-at-each-node](v1-measure-heights-at-each-node/README.md) | Measure heights at each node | `O(n log n)` | `O(h)` | [▶ animation](v1-measure-heights-at-each-node/animation/index.html) |
+| [v2-height-with-early-exit](v2-height-with-early-exit/README.md) | Height with early exit | `O(n)` | `O(h)` | [▶ animation](v2-height-with-early-exit/animation/index.html) |

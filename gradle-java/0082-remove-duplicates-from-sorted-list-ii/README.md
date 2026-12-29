@@ -24,9 +24,10 @@ Output: 2 → 3
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-skip-whole-runs](v1-skip-whole-runs/README.md) | Skip whole runs | `O(n)` | `O(1)` | [▶ animation](v1-skip-whole-runs/animation/index.html) |
+| [v1-count-first](v1-count-first/README.md) | Count first | `O(n)` | `O(n)` | [▶ animation](v1-count-first/animation/index.html) |
+| [v2-skip-whole-runs](v2-skip-whole-runs/README.md) | Skip whole runs | `O(n)` | `O(1)` | [▶ animation](v2-skip-whole-runs/animation/index.html) |

@@ -16,9 +16,11 @@ Convert a sorted singly linked list into a height-balanced BST.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-in-order-simulation](v1-in-order-simulation/README.md) | In-order simulation | `O(n)` | `O(log n)` | [▶ animation](v1-in-order-simulation/animation/index.html) |
+| [v1-find-the-middle-each-time](v1-find-the-middle-each-time/README.md) | Find the middle each time | `O(n log n)` | `O(log n)` | [▶ animation](v1-find-the-middle-each-time/animation/index.html) |
+| [v2-copy-the-values-first](v2-copy-the-values-first/README.md) | Copy the values first | `O(n)` | `O(n)` | [▶ animation](v2-copy-the-values-first/animation/index.html) |
+| [v3-in-order-simulation](v3-in-order-simulation/README.md) | In-order simulation | `O(n)` | `O(log n)` | [▶ animation](v3-in-order-simulation/animation/index.html) |

@@ -20,9 +20,10 @@ Output: 4
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bfs-over-squares](v1-bfs-over-squares/README.md) | BFS over squares | `O(n²)` | `O(n²)` | [▶ animation](v1-bfs-over-squares/animation/index.html) |
+| [v1-update-until-nothing-changes](v1-update-until-nothing-changes/README.md) | Update until nothing changes | `O(n² · r)` | `O(n²)` | [▶ animation](v1-update-until-nothing-changes/animation/index.html) |
+| [v2-bfs-over-squares](v2-bfs-over-squares/README.md) | BFS over squares | `O(n²)` | `O(n²)` | [▶ animation](v2-bfs-over-squares/animation/index.html) |

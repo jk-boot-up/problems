@@ -190,7 +190,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <button data-tab="problem" class="on"><span class="n">1</span>Problem</button>
     <button data-tab="walk"><span class="n">2</span>Walkthrough</button>
     <button data-tab="cx"><span class="n">3</span>Complexity</button>
-    <span class="spacer"></span>
+    <span class="spacer"></span><nav class="variants" aria-label="Solution variants"><a class="on" href="../../v1-single-scan/animation/index.html">v1 · Single scan</a><a class="" href="../../v2-jump-to-the-end-of-each-run/animation/index.html">v2 · Jump to the end of each run</a></nav>
   </nav>
 </header>
 <main>
@@ -258,7 +258,7 @@ public class SummaryRanges {
 
   <section class="tab" id="tab-cx">
     <div class="cxgrid" id="cx-cards"></div>
-    
+    <div class="card md" style="margin-top:18px"><h3>All variants of this problem</h3><table class="cmp"><tr><th>Version</th><th>Approach</th><th>Time</th><th>Space</th></tr><tr class="on"><td><a href="../../v1-single-scan/animation/index.html">v1</a></td><td>Single scan</td><td><code>O(n)</code></td><td><code>O(1)</code></td></tr><tr class=""><td><a href="../../v2-jump-to-the-end-of-each-run/animation/index.html">v2</a></td><td>Jump to the end of each run</td><td><code>O(r · log n)</code></td><td><code>O(1)</code></td></tr></table></div>
     <div class="card md" style="margin-top:18px"><h3>How the cost adds up</h3><p><strong>Grow each range.</strong> Mark a range start <code>i</code>; advance <code>j</code> while <code>nums[j+1] == nums[j] + 1</code>. Emit the range and continue from <code>j + 1</code>.</p>
 <ul><li>Time: <strong>O(n)</strong> — each value is visited once.</li><li>Space: <strong>O(1)</strong> — apart from the output.</li></ul></div>
   </section>

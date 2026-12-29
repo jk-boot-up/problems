@@ -18,9 +18,10 @@ Output: [0,-3,9,-10,null,5]   (one possible answer)
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
 | [v1-middle-element-as-root](v1-middle-element-as-root/README.md) | Middle element as root | `O(n)` | `O(log n)` | [▶ animation](v1-middle-element-as-root/animation/index.html) |
+| [v2-queue-of-ranges](v2-queue-of-ranges/README.md) | Queue of ranges | `O(n)` | `O(n)` | [▶ animation](v2-queue-of-ranges/animation/index.html) |

@@ -17,9 +17,10 @@ arr = [1,2,3,4],    k = 2 → 6
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-binary-search-on-missing-counts](v1-binary-search-on-missing-counts/README.md) | Binary search on missing counts | `O(log n)` | `O(1)` | [▶ animation](v1-binary-search-on-missing-counts/animation/index.html) |
+| [v1-push-the-answer-up](v1-push-the-answer-up/README.md) | Push the answer up | `O(n)` | `O(1)` | [▶ animation](v1-push-the-answer-up/animation/index.html) |
+| [v2-binary-search-on-missing-counts](v2-binary-search-on-missing-counts/README.md) | Binary search on missing counts | `O(log n)` | `O(1)` | [▶ animation](v2-binary-search-on-missing-counts/animation/index.html) |

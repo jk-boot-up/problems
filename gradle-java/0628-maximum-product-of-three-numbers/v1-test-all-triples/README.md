@@ -1,0 +1,57 @@
+# 628. Maximum Product of Three Numbers — v1: Test all triples
+
+**Difficulty:** Easy &nbsp;|&nbsp; **Topic:** Math &nbsp;|&nbsp; [LeetCode](https://leetcode.com/problems/maximum-product-of-three-numbers/)
+
+## Problem
+
+Return the maximum product of three numbers in `nums`.
+
+**Example**
+```
+[1,2,3] → 6,   [1,2,3,4] → 24,   [-1,-2,-3] → -6,   [-10,-10,1,3,2] → 300
+```
+
+**Constraints**
+* `3 <= nums.length <= 10^4`; `-1000 <= nums[i] <= 1000`
+
+## Approach: Test all triples
+
+> Multiply each group of three numbers.
+
+**Brute force.** No special thought about negative numbers is needed.
+
+* Time: **O(n³)** — all groups of three.
+* Space: **O(1)**
+
+## Project layout
+
+| Path | Contents |
+|------|----------|
+| `src/main/java/com/jk/explore/problems/leetcode/p0628/v1/MaximumProductOfThree.java` | Solution |
+| `src/test/java/com/jk/explore/problems/leetcode/p0628/v1/MaximumProductOfThreeTest.java` | JUnit 6 tests |
+| `animation/index.html` | Animated walkthrough with spoken narration |
+
+## Build and test
+
+This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
+automatically if it is missing.
+
+```bash
+./gradlew test
+```
+
+## Animation
+
+Open [`animation/index.html`](animation/index.html) in a browser. It has three tabs:
+
+* **Problem:** the statement and the key idea.
+* **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+* **Complexity:** time and space cost, plotted against the common growth curves, and compared with the other approaches.
+
+Switch between Light, Medium and Dark themes in the header.
+
+## Other approaches
+
+* [v2-sort-and-compare-two-candidates](../v2-sort-and-compare-two-candidates/README.md): Sort and compare two candidates (`O(n log n)` time, `O(1)` space)
+* [v3-track-top-three-and-bottom-two](../v3-track-top-three-and-bottom-two/README.md): Track top three and bottom two (`O(n)` time, `O(1)` space)

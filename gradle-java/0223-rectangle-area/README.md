@@ -18,9 +18,10 @@ ax1=-2, ay1=-2, ax2=2, ay2=2, bx1=-2, by1=-2, bx2=2, by2=2 → 16
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-inclusion-exclusion](v1-inclusion-exclusion/README.md) | Inclusion–exclusion | `O(1)` | `O(1)` | [▶ animation](v1-inclusion-exclusion/animation/index.html) |
+| [v1-cut-the-plane-into-stripes](v1-cut-the-plane-into-stripes/README.md) | Cut the plane into stripes | `O(1)` | `O(1)` | [▶ animation](v1-cut-the-plane-into-stripes/animation/index.html) |
+| [v2-inclusion-exclusion](v2-inclusion-exclusion/README.md) | Inclusion–exclusion | `O(1)` | `O(1)` | [▶ animation](v2-inclusion-exclusion/animation/index.html) |

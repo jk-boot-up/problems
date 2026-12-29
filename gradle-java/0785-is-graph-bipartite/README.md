@@ -18,9 +18,10 @@ sets so that every edge joins nodes from different sets.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-bfs-two-colouring](v1-bfs-two-colouring/README.md) | BFS two-colouring | `O(V + E)` | `O(V)` | [▶ animation](v1-bfs-two-colouring/animation/index.html) |
+| [v1-union-find](v1-union-find/README.md) | Union-find | `O(V + E)` | `O(V)` | [▶ animation](v1-union-find/animation/index.html) |
+| [v2-bfs-two-colouring](v2-bfs-two-colouring/README.md) | BFS two-colouring | `O(V + E)` | `O(V)` | [▶ animation](v2-bfs-two-colouring/animation/index.html) |

@@ -16,9 +16,11 @@ Return the maximum product of three numbers in `nums`.
 
 ## Solutions
 
-The folder below is a self-contained Gradle project.
+Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
 Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|
-| [v1-track-top-three-and-bottom-two](v1-track-top-three-and-bottom-two/README.md) | Track top three and bottom two | `O(n)` | `O(1)` | [▶ animation](v1-track-top-three-and-bottom-two/animation/index.html) |
+| [v1-test-all-triples](v1-test-all-triples/README.md) | Test all triples | `O(n³)` | `O(1)` | [▶ animation](v1-test-all-triples/animation/index.html) |
+| [v2-sort-and-compare-two-candidates](v2-sort-and-compare-two-candidates/README.md) | Sort and compare two candidates | `O(n log n)` | `O(1)` | [▶ animation](v2-sort-and-compare-two-candidates/animation/index.html) |
+| [v3-track-top-three-and-bottom-two](v3-track-top-three-and-bottom-two/README.md) | Track top three and bottom two | `O(n)` | `O(1)` | [▶ animation](v3-track-top-three-and-bottom-two/animation/index.html) |
