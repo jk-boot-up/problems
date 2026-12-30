@@ -1246,6 +1246,7 @@ document.querySelectorAll('.p').forEach(p => {
   const links = p.querySelectorAll('.v a');
   links.forEach(a => { a.href = a.getAttribute('href') + '#walk'; });
   p.querySelector('.t a').href = links[0].getAttribute('href');
+  p.querySelectorAll('a').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 });
 setTheme(load('algo-theme', 'dark'));
 count();
