@@ -32,8 +32,11 @@ While typing, at most one key was pressed too long, so that its character appear
 | `src/main/java/com/jk/explore/problems/leetcode/p3330/v2/PossibleOriginals.java` | Solution |
 | `src/test/java/com/jk/explore/problems/leetcode/p3330/v2/PossibleOriginalsTest.java` | JUnit 6 tests |
 | `animation/index.html` | Animated walkthrough with spoken narration |
+| `HOW_TO_RUN.md`, `.html`, `.pdf` | How to run this project, step by step |
 
 ## Build and test
+
+Step-by-step guide: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
 
 This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
 automatically if it is missing.

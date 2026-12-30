@@ -18,7 +18,8 @@ A = [[0,2],[5,10],[13,23],[24,25]], B = [[1,5],[8,12],[15,24],[25,26]]
 ## Solutions
 
 Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
-Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
+Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation, and a
+step-by-step guide on how to run it (`HOW_TO_RUN.md`, `.html` and `.pdf`).
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|

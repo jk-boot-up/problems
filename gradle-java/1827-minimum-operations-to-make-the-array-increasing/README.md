@@ -18,7 +18,8 @@ One operation adds 1 to an element. Return the smallest number of operations tha
 ## Solutions
 
 Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
-Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
+Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation, and a
+step-by-step guide on how to run it (`HOW_TO_RUN.md`, `.html` and `.pdf`).
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|

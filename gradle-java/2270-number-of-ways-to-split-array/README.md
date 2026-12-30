@@ -18,7 +18,8 @@ A split at index `i` (with `0 <= i < n - 1`) is valid if the sum of the first `i
 ## Solutions
 
 Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
-Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
+Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation, and a
+step-by-step guide on how to run it (`HOW_TO_RUN.md`, `.html` and `.pdf`).
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|

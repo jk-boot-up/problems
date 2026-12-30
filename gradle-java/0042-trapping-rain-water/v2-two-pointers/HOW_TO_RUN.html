@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run: 42. Trapping Rain Water</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d2433;--soft:#5b6579;--line:#d9dfeb;--code:#f2f5fb;--accent:#3257d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1524;--fg:#e6eaf4;--soft:#9aa6bd;--line:#2b3550;--code:#1a2338;--accent:#8aa5ff}}
+body{margin:0 auto;padding:2rem 1.2rem 4rem;max-width:46rem;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+h1{font-size:1.7rem;line-height:1.25}h2{margin-top:2.2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:1.2rem}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:var(--code);border-radius:6px}
+code{padding:.1em .35em}pre{padding:.8rem 1rem;overflow-x:auto;border:1px solid var(--line);line-height:1.5}pre code{padding:0;font-size:1em}
+pre.sh{border-left:4px solid var(--accent)}a{color:var(--accent)}.formats{color:var(--soft)}
+@media print{:root{color-scheme:light}pre{white-space:pre-wrap}}
+</style>
+</head>
+<body>
+<h1>How to run: 42. Trapping Rain Water</h1>
+<p class="formats">Also as <a href="HOW_TO_RUN.pdf">PDF</a> and <a href="HOW_TO_RUN.md">Markdown</a></p>
+<p><strong>Version:</strong> v2, Two pointers</p>
+<p>This folder is a complete Gradle project of its own. Follow the steps from top to bottom; steps 5 to 7 are optional.</p>
+<h2>Step 1: Check the tools</h2>
+<p>You need a JDK, version 17 or newer, to start Gradle. Gradle 9.8.2 itself, JDK 25 and JUnit are downloaded automatically if they are missing, so the first run needs an internet connection and takes longer.</p>
+<ul>
+<li><strong>macOS:</strong> <code>brew install --cask temurin</code> (needs Homebrew), or the installer from <a href="https://adoptium.net">adoptium.net</a></li>
+<li><strong>Ubuntu / Debian:</strong> <code>sudo apt install openjdk-21-jdk</code></li>
+<li><strong>Windows:</strong> the installer from <a href="https://adoptium.net">adoptium.net</a></li>
+</ul>
+<p>Check that it is available:</p>
+<pre class="sh"><code>java -version</code></pre>
+<h2>Step 2: Open the project folder</h2>
+<p>Get the collection once, if you do not have it yet:</p>
+<pre class="sh"><code>git clone https://github.com/jk-boot-up/problems.git
+cd problems/gradle-java</code></pre>
+<p>From the <code>gradle-java</code> folder, go to this project:</p>
+<pre class="sh"><code>cd 0042-trapping-rain-water
+cd v2-two-pointers</code></pre>
+<h2>Step 3: Run the tests</h2>
+<pre class="sh"><code>./gradlew test</code></pre>
+<p><strong>On Windows</strong>, write <code>.\gradlew.bat</code> instead of <code>./gradlew</code> in all commands.</p>
+<p>You should see one line for each test, in any order, and then <code>BUILD SUCCESSFUL</code>:</p>
+<pre class="out"><code>TrappingRainWaterTest &gt; example1() PASSED
+TrappingRainWaterTest &gt; example2() PASSED
+TrappingRainWaterTest &gt; noWalls() PASSED
+
+BUILD SUCCESSFUL</code></pre>
+<p>Gradle does not repeat tests if nothing has changed; it only says <code>BUILD SUCCESSFUL</code>. To run them again anyway:</p>
+<pre class="sh"><code>./gradlew test --rerun</code></pre>
+<h2>Step 4: Watch the animation</h2>
+<p>Open <code>animation/index.html</code> in a browser, by double click or with one of these commands:</p>
+<pre class="sh"><code>open animation/index.html        # macOS
+xdg-open animation/index.html    # Linux
+start animation\index.html       # Windows</code></pre>
+<p>Choose the <strong>Walkthrough</strong> tab, pick one of the 3 scenarios and press <strong>Play</strong>. It works offline. Space plays or pauses, the arrow keys go step by step, and N turns the voice on or off.</p>
+<h2>Step 5: Try your own input</h2>
+<p>Open <code>TrappingRainWaterTest.java</code>, add a test with a new name and your own values, and run <code>./gradlew test</code> again. The file is in this folder:</p>
+<pre class="out"><code>src/test/java/com/jk/explore/problems/leetcode/p0042/v2</code></pre>
+<p>This test of the file shows how it is done:</p>
+<pre class="java"><code>@Test
+void example1() {
+    assertEquals(6, solution.trap(new int[]{0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1}));
+}</code></pre>
+<h2>Step 6: Open it in an IDE</h2>
+<p>In IntelliJ IDEA, choose <strong>File &gt; Open</strong> and select this folder. It recognizes the Gradle project; then use the green arrow next to a test.</p>
+<h2>Step 7: Clean up</h2>
+<p>This removes the <code>build</code> folder and stops the Gradle process in the background:</p>
+<pre class="sh"><code>./gradlew clean
+./gradlew --stop</code></pre>
+<h2>If something does not work</h2>
+<ul>
+<li><strong><code>JAVA_HOME is not set</code> or <code>java: command not found</code>:</strong> install a JDK as in step 1 and open a new terminal.</li>
+<li><strong>Gradle says that it needs a newer JVM:</strong> the installed Java is older than 17. Install a newer one.</li>
+<li><strong><code>./gradlew: No such file or directory</code>:</strong> the terminal is in the wrong folder. Go back to step 2.</li>
+<li><strong><code>Permission denied</code>:</strong> run <code>chmod +x gradlew</code> once.</li>
+<li><strong>A download fails, for example with <code>429 Too Many Requests</code>:</strong> wait a minute and run the command again.</li>
+<li><strong>A test says <code>FAILED</code>:</strong> the lines below it show the reason. The report in <code>build/reports/tests/test/index.html</code> has the details.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run the Java LeetCode collection</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d2433;--soft:#5b6579;--line:#d9dfeb;--code:#f2f5fb;--accent:#3257d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1524;--fg:#e6eaf4;--soft:#9aa6bd;--line:#2b3550;--code:#1a2338;--accent:#8aa5ff}}
+body{margin:0 auto;padding:2rem 1.2rem 4rem;max-width:46rem;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+h1{font-size:1.7rem;line-height:1.25}h2{margin-top:2.2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:1.2rem}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:var(--code);border-radius:6px}
+code{padding:.1em .35em}pre{padding:.8rem 1rem;overflow-x:auto;border:1px solid var(--line);line-height:1.5}pre code{padding:0;font-size:1em}
+pre.sh{border-left:4px solid var(--accent)}a{color:var(--accent)}.formats{color:var(--soft)}
+@media print{:root{color-scheme:light}pre{white-space:pre-wrap}}
+</style>
+</head>
+<body>
+<h1>How to run the Java LeetCode collection</h1>
+<p class="formats">Also as <a href="HOW_TO_RUN.pdf">PDF</a> and <a href="HOW_TO_RUN.md">Markdown</a></p>
+<p>The collection has 1,100 problems with 2,266 versions. Every version (<code>v1-…</code>, <code>v2-…</code>) is a Gradle project of its own and has its own guide, <code>HOW_TO_RUN.md</code>, <code>.html</code> and <code>.pdf</code>, with its exact commands and the output to expect. This guide shows how to run any of them.</p>
+<h2>Step 1: Check the tools</h2>
+<p>You need a JDK, version 17 or newer, to start Gradle. Gradle 9.8.2 itself, JDK 25 and JUnit are downloaded automatically if they are missing, so the first run needs an internet connection and takes longer.</p>
+<ul>
+<li><strong>macOS:</strong> <code>brew install --cask temurin</code> (needs Homebrew), or the installer from <a href="https://adoptium.net">adoptium.net</a></li>
+<li><strong>Ubuntu / Debian:</strong> <code>sudo apt install openjdk-21-jdk</code></li>
+<li><strong>Windows:</strong> the installer from <a href="https://adoptium.net">adoptium.net</a></li>
+</ul>
+<p>Check that it is available:</p>
+<pre class="sh"><code>java -version</code></pre>
+<h2>Step 2: Get the collection</h2>
+<pre class="sh"><code>git clone https://github.com/jk-boot-up/problems.git
+cd problems/gradle-java</code></pre>
+<h2>Step 3: Choose a problem</h2>
+<p>Open <code>index.html</code> in a browser. You can search it, filter it and follow the best order for learning. Each version links to its project and to its animation (the triangle). <code>LEARNING_ORDER.html</code> is a checklist that remembers your progress.</p>
+<pre class="sh"><code>open index.html        # macOS
+xdg-open index.html    # Linux
+start index.html       # Windows</code></pre>
+<h2>Step 4: Run one version</h2>
+<p>Go to the folder of the version and start its tests:</p>
+<pre class="sh"><code>cd 0001-two-sum/v2-one-pass-hash-map
+./gradlew test</code></pre>
+<p><strong>On Windows</strong>, write <code>.\gradlew.bat</code> instead of <code>./gradlew</code> in all commands.</p>
+<p>Every test is listed with <code>PASSED</code> or <code>FAILED</code>, and the last lines say <code>BUILD SUCCESSFUL</code>. Go back to the main folder:</p>
+<pre class="sh"><code>cd ../..</code></pre>
+<h2>Step 5: Run all versions of a problem</h2>
+<p>On macOS and Linux, a loop runs them one after the other:</p>
+<pre class="sh"><code>for v in 0001-*/v*/; do (cd "$v" &amp;&amp; ./gradlew test); done</code></pre>
+<h2>Step 6: Run everything</h2>
+<p>In the <code>gradle-java</code> folder. The projects are tested in batches of 34, which takes long:</p>
+<pre class="sh"><code>./gradlew testAll</code></pre>
+<p>One batch alone, for example the first or a failed one:</p>
+<pre class="sh"><code>./gradlew testBatch -Pbatch=1</code></pre>
+<h2>Step 7: Check the animations</h2>
+<p>To watch an animation, open <code>animation/index.html</code> of any version. To play all steps of several animations automatically, install Node.js and then Playwright once:</p>
+<pre class="sh"><code>npm install --no-save playwright
+npx playwright install chromium
+node tools/check_animations.js 0001-two-sum/v*/</code></pre>
+<h2>Step 8: Change or add a problem</h2>
+<p>Edit its definition in <code>tools/problems/</code>, not the problem folder, and generate all projects again (needs Python 3):</p>
+<pre class="sh"><code>python3 tools/generate.py</code></pre>
+<h2>Step 9: Clean up</h2>
+<p>Run <code>./gradlew clean</code> in the folder of a version to remove its build output. This stops the Gradle processes in the background:</p>
+<pre class="sh"><code>./gradlew --stop</code></pre>
+<h2>If something does not work</h2>
+<ul>
+<li><strong><code>JAVA_HOME is not set</code> or <code>java: command not found</code>:</strong> install a JDK as in step 1 and open a new terminal.</li>
+<li><strong>Gradle says that it needs a newer JVM:</strong> the installed Java is older than 17. Install a newer one.</li>
+<li><strong><code>./gradlew: No such file or directory</code>:</strong> the terminal is in the wrong folder. Go back to step 2.</li>
+<li><strong><code>Permission denied</code>:</strong> run <code>chmod +x gradlew</code> once.</li>
+<li><strong>A download fails, for example with <code>429 Too Many Requests</code>:</strong> wait a minute and run the command again.</li>
+<li><strong>A test says <code>FAILED</code>:</strong> the lines below it show the reason. The report in <code>build/reports/tests/test/index.html</code> has the details.</li>
+</ul>
+</body>
+</html>

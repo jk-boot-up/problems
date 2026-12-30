@@ -18,7 +18,8 @@ nums = [2,5,6,8], maxDiff = 2, [[0,1],[0,2],[1,3],[2,3]]     → [false,false,tr
 ## Solutions
 
 Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
-Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
+Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation, and a
+step-by-step guide on how to run it (`HOW_TO_RUN.md`, `.html` and `.pdf`).
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|

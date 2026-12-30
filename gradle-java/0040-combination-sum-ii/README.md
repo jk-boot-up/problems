@@ -18,7 +18,8 @@ candidates = [10,1,2,7,6,1,5], target = 8 → [[1,1,6],[1,2,5],[1,7],[2,6]]
 ## Solutions
 
 Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one.
-Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
+Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation, and a
+step-by-step guide on how to run it (`HOW_TO_RUN.md`, `.html` and `.pdf`).
 
 | Project | Approach | Time | Space | Animation |
 |---------|----------|------|-------|-----------|

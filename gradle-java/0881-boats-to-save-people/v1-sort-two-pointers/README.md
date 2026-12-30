@@ -31,8 +31,11 @@ people = [1,2], limit = 3 → 1,   [3,2,2,1], limit = 3 → 3,   [3,5,3,4], limi
 | `src/main/java/com/jk/explore/problems/leetcode/p0881/v1/BoatsToSavePeople.java` | Solution |
 | `src/test/java/com/jk/explore/problems/leetcode/p0881/v1/BoatsToSavePeopleTest.java` | JUnit 6 tests |
 | `animation/index.html` | Animated walkthrough with spoken narration |
+| `HOW_TO_RUN.md`, `.html`, `.pdf` | How to run this project, step by step |
 
 ## Build and test
+
+Step-by-step guide: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
 
 This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
 automatically if it is missing.

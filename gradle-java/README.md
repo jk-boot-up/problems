@@ -10,6 +10,7 @@ Every solution approach is its own standalone Gradle project:
 ├── README.md                      problem statement and an index of the approaches
 ├── v1-brute-force/                standalone project: simplest approach
 │   ├── README.md                  problem statement + this approach
+│   ├── HOW_TO_RUN.md, .html, .pdf  how to run this project, step by step
 │   ├── settings.gradle.kts
 │   ├── build.gradle.kts
 │   ├── gradlew, gradle/wrapper    Gradle 9.8.2 wrapper
@@ -37,7 +38,10 @@ approach project and every animation. The table at the end of this file lists th
 A short checklist of the problems in the best order for learning comes in three formats: [`LEARNING_ORDER.html`](LEARNING_ORDER.html)
 (remembers your progress), [`LEARNING_ORDER.md`](LEARNING_ORDER.md) and [`LEARNING_ORDER.pdf`](LEARNING_ORDER.pdf) (for printing).
 
-## Build
+## How to run
+
+Step-by-step guide for the whole collection: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
+Every version has its own guide in the same three formats, with its exact commands and the output to expect. In short:
 
 ```bash
 cd 0001-two-sum/v2-one-pass-hash-map && ./gradlew test   # one standalone project

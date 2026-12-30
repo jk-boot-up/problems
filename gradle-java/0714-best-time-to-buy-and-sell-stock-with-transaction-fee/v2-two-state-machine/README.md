@@ -30,8 +30,11 @@ prices = [1,3,2,8,4,9], fee = 2 → 8   ((8 − 1 − 2) + (9 − 4 − 2))
 | `src/main/java/com/jk/explore/problems/leetcode/p0714/v2/StockWithFee.java` | Solution |
 | `src/test/java/com/jk/explore/problems/leetcode/p0714/v2/StockWithFeeTest.java` | JUnit 6 tests |
 | `animation/index.html` | Animated walkthrough with spoken narration |
+| `HOW_TO_RUN.md`, `.html`, `.pdf` | How to run this project, step by step |
 
 ## Build and test
+
+Step-by-step guide: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
 
 This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
 automatically if it is missing.

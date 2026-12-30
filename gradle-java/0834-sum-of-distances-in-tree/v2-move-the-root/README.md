@@ -30,8 +30,11 @@ n = 6, edges = [[0,1],[0,2],[2,3],[2,4],[2,5]] → [8,12,6,10,10,10]
 | `src/main/java/com/jk/explore/problems/leetcode/p0834/v2/SumOfDistances.java` | Solution |
 | `src/test/java/com/jk/explore/problems/leetcode/p0834/v2/SumOfDistancesTest.java` | JUnit 6 tests |
 | `animation/index.html` | Animated walkthrough with spoken narration |
+| `HOW_TO_RUN.md`, `.html`, `.pdf` | How to run this project, step by step |
 
 ## Build and test
+
+Step-by-step guide: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
 
 This folder is a standalone Gradle 9.8.2 project. Only a JDK is needed to start Gradle; JDK 25 is downloaded
 automatically if it is missing.

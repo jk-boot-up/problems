@@ -11,10 +11,14 @@ import importlib.util
 import os
 import shutil
 import stat
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
+sys.path.insert(0, str(TOOLS))
+import guide_format  # noqa: E402
+import run_guide  # noqa: E402
 ROOT = TOOLS.parent  # gradle-java/
 BASE_PKG = "com.jk.explore.problems.leetcode"
 JUNIT = "6.1.3"
@@ -249,9 +253,9 @@ def pkg(p, v):
     return f"{BASE_PKG}.p{p['num']:04d}.{v['v']}"
 
 
-def write(path: Path, text: str):
+def write(path: Path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text.strip("\n") + "\n", encoding="utf-8")
+    path.write_bytes(text if isinstance(text, bytes) else (text.strip("\n") + "\n").encode("utf-8"))
 
 
 def java_file(p, v, body, imports):
@@ -463,7 +467,8 @@ def problem_readme(p, vs):
 ## Solutions
 
 {"Each folder below is a separate, self-contained Gradle project, ordered from the simplest idea to the most efficient one." if len(vs) > 1 else "The folder below is a self-contained Gradle project."}
-Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation.
+Open any of them on its own: it has its own Gradle wrapper, build files, README, tests and animation, and a
+step-by-step guide on how to run it (`HOW_TO_RUN.md`, `.html` and `.pdf`).
 
 {variants_table(p, vs)}
 """
@@ -496,8 +501,11 @@ def variant_readme(p, vs, v):
 | `src/main/java/{path}/{p['cls']}.java` | Solution |
 | `src/test/java/{path}/{p['cls']}Test.java` | JUnit 6 tests |
 | `animation/index.html` | Animated walkthrough with spoken narration |
+| `HOW_TO_RUN.md`, `.html`, `.pdf` | How to run this project, step by step |
 
 ## Build and test
+
+Step-by-step guide: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
 
 This folder is a standalone Gradle {GRADLE} project. Only a JDK is needed to start Gradle; JDK {JAVA} is downloaded
 automatically if it is missing.
@@ -543,6 +551,10 @@ def generate_project(p):
         write(vd / ".gitignore", GITIGNORE)
         write(vd / "README.md", variant_readme(p, vs, v))
         write(vd / "animation/index.html", animation_html(p, vs, v, solution))
+        tests = ({"MyHashMapTest": HASH_TEST} if "MyHashMap" in hs else {}) | {f"{p['cls']}Test": v["test"]}
+        guide = run_guide.variant_guide(p, v, dir_name(p), pkg(p, v).replace(".", "/"), tests, JAVA, GRADLE)
+        for name, text in guide_format.files(guide).items():
+            write(vd / name, text)
         shutil.copytree(TOOLS / "wrapper", vd, dirs_exist_ok=True)
         gw = vd / "gradlew"
         gw.chmod(gw.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
@@ -610,6 +622,10 @@ tasks.register("testBatch") {
 }
 """)
     write(ROOT / ".gitignore", GITIGNORE)
+    write(ROOT / ".gitattributes", "*.pdf binary")
+    guide = run_guide.root_guide(len(probs), sum(len(variants(p)) for p in probs), JAVA, GRADLE)
+    for name, text in guide_format.files(guide).items():
+        write(ROOT / name, text)
     # A batch of included builds needs more than Gradle's default 512 MB heap.
     write(ROOT / "gradle.properties", """org.gradle.jvmargs=-Xmx1g -XX:MaxMetaspaceSize=512m
 org.gradle.parallel=true
@@ -650,6 +666,7 @@ Every solution approach is its own standalone Gradle project:
 ├── README.md                      problem statement and an index of the approaches
 ├── v1-brute-force/                standalone project: simplest approach
 │   ├── README.md                  problem statement + this approach
+│   ├── HOW_TO_RUN.md, .html, .pdf  how to run this project, step by step
 │   ├── settings.gradle.kts
 │   ├── build.gradle.kts
 │   ├── gradlew, gradle/wrapper    Gradle {GRADLE} wrapper
@@ -677,7 +694,10 @@ approach project and every animation. The table at the end of this file lists th
 A short checklist of the problems in the best order for learning comes in three formats: [`LEARNING_ORDER.html`](LEARNING_ORDER.html)
 (remembers your progress), [`LEARNING_ORDER.md`](LEARNING_ORDER.md) and [`LEARNING_ORDER.pdf`](LEARNING_ORDER.pdf) (for printing).
 
-## Build
+## How to run
+
+Step-by-step guide for the whole collection: [Markdown](HOW_TO_RUN.md), [HTML](HOW_TO_RUN.html) or [PDF](HOW_TO_RUN.pdf).
+Every version has its own guide in the same three formats, with its exact commands and the output to expect. In short:
 
 ```bash
 cd 0001-two-sum/v2-one-pass-hash-map && ./gradlew test   # one standalone project
@@ -754,7 +774,6 @@ better ones. Compare their time and space complexity, and write the last one aga
 
 
 def main():
-    import sys
     if len(sys.argv) > 2 and sys.argv[1] == "--dirs":  # print the project folders of one batch file
         spec = importlib.util.spec_from_file_location("b", TOOLS / "problems" / f"{sys.argv[2]}.py")
         mod = importlib.util.module_from_spec(spec); mod.P = P; spec.loader.exec_module(mod)
