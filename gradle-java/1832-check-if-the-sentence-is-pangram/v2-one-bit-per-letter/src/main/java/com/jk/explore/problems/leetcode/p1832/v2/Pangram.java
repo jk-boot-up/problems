@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1832.v2;
 
-import java.util.*;
-
 public class Pangram {
 
     public boolean checkIfPangram(String sentence) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0869.v2;
 
-import java.util.*;
-
 public class ReorderedPowerOfTwo {
 
     public boolean reorderedPowerOf2(int n) {

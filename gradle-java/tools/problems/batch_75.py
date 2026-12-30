@@ -1804,7 +1804,7 @@ public class MaximumPathQuality {
         }
         home = new int[n];
         Arrays.fill(home, Integer.MAX_VALUE / 2);
-        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[1] - b[1]);
+        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
         queue.add(new int[]{0, 0});
         while (!queue.isEmpty()) {
             int[] top = queue.poll();

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0383.v2;
 
-import java.util.*;
-
 public class RansomNote {
 
     public boolean canConstruct(String ransomNote, String magazine) {

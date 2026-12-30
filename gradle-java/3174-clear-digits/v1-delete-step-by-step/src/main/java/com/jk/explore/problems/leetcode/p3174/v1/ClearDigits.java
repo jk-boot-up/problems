@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3174.v1;
 
-import java.util.*;
-
 public class ClearDigits {
 
     public String clearDigits(String s) {

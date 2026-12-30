@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3026.v1;
 
-import java.util.*;
-
 public class GoodSubarraySum {
 
     public long maximumSubarraySum(int[] nums, int k) {

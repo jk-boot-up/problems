@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p2530.v2;
 
-import java.util.*;
+import java.util.Comparator;
+import java.util.PriorityQueue;
 
 public class ScoreAfterOperations {
 

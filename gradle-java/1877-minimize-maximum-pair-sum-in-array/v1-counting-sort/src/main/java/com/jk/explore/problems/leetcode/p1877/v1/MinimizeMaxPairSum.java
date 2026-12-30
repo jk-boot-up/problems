@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1877.v1;
 
-import java.util.*;
-
 public class MinimizeMaxPairSum {
 
     public int minPairSum(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1335.v1;
 
-import java.util.*;
-
 public class JobScheduleDifficulty {
 
     public int minDifficulty(int[] jobDifficulty, int d) {

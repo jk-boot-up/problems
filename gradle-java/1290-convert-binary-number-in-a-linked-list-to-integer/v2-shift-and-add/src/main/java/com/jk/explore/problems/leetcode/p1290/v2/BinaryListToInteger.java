@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1290.v2;
 
-import java.util.*;
-
 public class BinaryListToInteger {
 
     public int getDecimalValue(ListNode head) {

@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0284.v2;
 
-import java.util.*;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
 
 public class PeekingIterator implements Iterator<Integer> {
 

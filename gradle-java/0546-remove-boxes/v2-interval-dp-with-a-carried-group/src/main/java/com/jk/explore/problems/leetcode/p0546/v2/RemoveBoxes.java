@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0546.v2;
 
-import java.util.*;
-
 public class RemoveBoxes {
 
     private int[] boxes;

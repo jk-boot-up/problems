@@ -88,7 +88,7 @@ public class TreeNode {
     /** Serializes a tree to LeetCode level-order notation with trailing nulls removed. */
     public static List<Integer> toList(TreeNode root) {
         List<Integer> out = new ArrayList<>();
-        Deque<TreeNode> queue = new LinkedList<>();
+        Deque<TreeNode> queue = new LinkedList<>(); // ArrayDeque does not allow null
         queue.add(root);
         while (!queue.isEmpty()) {
             TreeNode node = queue.poll();
@@ -258,8 +258,25 @@ def write(path: Path, text):
     path.write_bytes(text if isinstance(text, bytes) else (text.strip("\n") + "\n").encode("utf-8"))
 
 
+JAVA_UTIL = re.compile(r"\b(AbstractList|AbstractMap|ArrayDeque|ArrayList|Arrays|BitSet|Collection|Collections|Comparator|Deque|EnumMap|EnumSet|HashMap|HashSet|HexFormat|"
+                       r"IntSummaryStatistics|Iterator|LinkedHashMap|LinkedHashSet|LinkedList|List|ListIterator|Locale|Map|NavigableMap|NavigableSet|NoSuchElementException|"
+                       r"Objects|Optional|OptionalDouble|OptionalInt|OptionalLong|PriorityQueue|PrimitiveIterator|Queue|Random|Scanner|SequencedCollection|"
+                       r"Set|SortedMap|SortedSet|Spliterator|SplittableRandom|StringJoiner|StringTokenizer|TreeMap|TreeSet|UUID)\b")
+
+
+def explicit_imports(body, imports):
+    """Replaces import java.util.* by one import for each class the code really uses."""
+    if "import java.util.*;" not in imports:
+        return imports
+    code = re.sub(r"/\*.*?\*/|//[^\n]*|\"\"\".*?\"\"\"|\"(?:\\.|[^\"\\\n])*\"", " ", body, flags=re.S)
+    names = sorted(set(JAVA_UTIL.findall(re.sub(r"\.\s*[A-Za-z]\w*", ".", code))))
+    lines = "\n".join(f"import java.util.{n};" for n in names if f"import java.util.{n};" not in imports)
+    return imports.replace("import java.util.*;", lines).strip("\n") + "\n" if lines else re.sub(r"import java\.util\.\*;\n?", "", imports)
+
+
 def java_file(p, v, body, imports):
-    return f"package {pkg(p, v)};\n\n{imports}\n{body.strip()}\n"
+    imports = explicit_imports(body, imports).strip("\n")
+    return f"package {pkg(p, v)};\n\n{imports}\n\n{body.strip()}\n" if imports else f"package {pkg(p, v)};\n\n{body.strip()}\n"
 
 
 def inline_md(t):

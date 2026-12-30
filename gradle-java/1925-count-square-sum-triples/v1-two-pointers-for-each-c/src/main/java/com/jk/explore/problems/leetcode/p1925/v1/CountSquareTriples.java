@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1925.v1;
 
-import java.util.*;
-
 public class CountSquareTriples {
 
     public int countTriples(int n) {

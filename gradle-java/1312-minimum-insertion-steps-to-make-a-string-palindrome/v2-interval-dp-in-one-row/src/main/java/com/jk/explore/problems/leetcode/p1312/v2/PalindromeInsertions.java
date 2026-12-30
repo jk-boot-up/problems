@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1312.v2;
 
-import java.util.*;
-
 public class PalindromeInsertions {
 
     public int minInsertions(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1339.v1;
 
-import java.util.*;
-
 public class MaximumSplitProduct {
 
     private long best;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2874.v1;
 
-import java.util.*;
-
 public class OrderedTripletValue {
 
     public long maximumTripletValue(int[] nums) {

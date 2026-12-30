@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0327.v1;
 
-import java.util.*;
-
 public class CountRangeSums {
 
     public int countRangeSum(int[] nums, int lower, int upper) {

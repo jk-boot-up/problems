@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0171.v2;
 
-import java.util.*;
-
 public class ExcelColumnNumber {
 
     public int titleToNumber(String columnTitle) {

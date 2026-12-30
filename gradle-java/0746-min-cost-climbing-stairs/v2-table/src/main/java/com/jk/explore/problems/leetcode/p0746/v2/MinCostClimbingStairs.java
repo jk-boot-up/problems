@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0746.v2;
 
-import java.util.*;
-
 public class MinCostClimbingStairs {
 
     public int minCostClimbingStairs(int[] cost) {

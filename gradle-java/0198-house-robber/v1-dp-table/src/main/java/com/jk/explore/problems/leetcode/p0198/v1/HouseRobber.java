@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0198.v1;
 
-import java.util.*;
-
 public class HouseRobber {
 
     public int rob(int[] nums) {

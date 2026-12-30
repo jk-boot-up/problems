@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1189.v2;
 
-import java.util.*;
-
 public class MaximumBalloons {
 
     public int maxNumberOfBalloons(String text) {

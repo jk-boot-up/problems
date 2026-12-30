@@ -649,7 +649,7 @@ public class PathWithMinimumEffort {
     public int minimumEffortPath(int[][] heights) {
         int low = 0, high = 1_000_000;
         while (low < high) {
-            int limit = (low + high) / 2;
+            int limit = (low + high) >>> 1;
             if (reaches(heights, limit)) high = limit;
             else low = limit + 1;
         }

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1011.v2;
 
-import java.util.*;
-
 public class ShipWithinDays {
 
     public int shipWithinDays(int[] weights, int days) {

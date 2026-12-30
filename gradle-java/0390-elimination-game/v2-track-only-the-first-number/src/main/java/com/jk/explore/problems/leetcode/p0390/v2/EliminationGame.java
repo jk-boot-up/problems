@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0390.v2;
 
-import java.util.*;
-
 public class EliminationGame {
 
     public int lastRemaining(int n) {

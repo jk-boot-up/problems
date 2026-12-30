@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0290.v2;
 
-import java.util.*;
-
 public class WordPattern {
 
     public boolean wordPattern(String pattern, String s) {

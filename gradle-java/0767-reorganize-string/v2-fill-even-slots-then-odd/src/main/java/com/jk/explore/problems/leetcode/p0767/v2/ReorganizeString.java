@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0767.v2;
 
-import java.util.*;
-
 public class ReorganizeString {
 
     public String reorganizeString(String s) {

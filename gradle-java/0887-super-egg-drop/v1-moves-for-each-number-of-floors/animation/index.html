@@ -236,8 +236,6 @@ k = 3, n = 14 → 4</code></pre>
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p0887.v1;
 
-import java.util.*;
-
 public class SuperEggDrop {
 
     public int superEggDrop(int k, int n) {
@@ -249,7 +247,7 @@ public class SuperEggDrop {
             for (int f = 1; f &lt;= n; f++) {
                 int lo = 1, hi = f; // first floor where breaking is at least as bad
                 while (lo &lt; hi) {
-                    int x = (lo + hi) / 2;
+                    int x = (lo + hi) &gt;&gt;&gt; 1;
                     if (fewer[x - 1] &gt;= moves[f - x]) hi = x;
                     else lo = x + 1;
                 }

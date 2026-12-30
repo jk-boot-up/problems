@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1608.v1;
 
-import java.util.*;
-
 public class SpecialArray {
 
     public int specialArray(int[] nums) {

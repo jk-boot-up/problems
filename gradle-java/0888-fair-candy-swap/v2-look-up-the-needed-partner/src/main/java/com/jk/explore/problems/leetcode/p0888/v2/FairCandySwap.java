@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0888.v2;
 
-import java.util.*;
-
 public class FairCandySwap {
 
     public int[] fairCandySwap(int[] aliceSizes, int[] bobSizes) {

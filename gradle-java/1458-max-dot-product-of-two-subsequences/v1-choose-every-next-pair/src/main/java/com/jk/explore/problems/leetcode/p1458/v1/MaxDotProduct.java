@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1458.v1;
 
-import java.util.*;
-
 public class MaxDotProduct {
 
     public int maxDotProduct(int[] nums1, int[] nums2) {

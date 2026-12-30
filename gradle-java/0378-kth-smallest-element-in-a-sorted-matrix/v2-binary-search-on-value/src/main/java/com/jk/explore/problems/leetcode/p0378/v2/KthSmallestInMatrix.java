@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0378.v2;
 
-import java.util.*;
-
 public class KthSmallestInMatrix {
 
     public int kthSmallest(int[][] matrix, int k) {

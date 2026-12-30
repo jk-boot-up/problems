@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2038.v2;
 
-import java.util.*;
-
 public class ColoredPieces {
 
     public boolean winnerOfGame(String colors) {

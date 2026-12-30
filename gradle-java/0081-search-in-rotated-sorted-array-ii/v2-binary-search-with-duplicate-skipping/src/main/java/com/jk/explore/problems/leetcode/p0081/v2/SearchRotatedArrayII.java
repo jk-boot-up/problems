@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0081.v2;
 
-import java.util.*;
-
 public class SearchRotatedArrayII {
 
     public boolean search(int[] nums, int target) {

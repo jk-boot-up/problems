@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1306.v1;
 
-import java.util.*;
-
 public class JumpGameThree {
 
     public boolean canReach(int[] arr, int start) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1329.v2;
 
-import java.util.*;
-
 public class DiagonalSort {
 
     public int[][] diagonalSort(int[][] mat) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0768.v2;
 
-import java.util.*;
-
 public class MaxChunksSorted {
 
     public int maxChunksToSorted(int[] arr) {

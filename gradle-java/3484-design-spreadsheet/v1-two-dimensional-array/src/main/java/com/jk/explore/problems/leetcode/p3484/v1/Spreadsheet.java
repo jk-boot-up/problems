@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3484.v1;
 
-import java.util.*;
-
 public class Spreadsheet {
 
     private final int[][] sheet;

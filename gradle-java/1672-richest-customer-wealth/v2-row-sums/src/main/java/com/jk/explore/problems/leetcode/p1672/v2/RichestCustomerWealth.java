@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1672.v2;
 
-import java.util.*;
-
 public class RichestCustomerWealth {
 
     public int maximumWealth(int[][] accounts) {

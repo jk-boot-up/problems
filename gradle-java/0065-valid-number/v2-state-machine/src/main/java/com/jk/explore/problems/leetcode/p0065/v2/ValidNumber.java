@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0065.v2;
 
-import java.util.*;
-
 public class ValidNumber {
 
     private static final int[][] NEXT = {

@@ -235,12 +235,12 @@ boxTypes = [[5,10],[2,5],[4,7],[3,9]], truckSize = 10 → 91</code></pre>
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1710.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class MaximumUnitsOnTruck {
 
     public int maximumUnits(int[][] boxTypes, int truckSize) {
-        Arrays.sort(boxTypes, (a, b) -&gt; b[1] - a[1]);
+        Arrays.sort(boxTypes, (a, b) -&gt; Integer.compare(b[1], a[1]));
         int units = 0;
         for (int[] type : boxTypes) {
             int boxes = Math.min(type[0], truckSize);

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1903.v1;
 
-import java.util.*;
-
 public class LargestOddNumber {
 
     public String largestOddNumber(String num) {

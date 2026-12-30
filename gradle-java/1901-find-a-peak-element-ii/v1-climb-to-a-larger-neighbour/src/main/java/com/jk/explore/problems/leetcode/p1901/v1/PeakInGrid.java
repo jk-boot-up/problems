@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1901.v1;
 
-import java.util.*;
-
 public class PeakInGrid {
 
     public int[] findPeakGrid(int[][] mat) {

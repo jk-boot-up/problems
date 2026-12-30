@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1466.v1;
 
-import java.util.*;
-
 public class ReorderRoutes {
 
     public int minReorder(int n, int[][] connections) {

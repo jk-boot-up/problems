@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1400.v2;
 
-import java.util.*;
-
 public class KPalindromeStrings {
 
     public boolean canConstruct(String s, int k) {

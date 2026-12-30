@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0004.v1;
 
-import java.util.*;
-
 public class MedianOfTwoSortedArrays {
 
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {

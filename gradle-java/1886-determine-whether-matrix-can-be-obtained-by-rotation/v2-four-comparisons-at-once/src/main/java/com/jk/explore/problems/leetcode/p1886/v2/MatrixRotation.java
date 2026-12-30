@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1886.v2;
 
-import java.util.*;
-
 public class MatrixRotation {
 
     public boolean findRotation(int[][] mat, int[][] target) {

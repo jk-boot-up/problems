@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0415.v2;
 
-import java.util.*;
-
 public class AddStrings {
 
     public String addStrings(String num1, String num2) {

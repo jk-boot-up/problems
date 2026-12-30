@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0273.v1;
 
-import java.util.*;
-
 public class IntegerToEnglish {
 
     private static final String[] SMALL = {"", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",

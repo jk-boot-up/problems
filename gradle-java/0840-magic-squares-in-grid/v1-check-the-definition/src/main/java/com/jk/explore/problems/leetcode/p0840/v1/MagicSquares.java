@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0840.v1;
 
-import java.util.*;
-
 public class MagicSquares {
 
     public int numMagicSquaresInside(int[][] grid) {

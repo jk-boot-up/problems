@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1014.v2;
 
-import java.util.*;
-
 public class BestSightseeingPair {
 
     public int maxScoreSightseeingPair(int[] values) {

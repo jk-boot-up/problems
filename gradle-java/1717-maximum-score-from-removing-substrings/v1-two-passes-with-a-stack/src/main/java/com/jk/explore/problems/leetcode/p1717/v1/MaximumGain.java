@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1717.v1;
 
-import java.util.*;
-
 public class MaximumGain {
 
     private int gain;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0502.v1;
 
-import java.util.*;
-
 public class IPO {
 
     public int findMaximizedCapital(int k, int w, int[] profits, int[] capital) {

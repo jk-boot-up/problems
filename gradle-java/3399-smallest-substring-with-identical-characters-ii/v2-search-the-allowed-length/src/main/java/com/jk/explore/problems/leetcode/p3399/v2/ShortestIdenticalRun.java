@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3399.v2;
 
-import java.util.*;
-
 public class ShortestIdenticalRun {
 
     public int minLength(String s, int numOps) {
@@ -10,7 +8,7 @@ public class ShortestIdenticalRun {
         if (Math.min(odd, n - odd) <= numOps) return 1;
         int lo = 2, hi = n;
         while (lo < hi) {
-            int length = (lo + hi) / 2;
+            int length = (lo + hi) >>> 1;
             if (flips(s, length) <= numOps) hi = length;
             else lo = length + 1;
         }

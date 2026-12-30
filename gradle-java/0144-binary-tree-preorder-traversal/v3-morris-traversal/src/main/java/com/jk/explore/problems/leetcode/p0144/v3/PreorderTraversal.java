@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0144.v3;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class PreorderTraversal {
 

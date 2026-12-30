@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2040.v2;
 
-import java.util.*;
-
 public class KthProduct {
 
     public long kthSmallestProduct(int[] nums1, int[] nums2, long k) {
@@ -19,7 +17,7 @@ public class KthProduct {
         for (long a : nums1) {
             int lo = 0, hi = nums2.length; // first index where "product <= v" changes
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (a * nums2[mid] <= v == a >= 0) lo = mid + 1;
                 else hi = mid;
             }

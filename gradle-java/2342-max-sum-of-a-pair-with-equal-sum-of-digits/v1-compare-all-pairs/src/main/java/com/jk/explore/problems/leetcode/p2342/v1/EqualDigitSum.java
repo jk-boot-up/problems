@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2342.v1;
 
-import java.util.*;
-
 public class EqualDigitSum {
 
     public int maximumSum(int[] nums) {

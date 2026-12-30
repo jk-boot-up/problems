@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1386.v2;
 
-import java.util.*;
-
 public class CinemaSeats {
 
     public int maxNumberOfFamilies(int n, int[][] reservedSeats) {

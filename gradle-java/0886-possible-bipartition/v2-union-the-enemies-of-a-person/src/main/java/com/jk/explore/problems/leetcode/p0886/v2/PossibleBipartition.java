@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0886.v2;
 
-import java.util.*;
-
 public class PossibleBipartition {
 
     public boolean possibleBipartition(int n, int[][] dislikes) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1095.v2;
 
-import java.util.*;
-
 public class FindInMountainArray {
 
     interface MountainArray {
@@ -13,7 +11,7 @@ public class FindInMountainArray {
     public int findInMountainArray(int target, MountainArray mountainArr) {
         int lo = 0, hi = mountainArr.length() - 1;
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (mountainArr.get(mid) < mountainArr.get(mid + 1)) lo = mid + 1;
             else hi = mid;
         }
@@ -23,7 +21,7 @@ public class FindInMountainArray {
 
     private int search(MountainArray a, int target, int lo, int hi, int sign) {
         while (lo <= hi) {
-            int mid = (lo + hi) / 2, compare = sign * Integer.compare(a.get(mid), target);
+            int mid = (lo + hi) >>> 1, compare = sign * Integer.compare(a.get(mid), target);
             if (compare == 0) return mid;
             if (compare < 0) lo = mid + 1;
             else hi = mid - 1;

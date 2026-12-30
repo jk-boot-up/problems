@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0920.v1;
 
-import java.util.*;
-
 public class MusicPlaylists {
 
     private static final long MOD = 1_000_000_007;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0464.v1;
 
-import java.util.*;
-
 public class CanIWin {
 
     public boolean canIWin(int maxChoosableInteger, int desiredTotal) {

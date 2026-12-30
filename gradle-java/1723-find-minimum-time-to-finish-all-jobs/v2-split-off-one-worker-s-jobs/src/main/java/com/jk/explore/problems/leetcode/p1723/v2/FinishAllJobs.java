@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1723.v2;
 
-import java.util.*;
-
 public class FinishAllJobs {
 
     public int minimumTimeRequired(int[] jobs, int k) {

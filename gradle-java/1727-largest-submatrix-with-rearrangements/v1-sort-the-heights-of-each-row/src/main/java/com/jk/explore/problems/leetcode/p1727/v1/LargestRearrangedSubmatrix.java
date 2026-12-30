@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1727.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class LargestRearrangedSubmatrix {
 

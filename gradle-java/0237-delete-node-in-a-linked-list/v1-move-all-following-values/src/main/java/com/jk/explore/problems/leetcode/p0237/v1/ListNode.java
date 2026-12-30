@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0237.v1;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 /** Singly linked list node used by the LeetCode list problems. */
 public class ListNode {

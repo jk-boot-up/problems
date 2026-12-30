@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3208.v1;
 
-import java.util.*;
-
 public class AlternatingGroups {
 
     public int numberOfAlternatingGroups(int[] colors, int k) {

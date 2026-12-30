@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2530.v1;
 
-import java.util.*;
-
 public class ScoreAfterOperations {
 
     public long maxKelements(int[] nums, int k) {

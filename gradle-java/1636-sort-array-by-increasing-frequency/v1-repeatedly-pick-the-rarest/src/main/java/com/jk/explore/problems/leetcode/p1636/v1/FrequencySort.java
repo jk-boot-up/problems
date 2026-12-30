@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1636.v1;
 
-import java.util.*;
-
 public class FrequencySort {
 
     public int[] frequencySort(int[] nums) {

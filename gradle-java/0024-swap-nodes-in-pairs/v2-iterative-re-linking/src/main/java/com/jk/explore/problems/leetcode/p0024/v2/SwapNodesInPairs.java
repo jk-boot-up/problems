@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0024.v2;
 
-import java.util.*;
-
 public class SwapNodesInPairs {
 
     public ListNode swapPairs(ListNode head) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0835.v1;
 
-import java.util.*;
-
 public class ImageOverlap {
 
     public int largestOverlap(int[][] img1, int[][] img2) {

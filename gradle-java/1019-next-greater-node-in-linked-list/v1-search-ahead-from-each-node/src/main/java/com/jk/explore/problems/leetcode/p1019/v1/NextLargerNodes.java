@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1019.v1;
 
-import java.util.*;
-
 public class NextLargerNodes {
 
     public int[] nextLargerNodes(ListNode head) {

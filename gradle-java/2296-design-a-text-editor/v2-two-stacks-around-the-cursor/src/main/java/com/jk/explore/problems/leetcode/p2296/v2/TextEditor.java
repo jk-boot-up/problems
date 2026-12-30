@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2296.v2;
 
-import java.util.*;
-
 public class TextEditor {
 
     private final StringBuilder left = new StringBuilder(), right = new StringBuilder(); // right is reversed

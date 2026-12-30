@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0983.v1;
 
-import java.util.*;
-
 public class MinCostForTickets {
 
     private static final int[] LENGTH = {1, 7, 30};

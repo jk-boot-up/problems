@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0189.v2;
 
-import java.util.*;
-
 public class RotateArray {
 
     public void rotate(int[] nums, int k) {

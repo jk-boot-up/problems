@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0240.v2;
 
-import java.util.*;
-
 public class Search2DMatrixII {
 
     public boolean searchMatrix(int[][] matrix, int target) {

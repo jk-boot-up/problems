@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1385.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class DistanceValue {
 
@@ -11,7 +11,7 @@ public class DistanceValue {
         for (int x : arr1) {
             int lo = 0, hi = sorted.length;
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (sorted[mid] >= x - d) hi = mid;
                 else lo = mid + 1;
             }

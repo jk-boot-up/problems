@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0234.v2;
 
-import java.util.*;
-
 public class PalindromeLinkedList {
 
     public boolean isPalindrome(ListNode head) {

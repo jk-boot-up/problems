@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2302.v1;
 
-import java.util.*;
-
 public class ScoreBelowK {
 
     public long countSubarrays(int[] nums, long k) {
@@ -11,7 +9,7 @@ public class ScoreBelowK {
             prefix[end] = prefix[end - 1] + nums[end - 1];
             int lo = 0, hi = end;
             while (lo < hi) {
-                int start = (lo + hi) / 2;
+                int start = (lo + hi) >>> 1;
                 if ((prefix[end] - prefix[start]) * (end - start) < k) hi = start;
                 else lo = start + 1;
             }

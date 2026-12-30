@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0979.v1;
 
-import java.util.*;
-
 public class DistributeCoins {
 
     public int distributeCoins(TreeNode root) {

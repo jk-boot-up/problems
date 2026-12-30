@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1372.v1;
 
-import java.util.*;
-
 public class LongestZigZag {
 
     public int longestZigZag(TreeNode root) {

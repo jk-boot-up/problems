@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p3186.v1;
 
-import java.util.*;
+import java.util.Map;
+import java.util.TreeMap;
 
 public class MaximumSpellDamage {
 

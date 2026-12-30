@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0190.v2;
 
-import java.util.*;
-
 public class ReverseBits {
 
     public int reverseBits(int n) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0061.v1;
 
-import java.util.*;
-
 public class RotateList {
 
     public ListNode rotateRight(ListNode head, int k) {

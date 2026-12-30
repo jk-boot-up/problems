@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0542.v3;
 
-import java.util.*;
-
 public class ZeroOneMatrix {
 
     public int[][] updateMatrix(int[][] mat) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1122.v2;
 
-import java.util.*;
-
 public class RelativeSortArray {
 
     public int[] relativeSortArray(int[] arr1, int[] arr2) {

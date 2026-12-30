@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2054.v1;
 
-import java.util.*;
-
 public class TwoBestEvents {
 
     public int maxTwoEvents(int[][] events) {

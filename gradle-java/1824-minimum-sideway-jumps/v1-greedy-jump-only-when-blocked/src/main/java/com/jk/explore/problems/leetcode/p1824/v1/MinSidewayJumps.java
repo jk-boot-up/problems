@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1824.v1;
 
-import java.util.*;
-
 public class MinSidewayJumps {
 
     public int minSideJumps(int[] obstacles) {

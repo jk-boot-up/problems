@@ -667,7 +667,7 @@ public class ExamRoom {
 
     private final int n;
     private final TreeSet<Integer> students = new TreeSet<>();
-    private final TreeSet<int[]> gaps = new TreeSet<>((x, y) -> distance(x) != distance(y) ? distance(y) - distance(x) : x[0] - y[0]);
+    private final TreeSet<int[]> gaps = new TreeSet<>((x, y) -> distance(x) != distance(y) ? Integer.compare(distance(y), distance(x)) : Integer.compare(x[0], y[0]));
 
     public ExamRoom(int n) {
         this.n = n;
@@ -1955,7 +1955,7 @@ public class SellColoredBalls {
         long lo = 1, hi = 1;
         for (int x : inventory) hi = Math.max(hi, x + 1L);
         while (lo < hi) {
-            long mid = (lo + hi) / 2, count = 0;
+            long mid = (lo + hi) >>> 1, count = 0;
             for (int x : inventory) count += Math.max(0, x - mid + 1);
             if (count <= orders) hi = mid;
             else lo = mid + 1;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0053.v1;
 
-import java.util.*;
-
 public class MaximumSubarray {
 
     public int maxSubArray(int[] nums) {

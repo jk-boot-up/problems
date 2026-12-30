@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1791.v2;
 
-import java.util.*;
-
 public class FindCenterOfStar {
 
     public int findCenter(int[][] edges) {

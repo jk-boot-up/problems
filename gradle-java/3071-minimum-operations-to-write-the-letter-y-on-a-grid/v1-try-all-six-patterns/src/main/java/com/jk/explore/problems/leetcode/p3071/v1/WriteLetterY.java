@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3071.v1;
 
-import java.util.*;
-
 public class WriteLetterY {
 
     public int minimumOperationsToWriteY(int[][] grid) {

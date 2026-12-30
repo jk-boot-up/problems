@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0712.v2;
 
-import java.util.*;
-
 public class MinimumDeleteSum {
 
     public int minimumDeleteSum(String s1, String s2) {

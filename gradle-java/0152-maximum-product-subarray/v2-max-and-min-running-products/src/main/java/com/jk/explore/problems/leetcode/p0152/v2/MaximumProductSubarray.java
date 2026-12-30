@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0152.v2;
 
-import java.util.*;
-
 public class MaximumProductSubarray {
 
     public int maxProduct(int[] nums) {

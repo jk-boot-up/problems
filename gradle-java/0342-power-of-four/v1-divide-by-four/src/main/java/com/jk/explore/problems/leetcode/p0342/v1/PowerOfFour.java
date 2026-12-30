@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0342.v1;
 
-import java.util.*;
-
 public class PowerOfFour {
 
     public boolean isPowerOfFour(int n) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0875.v1;
 
-import java.util.*;
-
 public class KokoEatingBananas {
 
     public int minEatingSpeed(int[] piles, int h) {

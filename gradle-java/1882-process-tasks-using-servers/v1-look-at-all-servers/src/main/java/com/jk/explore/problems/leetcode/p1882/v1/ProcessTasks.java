@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1882.v1;
 
-import java.util.*;
-
 public class ProcessTasks {
 
     public int[] assignTasks(int[] servers, int[] tasks) {

@@ -676,7 +676,7 @@ public class DeleteNodeInBST {
 
     private TreeNode build(List<Integer> values, int from, int end) {
         if (from == end) return null;
-        int middle = (from + end) / 2;
+        int middle = (from + end) >>> 1;
         TreeNode node = new TreeNode(values.get(middle));
         node.left = build(values, from, middle);
         node.right = build(values, middle + 1, end);

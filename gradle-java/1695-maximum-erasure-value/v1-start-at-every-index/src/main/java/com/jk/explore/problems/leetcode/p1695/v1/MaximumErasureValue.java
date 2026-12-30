@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1695.v1;
 
-import java.util.*;
-
 public class MaximumErasureValue {
 
     public int maximumUniqueSubarray(int[] nums) {

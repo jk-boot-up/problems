@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0038.v1;
 
-import java.util.*;
-
 public class CountAndSay {
 
     public String countAndSay(int n) {

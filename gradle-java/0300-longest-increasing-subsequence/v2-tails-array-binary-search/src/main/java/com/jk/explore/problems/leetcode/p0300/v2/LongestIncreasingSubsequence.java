@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0300.v2;
 
-import java.util.*;
-
 public class LongestIncreasingSubsequence {
 
     public int lengthOfLIS(int[] nums) {

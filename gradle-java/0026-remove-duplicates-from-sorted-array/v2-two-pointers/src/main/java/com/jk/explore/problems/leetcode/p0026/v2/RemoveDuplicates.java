@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0026.v2;
 
-import java.util.*;
-
 public class RemoveDuplicates {
 
     public int removeDuplicates(int[] nums) {

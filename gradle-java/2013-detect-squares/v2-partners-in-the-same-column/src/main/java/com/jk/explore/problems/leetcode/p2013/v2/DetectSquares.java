@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2013.v2;
 
-import java.util.*;
-
 public class DetectSquares {
 
     private final int[][] at = new int[1001][1001];

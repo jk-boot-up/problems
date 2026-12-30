@@ -1,14 +1,12 @@
 package com.jk.explore.problems.leetcode.p2439.v1;
 
-import java.util.*;
-
 public class MinimizeMaximum {
 
     public int minimizeArrayValue(int[] nums) {
         int lo = 0, hi = 0;
         for (int x : nums) hi = Math.max(hi, x);
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (possible(nums, mid)) hi = mid;
             else lo = mid + 1;
         }

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0151.v2;
 
-import java.util.*;
-
 public class ReverseWords {
 
     public String reverseWords(String s) {

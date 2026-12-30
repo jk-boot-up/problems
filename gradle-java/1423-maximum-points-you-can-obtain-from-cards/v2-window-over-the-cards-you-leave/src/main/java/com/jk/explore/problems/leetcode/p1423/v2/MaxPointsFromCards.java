@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1423.v2;
 
-import java.util.*;
-
 public class MaxPointsFromCards {
 
     public int maxScore(int[] cardPoints, int k) {

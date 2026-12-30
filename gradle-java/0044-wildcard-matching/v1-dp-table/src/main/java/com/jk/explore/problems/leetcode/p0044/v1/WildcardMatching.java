@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0044.v1;
 
-import java.util.*;
-
 public class WildcardMatching {
 
     public boolean isMatch(String s, String p) {

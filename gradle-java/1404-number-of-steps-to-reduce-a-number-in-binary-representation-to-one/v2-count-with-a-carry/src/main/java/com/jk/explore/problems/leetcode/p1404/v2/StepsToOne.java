@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1404.v2;
 
-import java.util.*;
-
 public class StepsToOne {
 
     public int numSteps(String s) {

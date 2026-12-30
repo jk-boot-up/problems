@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p3161.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.TreeSet;
 
 public class BlockPlacementQueries {
 

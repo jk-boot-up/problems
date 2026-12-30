@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3217.v1;
 
-import java.util.*;
-
 public class DeleteNodesInArray {
 
     public ListNode modifiedList(int[] nums, ListNode head) {

@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p2034.v1;
 
-import java.util.*;
+import java.util.PriorityQueue;
 
 public class StockPrice {
 

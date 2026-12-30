@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0754.v2;
 
-import java.util.*;
-
 public class ReachNumber {
 
     public int reachNumber(int target) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0003.v1;
 
-import java.util.*;
-
 public class LongestSubstring {
 
     public int lengthOfLongestSubstring(String s) {

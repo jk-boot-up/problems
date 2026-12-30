@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0565.v1;
 
-import java.util.*;
-
 public class ArrayNesting {
 
     public int arrayNesting(int[] nums) {

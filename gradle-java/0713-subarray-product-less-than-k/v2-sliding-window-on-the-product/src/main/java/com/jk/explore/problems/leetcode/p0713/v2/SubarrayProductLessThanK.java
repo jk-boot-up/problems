@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0713.v2;
 
-import java.util.*;
-
 public class SubarrayProductLessThanK {
 
     public int numSubarrayProductLessThanK(int[] nums, int k) {

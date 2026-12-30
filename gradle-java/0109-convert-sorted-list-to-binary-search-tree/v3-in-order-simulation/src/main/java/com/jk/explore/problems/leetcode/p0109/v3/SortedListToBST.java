@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0109.v3;
 
-import java.util.*;
-
 public class SortedListToBST {
 
     private ListNode cur;

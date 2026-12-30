@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0572.v2;
 
-import java.util.*;
-
 public class SubtreeOfAnotherTree {
 
     public boolean isSubtree(TreeNode root, TreeNode subRoot) {

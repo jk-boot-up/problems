@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2559.v1;
 
-import java.util.*;
-
 public class VowelStringsInRanges {
 
     public int[] vowelStrings(String[] words, int[][] queries) {

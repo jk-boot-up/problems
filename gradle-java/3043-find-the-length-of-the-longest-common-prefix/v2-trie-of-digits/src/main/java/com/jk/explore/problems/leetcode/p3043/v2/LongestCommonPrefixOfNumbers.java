@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3043.v2;
 
-import java.util.*;
-
 public class LongestCommonPrefixOfNumbers {
 
     private static class Node {

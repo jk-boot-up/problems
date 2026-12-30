@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0407.v1;
 
-import java.util.*;
-
 public class TrappingRainWaterII {
 
     public int trapRainWater(int[][] heightMap) {

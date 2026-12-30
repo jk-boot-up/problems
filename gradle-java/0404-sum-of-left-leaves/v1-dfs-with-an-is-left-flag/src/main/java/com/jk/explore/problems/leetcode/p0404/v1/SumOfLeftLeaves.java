@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0404.v1;
 
-import java.util.*;
-
 public class SumOfLeftLeaves {
 
     public int sumOfLeftLeaves(TreeNode root) {

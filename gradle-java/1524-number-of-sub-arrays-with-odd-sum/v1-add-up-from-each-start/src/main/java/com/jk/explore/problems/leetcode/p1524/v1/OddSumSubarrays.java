@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1524.v1;
 
-import java.util.*;
-
 public class OddSumSubarrays {
 
     public int numOfSubarrays(int[] arr) {

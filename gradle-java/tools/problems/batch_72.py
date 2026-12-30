@@ -519,7 +519,7 @@ public class MultiplicationTable {
     public int findKthNumber(int m, int n, int k) {
         int lo = 1, hi = m * n;
         while (lo < hi) {
-            int v = (lo + hi) / 2, count = 0;
+            int v = (lo + hi) >>> 1, count = 0;
             for (int i = 1; i <= m; i++) count += Math.min(v / i, n);
             if (count >= k) hi = v;
             else lo = v + 1;
@@ -1140,7 +1140,7 @@ public class ShortestIdenticalRun {
         int n = s.length(), odd = 0;
         for (int i = 0; i < n; i++) if ((s.charAt(i) - '0') != i % 2) odd++;
         if (Math.min(odd, n - odd) <= numOps) return 1;
-        PriorityQueue<int[]> groups = new PriorityQueue<>((a, b) -> b[0] - a[0]); // longest piece, group length, pieces
+        PriorityQueue<int[]> groups = new PriorityQueue<>((a, b) -> Integer.compare(b[0], a[0])); // longest piece, group length, pieces
         for (int i = 1, from = 0; i <= n; i++) {
             if (i < n && s.charAt(i) == s.charAt(from)) continue;
             groups.add(new int[]{i - from, i - from, 1});
@@ -1192,7 +1192,7 @@ public class ShortestIdenticalRun {
         if (Math.min(odd, n - odd) <= numOps) return 1;
         int lo = 2, hi = n;
         while (lo < hi) {
-            int length = (lo + hi) / 2;
+            int length = (lo + hi) >>> 1;
             if (flips(s, length) <= numOps) hi = length;
             else lo = length + 1;
         }

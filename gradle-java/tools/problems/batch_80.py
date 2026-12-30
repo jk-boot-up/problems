@@ -392,7 +392,7 @@ public class MinimizeMaximum {
         int lo = 0, hi = 0;
         for (int x : nums) hi = Math.max(hi, x);
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (possible(nums, mid)) hi = mid;
             else lo = mid + 1;
         }
@@ -1489,7 +1489,7 @@ public class SpreadingFire {
         if (arrives(grid, fire, cells)) return 1_000_000_000;
         int lo = -1, hi = cells - 1;
         while (lo < hi) {
-            int mid = (lo + hi + 1) >> 1;
+            int mid = (lo + hi + 1) >>> 1;
             if (arrives(grid, fire, mid)) lo = mid;
             else hi = mid - 1;
         }
@@ -1659,7 +1659,7 @@ public class AllocateMailboxes {
         for (int to = from; to < h.length; to++) {
             int rest = serve(h, to + 1, k - 1);
             if (rest == Integer.MAX_VALUE) continue;
-            int median = h[(from + to) / 2];
+            int median = h[(from + to) >>> 1];
             for (int i = from; i <= to; i++) rest += Math.abs(h[i] - median);
             best = Math.min(best, rest);
         }

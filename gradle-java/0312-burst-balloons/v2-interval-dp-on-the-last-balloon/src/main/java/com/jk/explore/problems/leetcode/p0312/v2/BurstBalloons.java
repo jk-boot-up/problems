@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0312.v2;
 
-import java.util.*;
-
 public class BurstBalloons {
 
     public int maxCoins(int[] nums) {

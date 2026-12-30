@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0966.v2;
 
-import java.util.*;
-
 public class VowelSpellchecker {
 
     public String[] spellchecker(String[] wordlist, String[] queries) {

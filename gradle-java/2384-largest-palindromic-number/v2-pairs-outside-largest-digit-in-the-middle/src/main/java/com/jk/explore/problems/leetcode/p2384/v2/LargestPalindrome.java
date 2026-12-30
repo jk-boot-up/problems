@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2384.v2;
 
-import java.util.*;
-
 public class LargestPalindrome {
 
     public String largestPalindromic(String num) {

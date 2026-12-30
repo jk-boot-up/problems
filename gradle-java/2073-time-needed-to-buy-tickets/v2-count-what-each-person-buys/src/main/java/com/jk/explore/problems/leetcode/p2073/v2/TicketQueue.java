@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2073.v2;
 
-import java.util.*;
-
 public class TicketQueue {
 
     public int timeRequiredToBuy(int[] tickets, int k) {

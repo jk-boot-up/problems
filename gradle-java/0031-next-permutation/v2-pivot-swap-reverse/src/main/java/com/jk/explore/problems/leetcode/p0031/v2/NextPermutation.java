@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0031.v2;
 
-import java.util.*;
-
 public class NextPermutation {
 
     public void nextPermutation(int[] nums) {

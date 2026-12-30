@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0701.v1;
 
-import java.util.*;
-
 public class InsertIntoBST {
 
     public TreeNode insertIntoBST(TreeNode root, int val) {

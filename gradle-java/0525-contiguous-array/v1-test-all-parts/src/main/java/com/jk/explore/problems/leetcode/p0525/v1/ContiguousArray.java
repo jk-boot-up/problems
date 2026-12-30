@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0525.v1;
 
-import java.util.*;
-
 public class ContiguousArray {
 
     public int findMaxLength(int[] nums) {

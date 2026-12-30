@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1878.v1;
 
-import java.util.*;
+import java.util.TreeSet;
 
 public class BiggestRhombusSums {
 

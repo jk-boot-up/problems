@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0781.v2;
 
-import java.util.*;
-
 public class RabbitsInForest {
 
     public int numRabbits(int[] answers) {

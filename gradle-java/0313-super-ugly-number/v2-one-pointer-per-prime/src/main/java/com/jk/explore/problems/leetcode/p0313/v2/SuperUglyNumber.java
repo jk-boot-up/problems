@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0313.v2;
 
-import java.util.*;
-
 public class SuperUglyNumber {
 
     public int nthSuperUglyNumber(int n, int[] primes) {

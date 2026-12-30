@@ -150,7 +150,7 @@ tc="nlogn", sc="n",
 java=r'''
 public class WindowXSum {
 
-    private static final Comparator<int[]> ORDER = (a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1];
+    private static final Comparator<int[]> ORDER = (a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]);
     private TreeSet<int[]> top, rest; // {count, value}
     private int sum, x;
 

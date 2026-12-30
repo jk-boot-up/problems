@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0043.v1;
 
-import java.util.*;
-
 public class MultiplyStrings {
 
     public String multiply(String num1, String num2) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0837.v2;
 
-import java.util.*;
-
 public class TwentyOneGame {
 
     public double new21Game(int n, int k, int maxPts) {

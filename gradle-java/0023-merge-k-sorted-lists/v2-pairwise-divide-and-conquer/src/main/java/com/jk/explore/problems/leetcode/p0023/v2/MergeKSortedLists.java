@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0023.v2;
 
-import java.util.*;
-
 public class MergeKSortedLists {
 
     public ListNode mergeKLists(ListNode[] lists) {

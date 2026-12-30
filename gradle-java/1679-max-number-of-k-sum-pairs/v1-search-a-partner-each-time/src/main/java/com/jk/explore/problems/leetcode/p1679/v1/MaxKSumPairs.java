@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1679.v1;
 
-import java.util.*;
-
 public class MaxKSumPairs {
 
     public int maxOperations(int[] nums, int k) {

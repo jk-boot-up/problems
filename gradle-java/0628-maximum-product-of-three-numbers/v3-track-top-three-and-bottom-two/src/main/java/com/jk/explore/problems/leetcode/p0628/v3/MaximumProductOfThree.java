@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0628.v3;
 
-import java.util.*;
-
 public class MaximumProductOfThree {
 
     public int maximumProduct(int[] nums) {

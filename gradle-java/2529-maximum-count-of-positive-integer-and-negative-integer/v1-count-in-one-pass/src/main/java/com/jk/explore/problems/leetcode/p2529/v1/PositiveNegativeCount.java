@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2529.v1;
 
-import java.util.*;
-
 public class PositiveNegativeCount {
 
     public int maximumCount(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0028.v2;
 
-import java.util.*;
-
 public class StrStr {
 
     public int strStr(String haystack, String needle) {

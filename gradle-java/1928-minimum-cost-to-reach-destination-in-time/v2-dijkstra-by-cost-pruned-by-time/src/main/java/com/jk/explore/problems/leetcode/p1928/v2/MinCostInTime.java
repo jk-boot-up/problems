@@ -1,6 +1,9 @@
 package com.jk.explore.problems.leetcode.p1928.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.PriorityQueue;
 
 public class MinCostInTime {
 
@@ -14,7 +17,7 @@ public class MinCostInTime {
         }
         int[] fastest = new int[n];
         Arrays.fill(fastest, Integer.MAX_VALUE);
-        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         queue.add(new int[]{passingFees[0], 0, 0});
         while (!queue.isEmpty()) {
             int[] s = queue.poll();

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0873.v1;
 
-import java.util.*;
-
 public class LongestFibonacciSubsequence {
 
     public int lenLongestFibSubseq(int[] arr) {

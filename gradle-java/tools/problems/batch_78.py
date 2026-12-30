@@ -276,7 +276,7 @@ public class GridQueries {
         Arrays.sort(order, Comparator.comparingInt(i -> queries[i]));
         int[] out = new int[queries.length];
         boolean[][] seen = new boolean[m][n];
-        PriorityQueue<int[]> border = new PriorityQueue<>((a, b) -> a[0] - b[0]);
+        PriorityQueue<int[]> border = new PriorityQueue<>((a, b) -> Integer.compare(a[0], b[0]));
         border.add(new int[]{grid[0][0], 0, 0});
         seen[0][0] = true;
         for (int q : order) {
@@ -433,7 +433,7 @@ public class ZeroArrayTwo {
         int lo = 0, hi = queries.length;
         if (!enough(nums, queries, hi)) return -1;
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (enough(nums, queries, mid)) hi = mid;
             else lo = mid + 1;
         }

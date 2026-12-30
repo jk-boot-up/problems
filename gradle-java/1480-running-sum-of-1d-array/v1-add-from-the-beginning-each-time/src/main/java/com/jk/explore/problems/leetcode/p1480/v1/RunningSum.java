@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1480.v1;
 
-import java.util.*;
-
 public class RunningSum {
 
     public int[] runningSum(int[] nums) {

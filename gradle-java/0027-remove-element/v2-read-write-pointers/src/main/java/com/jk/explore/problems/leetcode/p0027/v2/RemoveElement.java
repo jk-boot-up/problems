@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0027.v2;
 
-import java.util.*;
-
 public class RemoveElement {
 
     public int removeElement(int[] nums, int val) {

@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p3067.v1;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class ConnectableServers {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0540.v2;
 
-import java.util.*;
-
 public class SingleElementSorted {
 
     public int singleNonDuplicate(int[] nums) {

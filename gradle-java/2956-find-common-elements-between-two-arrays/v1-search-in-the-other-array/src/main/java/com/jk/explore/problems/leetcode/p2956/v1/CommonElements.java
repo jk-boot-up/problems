@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2956.v1;
 
-import java.util.*;
-
 public class CommonElements {
 
     public int[] findIntersectionValues(int[] nums1, int[] nums2) {

@@ -1280,7 +1280,7 @@ public class MinCostInTime {
         }
         int[] fastest = new int[n];
         Arrays.fill(fastest, Integer.MAX_VALUE);
-        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         queue.add(new int[]{passingFees[0], 0, 0});
         while (!queue.isEmpty()) {
             int[] s = queue.poll();
@@ -1374,7 +1374,7 @@ public class MinCostToEqualize {
             hi = Math.max(hi, x);
         }
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (total(nums, cost, mid) > total(nums, cost, mid + 1)) lo = mid + 1;
             else hi = mid;
         }
@@ -1480,7 +1480,7 @@ public class MaxRunningTime {
         for (int b : batteries) hi += b;
         hi /= n;
         while (lo < hi) {
-            long mid = (lo + hi + 1) / 2, usable = 0;
+            long mid = (lo + hi + 1) >>> 1, usable = 0;
             for (int b : batteries) usable += Math.min(b, mid);
             if (usable >= n * mid) lo = mid;
             else hi = mid - 1;
@@ -1711,7 +1711,7 @@ public class LongestDuplicateSubstring {
     public String longestDupSubstring(String s) {
         int lo = 0, hi = s.length() - 1, start = 0;
         while (lo < hi) {
-            int length = (lo + hi + 1) / 2, at = duplicate(s, length);
+            int length = (lo + hi + 1) >>> 1, at = duplicate(s, length);
             if (at < 0) hi = length - 1;
             else {
                 lo = length;

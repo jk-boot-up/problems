@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p3474.v1;
 
-import java.util.*;
+import java.util.List;
+import java.util.TreeSet;
 
 public class GeneratedString {
 

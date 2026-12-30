@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0992.v2;
 
-import java.util.*;
-
 public class SubarraysKDistinct {
 
     public int subarraysWithKDistinct(int[] nums, int k) {

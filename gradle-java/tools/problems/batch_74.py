@@ -605,7 +605,7 @@ public class ScoreBelowK {
             prefix[end] = prefix[end - 1] + nums[end - 1];
             int lo = 0, hi = end;
             while (lo < hi) {
-                int start = (lo + hi) / 2;
+                int start = (lo + hi) >>> 1;
                 if ((prefix[end] - prefix[start]) * (end - start) < k) hi = start;
                 else lo = start + 1;
             }
@@ -746,7 +746,7 @@ public class KthProduct {
         for (long a : nums1) {
             int lo = 0, hi = nums2.length; // first index where "product <= v" changes
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (a * nums2[mid] <= v == a >= 0) lo = mid + 1;
                 else hi = mid;
             }
@@ -1240,7 +1240,7 @@ public class CityWithFewestNeighbors {
 
     private int reachable(List<List<int[]>> roads, int start, int limit) {
         boolean[] done = new boolean[roads.size()];
-        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[1] - b[1]);
+        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
         queue.add(new int[]{start, 0});
         int found = -1; // the start itself does not count
         while (!queue.isEmpty()) {
@@ -1503,7 +1503,7 @@ public class FourIntervals {
             List<Integer> interval = intervals.get(order[i]);
             int lo = 0, hi = i; // number of intervals that end before this one starts
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (intervals.get(order[mid]).get(1) < interval.get(0)) lo = mid + 1;
                 else hi = mid;
             }

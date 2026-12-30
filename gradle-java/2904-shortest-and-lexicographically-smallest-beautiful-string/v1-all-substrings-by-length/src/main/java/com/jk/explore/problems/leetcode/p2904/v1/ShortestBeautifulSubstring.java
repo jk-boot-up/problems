@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2904.v1;
 
-import java.util.*;
-
 public class ShortestBeautifulSubstring {
 
     public String shortestBeautifulSubstring(String s, int k) {

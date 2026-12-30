@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2257.v1;
 
-import java.util.*;
-
 public class CountUnguarded {
 
     public int countUnguarded(int m, int n, int[][] guards, int[][] walls) {

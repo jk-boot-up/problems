@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3459.v1;
 
-import java.util.*;
-
 public class VShapedDiagonal {
 
     private static final int[] DR = {1, 1, -1, -1}, DC = {1, -1, -1, 1}; // clockwise

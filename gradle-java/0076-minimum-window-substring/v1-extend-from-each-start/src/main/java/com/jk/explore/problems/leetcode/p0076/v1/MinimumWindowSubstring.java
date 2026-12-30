@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0076.v1;
 
-import java.util.*;
-
 public class MinimumWindowSubstring {
 
     public String minWindow(String s, String t) {

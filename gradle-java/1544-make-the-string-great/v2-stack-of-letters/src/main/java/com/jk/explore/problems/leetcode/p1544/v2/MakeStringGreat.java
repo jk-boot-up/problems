@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1544.v2;
 
-import java.util.*;
-
 public class MakeStringGreat {
 
     public String makeGood(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0956.v1;
 
-import java.util.*;
-
 public class TallestBillboard {
 
     private int best;

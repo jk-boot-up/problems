@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0528.v1;
 
-import java.util.*;
+import java.util.Random;
 
 public class RandomPickWithWeight {
 

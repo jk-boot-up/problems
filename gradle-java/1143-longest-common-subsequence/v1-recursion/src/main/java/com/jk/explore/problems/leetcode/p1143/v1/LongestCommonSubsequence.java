@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1143.v1;
 
-import java.util.*;
-
 public class LongestCommonSubsequence {
 
     public int longestCommonSubsequence(String text1, String text2) {

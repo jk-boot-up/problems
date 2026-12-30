@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2043.v2;
 
-import java.util.*;
-
 public class SimpleBankSystem {
 
     private final long[] balance;

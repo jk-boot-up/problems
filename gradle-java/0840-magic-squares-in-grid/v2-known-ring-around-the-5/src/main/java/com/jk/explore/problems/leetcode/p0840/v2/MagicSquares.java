@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0840.v2;
 
-import java.util.*;
-
 public class MagicSquares {
 
     private static final String CYCLE = "8167294381672943", BACKWARDS = "3492761834927618";

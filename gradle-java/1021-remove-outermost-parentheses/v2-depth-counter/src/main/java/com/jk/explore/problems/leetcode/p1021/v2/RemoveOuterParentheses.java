@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1021.v2;
 
-import java.util.*;
-
 public class RemoveOuterParentheses {
 
     public String removeOuterParentheses(String s) {

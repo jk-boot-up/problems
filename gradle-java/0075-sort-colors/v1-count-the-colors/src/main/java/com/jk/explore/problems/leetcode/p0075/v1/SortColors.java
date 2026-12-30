@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0075.v1;
 
-import java.util.*;
-
 public class SortColors {
 
     public void sortColors(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2537.v2;
 
-import java.util.*;
-
 public class GoodSubarraysWithPairs {
 
     public long countGood(int[] nums, int k) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0106.v2;
 
-import java.util.*;
-
 public class BuildTreeInPost {
 
     private int next;

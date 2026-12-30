@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2591.v2;
 
-import java.util.*;
-
 public class DistributeMoney {
 
     public int distMoney(int money, int children) {

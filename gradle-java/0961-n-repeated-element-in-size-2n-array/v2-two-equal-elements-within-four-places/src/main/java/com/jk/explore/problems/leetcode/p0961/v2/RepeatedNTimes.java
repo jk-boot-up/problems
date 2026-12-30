@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0961.v2;
 
-import java.util.*;
-
 public class RepeatedNTimes {
 
     public int repeatedNTimes(int[] nums) {

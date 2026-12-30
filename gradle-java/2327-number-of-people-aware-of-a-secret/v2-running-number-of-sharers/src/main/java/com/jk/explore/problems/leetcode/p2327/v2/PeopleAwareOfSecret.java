@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2327.v2;
 
-import java.util.*;
-
 public class PeopleAwareOfSecret {
 
     public int peopleAwareOfSecret(int n, int delay, int forget) {

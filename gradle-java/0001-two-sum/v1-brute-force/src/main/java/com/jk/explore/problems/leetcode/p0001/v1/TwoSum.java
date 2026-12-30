@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0001.v1;
 
-import java.util.*;
-
 public class TwoSum {
 
     public int[] twoSum(int[] nums, int target) {

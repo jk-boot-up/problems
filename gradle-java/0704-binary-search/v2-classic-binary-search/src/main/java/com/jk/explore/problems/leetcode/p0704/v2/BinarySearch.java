@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0704.v2;
 
-import java.util.*;
-
 public class BinarySearch {
 
     public int search(int[] nums, int target) {

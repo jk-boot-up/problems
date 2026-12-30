@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0067.v1;
 
-import java.util.*;
-
 public class AddBinary {
 
     public String addBinary(String a, String b) {

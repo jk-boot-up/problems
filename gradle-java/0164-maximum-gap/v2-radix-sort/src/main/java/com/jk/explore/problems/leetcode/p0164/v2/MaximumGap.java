@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0164.v2;
 
-import java.util.*;
-
 public class MaximumGap {
 
     public int maximumGap(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0146.v2;
 
-import java.util.*;
-
 public class LRUCache {
 
     private static final class Node {

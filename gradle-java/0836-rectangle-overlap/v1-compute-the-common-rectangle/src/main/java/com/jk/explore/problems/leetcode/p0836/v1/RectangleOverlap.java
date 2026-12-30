@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0836.v1;
 
-import java.util.*;
-
 public class RectangleOverlap {
 
     public boolean isRectangleOverlap(int[] rec1, int[] rec2) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1664.v1;
 
-import java.util.*;
-
 public class WaysToMakeFair {
 
     public int waysToMakeFair(int[] nums) {

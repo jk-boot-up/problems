@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0898.v1;
 
-import java.util.*;
-
 public class SubarrayBitwiseOrs {
 
     public int subarrayBitwiseORs(int[] arr) {

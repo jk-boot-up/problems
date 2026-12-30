@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0236.v2;
 
-import java.util.*;
-
 public class LowestCommonAncestor {
 
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {

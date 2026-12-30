@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2029.v2;
 
-import java.util.*;
-
 public class StoneGameNine {
 
     public boolean stoneGameIX(int[] stones) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0653.v1;
 
-import java.util.*;
-
 public class TwoSumIV {
 
     public boolean findTarget(TreeNode root, int k) {

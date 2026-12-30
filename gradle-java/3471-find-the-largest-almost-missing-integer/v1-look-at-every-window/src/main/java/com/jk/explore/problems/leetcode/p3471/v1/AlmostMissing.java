@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3471.v1;
 
-import java.util.*;
-
 public class AlmostMissing {
 
     public int largestInteger(int[] nums, int k) {

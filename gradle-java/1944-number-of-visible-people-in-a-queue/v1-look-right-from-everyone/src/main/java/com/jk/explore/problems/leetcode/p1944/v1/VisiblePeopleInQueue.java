@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1944.v1;
 
-import java.util.*;
-
 public class VisiblePeopleInQueue {
 
     public int[] canSeePersonsCount(int[] heights) {

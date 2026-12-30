@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0124.v2;
 
-import java.util.*;
-
 public class MaximumPathSum {
 
     private int best;

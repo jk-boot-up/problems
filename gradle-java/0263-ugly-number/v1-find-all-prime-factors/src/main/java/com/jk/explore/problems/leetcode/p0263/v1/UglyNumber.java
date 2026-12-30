@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0263.v1;
 
-import java.util.*;
-
 public class UglyNumber {
 
     public boolean isUgly(int n) {

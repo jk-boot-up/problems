@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0459.v2;
 
-import java.util.*;
-
 public class RepeatedSubstringPattern {
 
     public boolean repeatedSubstringPattern(String s) {

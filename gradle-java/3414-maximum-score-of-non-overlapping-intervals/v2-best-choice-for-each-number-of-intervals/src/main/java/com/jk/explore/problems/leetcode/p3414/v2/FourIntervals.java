@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p3414.v2;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
 
 public class FourIntervals {
 
@@ -28,7 +30,7 @@ public class FourIntervals {
             List<Integer> interval = intervals.get(order[i]);
             int lo = 0, hi = i; // number of intervals that end before this one starts
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (intervals.get(order[mid]).get(1) < interval.get(0)) lo = mid + 1;
                 else hi = mid;
             }

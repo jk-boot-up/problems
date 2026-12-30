@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0029.v2;
 
-import java.util.*;
-
 public class DivideTwoIntegers {
 
     public int divide(int dividend, int divisor) {

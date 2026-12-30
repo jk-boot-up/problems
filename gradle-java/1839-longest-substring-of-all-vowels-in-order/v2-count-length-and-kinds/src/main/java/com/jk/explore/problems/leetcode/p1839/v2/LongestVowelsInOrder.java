@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1839.v2;
 
-import java.util.*;
-
 public class LongestVowelsInOrder {
 
     public int longestBeautifulSubstring(String word) {

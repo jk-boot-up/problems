@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0052.v1;
 
-import java.util.*;
-
 public class NQueensII {
 
     private boolean[] col, d1, d2;

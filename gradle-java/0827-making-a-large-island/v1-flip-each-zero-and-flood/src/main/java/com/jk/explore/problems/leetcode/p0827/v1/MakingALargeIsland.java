@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0827.v1;
 
-import java.util.*;
-
 public class MakingALargeIsland {
 
     public int largestIsland(int[][] grid) {

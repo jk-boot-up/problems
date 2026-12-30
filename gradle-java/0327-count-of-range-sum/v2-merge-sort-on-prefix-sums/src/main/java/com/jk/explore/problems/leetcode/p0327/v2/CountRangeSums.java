@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0327.v2;
 
-import java.util.*;
-
 public class CountRangeSums {
 
     public int countRangeSum(int[] nums, int lower, int upper) {
@@ -12,7 +10,7 @@ public class CountRangeSums {
 
     private int sort(long[] p, long[] buffer, int from, int to, int lower, int upper) {
         if (to - from < 2) return 0;
-        int mid = (from + to) / 2;
+        int mid = (from + to) >>> 1;
         int count = sort(p, buffer, from, mid, lower, upper) + sort(p, buffer, mid, to, lower, upper);
         for (int i = from, lo = mid, hi = mid; i < mid; i++) {
             while (lo < to && p[lo] - p[i] < lower) lo++;

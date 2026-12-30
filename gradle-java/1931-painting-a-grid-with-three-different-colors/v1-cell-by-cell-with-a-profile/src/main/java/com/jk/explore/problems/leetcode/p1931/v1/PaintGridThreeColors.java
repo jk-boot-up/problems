@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1931.v1;
 
-import java.util.*;
-
 public class PaintGridThreeColors {
 
     public int colorTheGrid(int m, int n) {

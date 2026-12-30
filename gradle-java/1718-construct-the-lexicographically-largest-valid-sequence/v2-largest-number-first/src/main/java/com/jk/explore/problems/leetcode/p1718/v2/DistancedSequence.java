@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1718.v2;
 
-import java.util.*;
-
 public class DistancedSequence {
 
     public int[] constructDistancedSequence(int n) {

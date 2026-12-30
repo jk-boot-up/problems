@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2544.v1;
 
-import java.util.*;
-
 public class AlternatingDigits {
 
     public int alternateDigitSum(int n) {

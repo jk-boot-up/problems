@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3195.v1;
 
-import java.util.*;
-
 public class AreaCoveringOnes {
 
     public int minimumArea(int[][] grid) {

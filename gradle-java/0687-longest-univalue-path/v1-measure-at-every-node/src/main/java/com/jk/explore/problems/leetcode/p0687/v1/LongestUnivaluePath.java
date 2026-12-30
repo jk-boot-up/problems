@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0687.v1;
 
-import java.util.*;
-
 public class LongestUnivaluePath {
 
     public int longestUnivaluePath(TreeNode root) {

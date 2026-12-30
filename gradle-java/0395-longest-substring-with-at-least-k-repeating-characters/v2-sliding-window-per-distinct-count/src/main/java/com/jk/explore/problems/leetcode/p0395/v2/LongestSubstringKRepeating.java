@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0395.v2;
 
-import java.util.*;
-
 public class LongestSubstringKRepeating {
 
     public int longestSubstring(String s, int k) {

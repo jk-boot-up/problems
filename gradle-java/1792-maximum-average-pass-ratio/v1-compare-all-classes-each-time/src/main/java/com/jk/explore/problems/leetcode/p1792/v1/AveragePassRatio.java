@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1792.v1;
 
-import java.util.*;
-
 public class AveragePassRatio {
 
     public double maxAverageRatio(int[][] classes, int extraStudents) {

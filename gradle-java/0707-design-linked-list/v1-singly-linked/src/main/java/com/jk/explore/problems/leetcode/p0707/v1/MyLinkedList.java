@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0707.v1;
 
-import java.util.*;
-
 public class MyLinkedList {
 
     private static class Node {

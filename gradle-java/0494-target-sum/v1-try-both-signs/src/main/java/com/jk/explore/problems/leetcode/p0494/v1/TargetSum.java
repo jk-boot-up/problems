@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0494.v1;
 
-import java.util.*;
-
 public class TargetSum {
 
     public int findTargetSumWays(int[] nums, int target) {

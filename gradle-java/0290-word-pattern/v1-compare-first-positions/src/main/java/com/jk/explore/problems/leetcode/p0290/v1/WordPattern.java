@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0290.v1;
 
-import java.util.*;
+import java.util.List;
 
 public class WordPattern {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2226.v2;
 
-import java.util.*;
-
 public class MaximumCandies {
 
     public int maximumCandies(int[] candies, long k) {

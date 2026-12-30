@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0219.v1;
 
-import java.util.*;
-
 public class ContainsDuplicateII {
 
     public boolean containsNearbyDuplicate(int[] nums, int k) {

@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0169.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class MajorityElement {
 

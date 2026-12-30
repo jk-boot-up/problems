@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0318.v1;
 
-import java.util.*;
-
 public class MaxProductWordLengths {
 
     public int maxProduct(String[] words) {

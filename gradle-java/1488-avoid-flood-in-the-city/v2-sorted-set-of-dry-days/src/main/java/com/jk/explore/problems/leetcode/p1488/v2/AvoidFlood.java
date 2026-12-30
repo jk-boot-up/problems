@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1488.v2;
 
-import java.util.*;
+import java.util.TreeSet;
 
 public class AvoidFlood {
 

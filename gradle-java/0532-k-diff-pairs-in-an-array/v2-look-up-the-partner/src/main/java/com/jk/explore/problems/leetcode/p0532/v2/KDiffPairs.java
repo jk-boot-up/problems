@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0532.v2;
 
-import java.util.*;
-
 public class KDiffPairs {
 
     public int findPairs(int[] nums, int k) {

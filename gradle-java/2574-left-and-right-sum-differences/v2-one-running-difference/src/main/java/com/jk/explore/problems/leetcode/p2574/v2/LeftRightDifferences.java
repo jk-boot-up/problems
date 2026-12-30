@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2574.v2;
 
-import java.util.*;
-
 public class LeftRightDifferences {
 
     public int[] leftRightDifference(int[] nums) {

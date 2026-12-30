@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0309.v1;
 
-import java.util.*;
-
 public class StockWithCooldown {
 
     public int maxProfit(int[] prices) {

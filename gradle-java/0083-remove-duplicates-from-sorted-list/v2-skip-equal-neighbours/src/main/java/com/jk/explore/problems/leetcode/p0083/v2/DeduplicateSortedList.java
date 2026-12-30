@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0083.v2;
 
-import java.util.*;
-
 public class DeduplicateSortedList {
 
     public ListNode deleteDuplicates(ListNode head) {

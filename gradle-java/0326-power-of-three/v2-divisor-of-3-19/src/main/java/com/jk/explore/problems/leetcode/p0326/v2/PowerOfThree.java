@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0326.v2;
 
-import java.util.*;
-
 public class PowerOfThree {
 
     public boolean isPowerOfThree(int n) {

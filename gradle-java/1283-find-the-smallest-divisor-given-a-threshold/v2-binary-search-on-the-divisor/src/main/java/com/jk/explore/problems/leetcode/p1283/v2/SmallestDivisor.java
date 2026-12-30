@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1283.v2;
 
-import java.util.*;
-
 public class SmallestDivisor {
 
     public int smallestDivisor(int[] nums, int threshold) {

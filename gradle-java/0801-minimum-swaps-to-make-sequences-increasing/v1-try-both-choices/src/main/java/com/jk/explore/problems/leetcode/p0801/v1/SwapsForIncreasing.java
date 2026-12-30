@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0801.v1;
 
-import java.util.*;
-
 public class SwapsForIncreasing {
 
     public int minSwap(int[] nums1, int[] nums2) {

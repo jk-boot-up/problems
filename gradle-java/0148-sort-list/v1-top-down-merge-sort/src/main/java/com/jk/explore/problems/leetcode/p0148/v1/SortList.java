@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0148.v1;
 
-import java.util.*;
-
 public class SortList {
 
     public ListNode sortList(ListNode head) {

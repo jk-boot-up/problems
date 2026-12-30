@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0733.v1;
 
-import java.util.*;
-
 public class FloodFill {
 
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {

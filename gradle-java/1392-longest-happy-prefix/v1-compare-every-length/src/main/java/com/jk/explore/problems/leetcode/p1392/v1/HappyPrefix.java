@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1392.v1;
 
-import java.util.*;
-
 public class HappyPrefix {
 
     public String longestPrefix(String s) {

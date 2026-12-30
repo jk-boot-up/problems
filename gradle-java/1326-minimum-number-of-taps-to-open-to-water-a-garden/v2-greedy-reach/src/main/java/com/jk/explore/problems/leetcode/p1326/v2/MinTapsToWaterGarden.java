@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1326.v2;
 
-import java.util.*;
-
 public class MinTapsToWaterGarden {
 
     public int minTaps(int n, int[] ranges) {

@@ -235,14 +235,12 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1901.v2;
 
-import java.util.*;
-
 public class PeakInGrid {
 
     public int[] findPeakGrid(int[][] mat) {
         int lo = 0, hi = mat[0].length - 1;
         while (true) {
-            int c = (lo + hi) / 2, r = 0;
+            int c = (lo + hi) &gt;&gt;&gt; 1, r = 0;
             for (int i = 1; i &lt; mat.length; i++) if (mat[i][c] &gt; mat[r][c]) r = i;
             if (c &gt; lo &amp;&amp; mat[r][c - 1] &gt; mat[r][c]) hi = c - 1;
             else if (c &lt; hi &amp;&amp; mat[r][c + 1] &gt; mat[r][c]) lo = c + 1;

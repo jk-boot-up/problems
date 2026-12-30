@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2176.v2;
 
-import java.util.*;
-
 public class EqualDivisiblePairs {
 
     public int countPairs(int[] nums, int k) {

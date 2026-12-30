@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0453.v1;
 
-import java.util.*;
-
 public class MinMovesEqual {
 
     public int minMoves(int[] nums) {

@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1044.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class LongestDuplicateSubstring {
 
@@ -9,7 +10,7 @@ public class LongestDuplicateSubstring {
     public String longestDupSubstring(String s) {
         int lo = 0, hi = s.length() - 1, start = 0;
         while (lo < hi) {
-            int length = (lo + hi + 1) / 2, at = duplicate(s, length);
+            int length = (lo + hi + 1) >>> 1, at = duplicate(s, length);
             if (at < 0) hi = length - 1;
             else {
                 lo = length;

@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p2034.v2;
 
-import java.util.*;
+import java.util.TreeMap;
 
 public class StockPrice {
 

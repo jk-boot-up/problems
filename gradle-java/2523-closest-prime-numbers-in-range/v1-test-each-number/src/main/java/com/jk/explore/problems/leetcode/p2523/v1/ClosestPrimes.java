@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2523.v1;
 
-import java.util.*;
-
 public class ClosestPrimes {
 
     public int[] closestPrimes(int left, int right) {

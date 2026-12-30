@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0974.v1;
 
-import java.util.*;
-
 public class SubarraysDivisibleByK {
 
     public int subarraysDivByK(int[] nums, int k) {

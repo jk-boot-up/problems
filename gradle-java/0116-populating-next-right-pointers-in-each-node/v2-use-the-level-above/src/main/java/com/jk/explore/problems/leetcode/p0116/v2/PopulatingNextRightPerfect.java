@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0116.v2;
 
-import java.util.*;
-
 public class PopulatingNextRightPerfect {
 
     /** Tree node with a next pointer. */

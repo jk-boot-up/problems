@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0520.v2;
 
-import java.util.*;
-
 public class DetectCapital {
 
     public boolean detectCapitalUse(String word) {

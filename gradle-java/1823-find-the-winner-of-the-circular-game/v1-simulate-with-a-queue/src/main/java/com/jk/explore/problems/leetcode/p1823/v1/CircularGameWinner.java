@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1823.v1;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class CircularGameWinner {
 

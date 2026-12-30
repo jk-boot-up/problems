@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0058.v2;
 
-import java.util.*;
-
 public class LengthOfLastWord {
 
     public int lengthOfLastWord(String s) {

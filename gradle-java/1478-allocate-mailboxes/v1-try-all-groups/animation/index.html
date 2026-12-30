@@ -235,7 +235,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1478.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class AllocateMailboxes {
 
@@ -252,7 +252,7 @@ public class AllocateMailboxes {
         for (int to = from; to &lt; h.length; to++) {
             int rest = serve(h, to + 1, k - 1);
             if (rest == Integer.MAX_VALUE) continue;
-            int median = h[(from + to) / 2];
+            int median = h[(from + to) &gt;&gt;&gt; 1];
             for (int i = from; i &lt;= to; i++) rest += Math.abs(h[i] - median);
             best = Math.min(best, rest);
         }

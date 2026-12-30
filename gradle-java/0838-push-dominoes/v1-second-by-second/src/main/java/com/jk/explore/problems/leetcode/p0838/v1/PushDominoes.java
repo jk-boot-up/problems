@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0838.v1;
 
-import java.util.*;
-
 public class PushDominoes {
 
     public String pushDominoes(String dominoes) {

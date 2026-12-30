@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0881.v2;
 
-import java.util.*;
-
 public class BoatsToSavePeople {
 
     public int numRescueBoats(int[] people, int limit) {

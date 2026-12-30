@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1833.v2;
 
-import java.util.*;
-
 public class IceCreamBars {
 
     public int maxIceCream(int[] costs, int coins) {

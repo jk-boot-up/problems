@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0725.v2;
 
-import java.util.*;
-
 public class SplitListToParts {
 
     public ListNode[] splitListToParts(ListNode head, int k) {

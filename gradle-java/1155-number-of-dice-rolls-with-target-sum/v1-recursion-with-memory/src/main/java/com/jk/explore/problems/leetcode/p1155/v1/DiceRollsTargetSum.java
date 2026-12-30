@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1155.v1;
 
-import java.util.*;
-
 public class DiceRollsTargetSum {
 
     public int numRollsToTarget(int n, int k, int target) {

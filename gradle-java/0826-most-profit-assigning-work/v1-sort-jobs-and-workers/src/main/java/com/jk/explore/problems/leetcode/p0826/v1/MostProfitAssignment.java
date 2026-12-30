@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0826.v1;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.Comparator;
 
 public class MostProfitAssignment {
 

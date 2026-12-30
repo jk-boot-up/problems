@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2074.v2;
 
-import java.util.*;
-
 public class ReverseEvenLengthGroups {
 
     public ListNode reverseEvenLengthGroups(ListNode head) {

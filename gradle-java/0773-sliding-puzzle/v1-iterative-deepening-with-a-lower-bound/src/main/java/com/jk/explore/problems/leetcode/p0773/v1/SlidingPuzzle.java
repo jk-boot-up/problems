@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0773.v1;
 
-import java.util.*;
-
 public class SlidingPuzzle {
 
     private static final int[][] NEXT = {{1, 3}, {0, 2, 4}, {1, 5}, {0, 4}, {1, 3, 5}, {2, 4}};

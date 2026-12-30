@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3499.v2;
 
-import java.util.*;
-
 public class ActiveSectionTrade {
 
     public int maxActiveSectionsAfterTrade(String s) {

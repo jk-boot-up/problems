@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0461.v1;
 
-import java.util.*;
-
 public class HammingDistance {
 
     public int hammingDistance(int x, int y) {

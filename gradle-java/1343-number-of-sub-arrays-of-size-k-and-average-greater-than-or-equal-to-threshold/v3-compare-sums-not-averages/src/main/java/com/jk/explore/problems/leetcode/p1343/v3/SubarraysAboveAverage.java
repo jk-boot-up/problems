@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1343.v3;
 
-import java.util.*;
-
 public class SubarraysAboveAverage {
 
     public int numOfSubarrays(int[] arr, int k, int threshold) {

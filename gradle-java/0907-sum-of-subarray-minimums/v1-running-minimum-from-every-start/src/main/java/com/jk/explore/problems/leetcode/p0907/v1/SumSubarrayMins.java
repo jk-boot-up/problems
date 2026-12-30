@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0907.v1;
 
-import java.util.*;
-
 public class SumSubarrayMins {
 
     public int sumSubarrayMins(int[] arr) {

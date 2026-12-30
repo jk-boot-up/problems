@@ -1,6 +1,9 @@
 package com.jk.explore.problems.leetcode.p2065.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.PriorityQueue;
 
 public class MaximumPathQuality {
 
@@ -20,7 +23,7 @@ public class MaximumPathQuality {
         }
         home = new int[n];
         Arrays.fill(home, Integer.MAX_VALUE / 2);
-        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[1] - b[1]);
+        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
         queue.add(new int[]{0, 0});
         while (!queue.isEmpty()) {
             int[] top = queue.poll();

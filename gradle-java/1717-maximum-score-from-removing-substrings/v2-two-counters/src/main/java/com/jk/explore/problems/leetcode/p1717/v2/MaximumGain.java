@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1717.v2;
 
-import java.util.*;
-
 public class MaximumGain {
 
     public int maximumGain(String s, int x, int y) {

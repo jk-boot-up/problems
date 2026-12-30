@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0072.v1;
 
-import java.util.*;
-
 public class EditDistance {
 
     public int minDistance(String word1, String word2) {

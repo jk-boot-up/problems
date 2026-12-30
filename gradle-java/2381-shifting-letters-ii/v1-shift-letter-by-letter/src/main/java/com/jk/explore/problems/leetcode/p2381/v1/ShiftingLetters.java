@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2381.v1;
 
-import java.util.*;
-
 public class ShiftingLetters {
 
     public String shiftingLetters(String s, int[][] shifts) {

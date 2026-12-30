@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2300.v1;
 
-import java.util.*;
-
 public class SuccessfulPairs {
 
     public int[] successfulPairs(int[] spells, int[] potions, long success) {

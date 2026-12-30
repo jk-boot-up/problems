@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2560.v2;
 
-import java.util.*;
-
 public class HouseRobberFour {
 
     public int minCapability(int[] nums, int k) {

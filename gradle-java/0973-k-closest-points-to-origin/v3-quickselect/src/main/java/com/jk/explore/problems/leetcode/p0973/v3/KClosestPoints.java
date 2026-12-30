@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0973.v3;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.Random;
 
 public class KClosestPoints {
 

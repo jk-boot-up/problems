@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2466.v1;
 
-import java.util.*;
-
 public class CountGoodStrings {
 
     private int low, high, zero, one;

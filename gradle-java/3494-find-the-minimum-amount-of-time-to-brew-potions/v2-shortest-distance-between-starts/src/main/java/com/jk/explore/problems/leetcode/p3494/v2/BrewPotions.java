@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3494.v2;
 
-import java.util.*;
-
 public class BrewPotions {
 
     public long minTime(int[] skill, int[] mana) {

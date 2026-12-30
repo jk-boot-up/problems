@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0679.v2;
 
-import java.util.*;
-
 public class TwentyFourGame {
 
     public boolean judgePoint24(int[] cards) {

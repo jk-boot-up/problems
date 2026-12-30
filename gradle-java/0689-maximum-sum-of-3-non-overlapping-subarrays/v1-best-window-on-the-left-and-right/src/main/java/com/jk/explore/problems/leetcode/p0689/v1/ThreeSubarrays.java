@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0689.v1;
 
-import java.util.*;
-
 public class ThreeSubarrays {
 
     public int[] maxSumOfThreeSubarrays(int[] nums, int k) {

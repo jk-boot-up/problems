@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0788.v1;
 
-import java.util.*;
-
 public class RotatedDigits {
 
     public int rotatedDigits(int n) {

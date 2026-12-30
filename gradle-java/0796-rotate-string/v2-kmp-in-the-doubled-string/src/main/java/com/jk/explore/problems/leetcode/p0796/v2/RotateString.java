@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0796.v2;
 
-import java.util.*;
-
 public class RotateString {
 
     public boolean rotateString(String s, String goal) {

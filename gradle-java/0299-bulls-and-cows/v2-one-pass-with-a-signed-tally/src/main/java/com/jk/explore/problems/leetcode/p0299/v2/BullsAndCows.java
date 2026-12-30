@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0299.v2;
 
-import java.util.*;
-
 public class BullsAndCows {
 
     public String getHint(String secret, String guess) {

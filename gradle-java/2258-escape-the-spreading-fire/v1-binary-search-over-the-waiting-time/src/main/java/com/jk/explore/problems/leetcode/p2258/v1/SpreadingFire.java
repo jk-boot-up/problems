@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p2258.v1;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class SpreadingFire {
 
@@ -10,7 +11,7 @@ public class SpreadingFire {
         if (arrives(grid, fire, cells)) return 1_000_000_000;
         int lo = -1, hi = cells - 1;
         while (lo < hi) {
-            int mid = (lo + hi + 1) >> 1;
+            int mid = (lo + hi + 1) >>> 1;
             if (arrives(grid, fire, mid)) lo = mid;
             else hi = mid - 1;
         }

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0059.v2;
 
-import java.util.*;
-
 public class SpiralMatrixII {
 
     public int[][] generateMatrix(int n) {

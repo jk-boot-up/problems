@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1749.v3;
 
-import java.util.*;
-
 public class MaximumAbsoluteSum {
 
     public int maxAbsoluteSum(int[] nums) {

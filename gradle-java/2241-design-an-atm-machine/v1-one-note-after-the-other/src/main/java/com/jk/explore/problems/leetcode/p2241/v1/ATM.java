@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2241.v1;
 
-import java.util.*;
-
 public class ATM {
 
     private static final int[] VALUE = {20, 50, 100, 200, 500};

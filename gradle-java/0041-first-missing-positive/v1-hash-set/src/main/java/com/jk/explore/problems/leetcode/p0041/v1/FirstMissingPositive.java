@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0041.v1;
 
-import java.util.*;
-
 public class FirstMissingPositive {
 
     public int firstMissingPositive(int[] nums) {

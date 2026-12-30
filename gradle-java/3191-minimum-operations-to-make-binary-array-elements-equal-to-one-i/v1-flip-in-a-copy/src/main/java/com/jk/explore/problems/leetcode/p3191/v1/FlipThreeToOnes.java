@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3191.v1;
 
-import java.util.*;
-
 public class FlipThreeToOnes {
 
     public int minOperations(int[] nums) {

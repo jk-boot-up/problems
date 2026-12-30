@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0111.v1;
 
-import java.util.*;
-
 public class MinimumDepth {
 
     public int minDepth(TreeNode root) {

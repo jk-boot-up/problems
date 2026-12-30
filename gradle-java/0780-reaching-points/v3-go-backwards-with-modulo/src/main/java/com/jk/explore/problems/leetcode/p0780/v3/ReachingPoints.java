@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0780.v3;
 
-import java.util.*;
-
 public class ReachingPoints {
 
     public boolean reachingPoints(int sx, int sy, int tx, int ty) {

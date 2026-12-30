@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0649.v1;
 
-import java.util.*;
-
 public class Dota2Senate {
 
     public String predictPartyVictory(String senate) {

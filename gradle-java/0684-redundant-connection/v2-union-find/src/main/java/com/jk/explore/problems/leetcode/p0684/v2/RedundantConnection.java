@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0684.v2;
 
-import java.util.*;
-
 public class RedundantConnection {
 
     private int[] parent, size;

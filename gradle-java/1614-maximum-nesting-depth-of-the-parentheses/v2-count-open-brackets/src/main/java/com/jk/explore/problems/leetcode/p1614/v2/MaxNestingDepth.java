@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1614.v2;
 
-import java.util.*;
-
 public class MaxNestingDepth {
 
     public int maxDepth(String s) {

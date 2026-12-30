@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2210.v1;
 
-import java.util.*;
-
 public class HillsAndValleys {
 
     public int countHillValley(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2965.v2;
 
-import java.util.*;
-
 public class MissingAndRepeated {
 
     public int[] findMissingAndRepeatedValues(int[][] grid) {

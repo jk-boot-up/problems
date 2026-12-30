@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0206.v1;
 
-import java.util.*;
-
 public class ReverseLinkedList {
 
     public ListNode reverseList(ListNode head) {

@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p3399.v1;
 
-import java.util.*;
+import java.util.PriorityQueue;
 
 public class ShortestIdenticalRun {
 
@@ -8,7 +8,7 @@ public class ShortestIdenticalRun {
         int n = s.length(), odd = 0;
         for (int i = 0; i < n; i++) if ((s.charAt(i) - '0') != i % 2) odd++;
         if (Math.min(odd, n - odd) <= numOps) return 1;
-        PriorityQueue<int[]> groups = new PriorityQueue<>((a, b) -> b[0] - a[0]); // longest piece, group length, pieces
+        PriorityQueue<int[]> groups = new PriorityQueue<>((a, b) -> Integer.compare(b[0], a[0])); // longest piece, group length, pieces
         for (int i = 1, from = 0; i <= n; i++) {
             if (i < n && s.charAt(i) == s.charAt(from)) continue;
             groups.add(new int[]{i - from, i - from, 1});

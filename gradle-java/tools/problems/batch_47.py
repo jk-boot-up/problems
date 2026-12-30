@@ -678,7 +678,7 @@ public class LongestHappyString {
         StringBuilder sb = new StringBuilder();
         while (true) {
             Integer[] order = {0, 1, 2};
-            Arrays.sort(order, (x, y) -> left[y] - left[x]);
+            Arrays.sort(order, (x, y) -> Integer.compare(left[y], left[x]));
             boolean placed = false;
             for (int i : order) {
                 if (left[i] == 0) break;

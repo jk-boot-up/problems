@@ -920,7 +920,7 @@ public class PositiveNegativeCount {
     private int firstAtLeast(int[] nums, int target) {
         int lo = 0, hi = nums.length;
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (nums[mid] >= target) hi = mid;
             else lo = mid + 1;
         }
@@ -1208,7 +1208,7 @@ public class RepairCars {
     public long repairCars(int[] ranks, int cars) {
         long lo = 1, hi = (long) ranks[0] * cars * cars;
         while (lo < hi) {
-            long time = (lo + hi) / 2, repaired = 0;
+            long time = (lo + hi) >>> 1, repaired = 0;
             for (int r : ranks) repaired += (long) Math.sqrt((double) (time / r));
             if (repaired >= cars) hi = time;
             else lo = time + 1;

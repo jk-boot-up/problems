@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1217.v2;
 
-import java.util.*;
-
 public class MoveChips {
 
     public int minCostToMoveChips(int[] position) {

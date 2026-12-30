@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1572.v2;
 
-import java.util.*;
-
 public class MatrixDiagonalSum {
 
     public int diagonalSum(int[][] mat) {

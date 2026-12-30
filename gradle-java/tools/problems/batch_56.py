@@ -599,7 +599,7 @@ java=r'''
 public class SlidingWindowMedian {
 
     public double[] medianSlidingWindow(int[] nums, int k) {
-        Comparator<Integer> byValue = (a, b) -> nums[a] != nums[b] ? Integer.compare(nums[a], nums[b]) : a - b;
+        Comparator<Integer> byValue = (a, b) -> nums[a] != nums[b] ? Integer.compare(nums[a], nums[b]) : Integer.compare(a, b);
         TreeSet<Integer> low = new TreeSet<>(byValue), high = new TreeSet<>(byValue);
         double[] medians = new double[nums.length - k + 1];
         for (int i = 0; i < nums.length; i++) {
@@ -1243,7 +1243,7 @@ public class SafestPathInGrid {
                 queue.add(new int[]{r, c});
             }
         }
-        PriorityQueue<int[]> heap = new PriorityQueue<>((a, b) -> b[2] - a[2]);
+        PriorityQueue<int[]> heap = new PriorityQueue<>((a, b) -> Integer.compare(b[2], a[2]));
         boolean[][] seen = new boolean[n][n];
         heap.add(new int[]{0, 0, far[0][0]});
         seen[0][0] = true;

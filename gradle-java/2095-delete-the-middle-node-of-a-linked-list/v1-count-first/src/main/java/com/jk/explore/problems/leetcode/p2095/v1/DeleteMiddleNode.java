@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2095.v1;
 
-import java.util.*;
-
 public class DeleteMiddleNode {
 
     public ListNode deleteMiddle(ListNode head) {

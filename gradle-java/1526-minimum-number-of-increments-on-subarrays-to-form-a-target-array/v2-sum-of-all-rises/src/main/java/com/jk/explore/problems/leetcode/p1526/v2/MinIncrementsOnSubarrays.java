@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1526.v2;
 
-import java.util.*;
-
 public class MinIncrementsOnSubarrays {
 
     public int minNumberOperations(int[] target) {

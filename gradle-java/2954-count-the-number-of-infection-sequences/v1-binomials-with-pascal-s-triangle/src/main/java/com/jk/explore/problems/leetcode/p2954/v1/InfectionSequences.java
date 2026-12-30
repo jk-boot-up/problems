@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2954.v1;
 
-import java.util.*;
-
 public class InfectionSequences {
 
     public int numberOfSequence(int n, int[] sick) {

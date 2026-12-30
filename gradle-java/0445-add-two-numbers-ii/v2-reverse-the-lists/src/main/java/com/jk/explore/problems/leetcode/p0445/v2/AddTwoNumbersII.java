@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0445.v2;
 
-import java.util.*;
-
 public class AddTwoNumbersII {
 
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {

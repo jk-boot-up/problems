@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2366.v2;
 
-import java.util.*;
-
 public class MinimumReplacements {
 
     public long minimumReplacement(int[] nums) {

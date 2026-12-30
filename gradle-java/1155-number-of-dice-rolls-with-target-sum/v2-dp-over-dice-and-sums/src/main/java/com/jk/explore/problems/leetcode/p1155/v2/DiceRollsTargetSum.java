@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1155.v2;
 
-import java.util.*;
-
 public class DiceRollsTargetSum {
 
     private static final int MOD = 1_000_000_007;

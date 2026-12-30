@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1010.v1;
 
-import java.util.*;
-
 public class PairsDivisibleBy60 {
 
     public int numPairsDivisibleBy60(int[] time) {

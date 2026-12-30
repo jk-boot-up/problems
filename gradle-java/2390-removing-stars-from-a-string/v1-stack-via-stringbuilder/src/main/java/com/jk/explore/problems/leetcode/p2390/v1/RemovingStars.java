@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2390.v1;
 
-import java.util.*;
-
 public class RemovingStars {
 
     public String removeStars(String s) {

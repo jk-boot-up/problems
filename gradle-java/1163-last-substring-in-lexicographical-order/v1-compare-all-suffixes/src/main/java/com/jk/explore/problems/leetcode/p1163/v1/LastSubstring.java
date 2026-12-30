@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1163.v1;
 
-import java.util.*;
-
 public class LastSubstring {
 
     public String lastSubstring(String s) {

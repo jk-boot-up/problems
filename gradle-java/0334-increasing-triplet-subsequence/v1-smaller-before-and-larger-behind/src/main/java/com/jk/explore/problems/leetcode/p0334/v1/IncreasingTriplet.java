@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0334.v1;
 
-import java.util.*;
-
 public class IncreasingTriplet {
 
     public boolean increasingTriplet(int[] nums) {

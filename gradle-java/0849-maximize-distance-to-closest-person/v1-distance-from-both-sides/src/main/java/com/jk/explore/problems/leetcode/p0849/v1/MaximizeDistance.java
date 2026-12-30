@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0849.v1;
 
-import java.util.*;
-
 public class MaximizeDistance {
 
     public int maxDistToClosest(int[] seats) {

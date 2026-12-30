@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2048.v2;
 
-import java.util.*;
-
 public class BalancedNumber {
 
     private final int[] count = new int[10];

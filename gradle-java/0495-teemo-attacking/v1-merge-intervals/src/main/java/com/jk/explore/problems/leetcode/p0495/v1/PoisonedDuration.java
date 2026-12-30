@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0495.v1;
 
-import java.util.*;
-
 public class PoisonedDuration {
 
     public int findPoisonedDuration(int[] timeSeries, int duration) {

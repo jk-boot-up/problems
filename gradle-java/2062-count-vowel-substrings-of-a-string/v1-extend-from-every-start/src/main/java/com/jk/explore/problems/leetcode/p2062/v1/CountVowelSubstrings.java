@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2062.v1;
 
-import java.util.*;
-
 public class CountVowelSubstrings {
 
     public int countVowelSubstrings(String word) {

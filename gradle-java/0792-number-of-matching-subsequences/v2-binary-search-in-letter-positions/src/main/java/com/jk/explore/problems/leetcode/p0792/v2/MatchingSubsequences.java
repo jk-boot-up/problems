@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0792.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class MatchingSubsequences {
 
@@ -15,7 +16,7 @@ public class MatchingSubsequences {
                 List<Integer> list = places.get(word.charAt(k) - 'a');
                 int lo = 0, hi = list.size();
                 while (lo < hi) {
-                    int mid = (lo + hi) / 2;
+                    int mid = (lo + hi) >>> 1;
                     if (list.get(mid) > last) hi = mid;
                     else lo = mid + 1;
                 }

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0766.v1;
 
-import java.util.*;
-
 public class ToeplitzMatrix {
 
     public boolean isToeplitzMatrix(int[][] matrix) {

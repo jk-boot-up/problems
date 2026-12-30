@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1436.v2;
 
-import java.util.*;
+import java.util.List;
 
 public class DestinationCity {
 

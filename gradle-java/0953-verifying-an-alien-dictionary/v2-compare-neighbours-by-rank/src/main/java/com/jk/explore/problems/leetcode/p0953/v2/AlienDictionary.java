@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0953.v2;
 
-import java.util.*;
-
 public class AlienDictionary {
 
     public boolean isAlienSorted(String[] words, String order) {

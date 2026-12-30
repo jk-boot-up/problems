@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0815.v1;
 
-import java.util.*;
-
 public class BusRoutes {
 
     public int numBusesToDestination(int[][] routes, int source, int target) {

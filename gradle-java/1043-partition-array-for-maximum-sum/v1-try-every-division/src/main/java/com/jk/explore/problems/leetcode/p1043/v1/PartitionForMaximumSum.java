@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1043.v1;
 
-import java.util.*;
-
 public class PartitionForMaximumSum {
 
     public int maxSumAfterPartitioning(int[] arr, int k) {

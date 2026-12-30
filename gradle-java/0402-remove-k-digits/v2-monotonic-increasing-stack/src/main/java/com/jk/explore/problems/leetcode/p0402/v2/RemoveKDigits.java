@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0402.v2;
 
-import java.util.*;
-
 public class RemoveKDigits {
 
     public String removeKdigits(String num, int k) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1781.v2;
 
-import java.util.*;
-
 public class SubstringBeauty {
 
     public int beautySum(String s) {

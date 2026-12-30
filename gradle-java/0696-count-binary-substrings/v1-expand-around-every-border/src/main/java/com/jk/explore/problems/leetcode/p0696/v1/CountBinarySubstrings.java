@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0696.v1;
 
-import java.util.*;
-
 public class CountBinarySubstrings {
 
     public int countBinarySubstrings(String s) {

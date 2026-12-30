@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1834.v1;
 
-import java.util.*;
-
 public class SingleThreadedCpu {
 
     public int[] getOrder(int[][] tasks) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0443.v2;
 
-import java.util.*;
-
 public class StringCompression {
 
     public int compress(char[] chars) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0375.v2;
 
-import java.util.*;
-
 public class GuessNumberTwo {
 
     public int getMoneyAmount(int n) {

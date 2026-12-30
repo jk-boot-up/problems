@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3445.v2;
 
-import java.util.*;
-
 public class FrequencyDifference {
 
     public int maxDifference(String s, int k) {

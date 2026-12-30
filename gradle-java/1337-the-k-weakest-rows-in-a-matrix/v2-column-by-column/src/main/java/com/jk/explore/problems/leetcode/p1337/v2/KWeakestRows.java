@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1337.v2;
 
-import java.util.*;
-
 public class KWeakestRows {
 
     public int[] kWeakestRows(int[][] mat, int k) {

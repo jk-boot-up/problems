@@ -235,7 +235,8 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1382.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class BalanceTree {
 
@@ -254,7 +255,7 @@ public class BalanceTree {
 
     private TreeNode build(List&lt;TreeNode&gt; sorted, int from, int to) {
         if (from &gt; to) return null;
-        int mid = (from + to) / 2;
+        int mid = (from + to) &gt;&gt;&gt; 1;
         TreeNode root = sorted.get(mid);
         root.left = build(sorted, from, mid - 1);
         root.right = build(sorted, mid + 1, to);

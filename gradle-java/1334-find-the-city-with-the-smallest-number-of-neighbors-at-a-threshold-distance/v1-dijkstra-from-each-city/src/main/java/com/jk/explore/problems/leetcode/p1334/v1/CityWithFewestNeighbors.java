@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p1334.v1;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.PriorityQueue;
 
 public class CityWithFewestNeighbors {
 
@@ -24,7 +26,7 @@ public class CityWithFewestNeighbors {
 
     private int reachable(List<List<int[]>> roads, int start, int limit) {
         boolean[] done = new boolean[roads.size()];
-        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> a[1] - b[1]);
+        PriorityQueue<int[]> queue = new PriorityQueue<>((a, b) -> Integer.compare(a[1], b[1]));
         queue.add(new int[]{start, 0});
         int found = -1; // the start itself does not count
         while (!queue.isEmpty()) {

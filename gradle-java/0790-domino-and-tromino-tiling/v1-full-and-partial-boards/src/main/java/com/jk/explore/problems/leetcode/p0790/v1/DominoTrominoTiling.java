@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0790.v1;
 
-import java.util.*;
-
 public class DominoTrominoTiling {
 
     public int numTilings(int n) {

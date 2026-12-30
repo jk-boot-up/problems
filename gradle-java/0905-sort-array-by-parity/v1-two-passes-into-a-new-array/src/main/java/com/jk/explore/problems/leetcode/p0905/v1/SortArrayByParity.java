@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0905.v1;
 
-import java.util.*;
-
 public class SortArrayByParity {
 
     public int[] sortArrayByParity(int[] nums) {

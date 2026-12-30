@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1299.v1;
 
-import java.util.*;
-
 public class ReplaceWithGreatestOnRight {
 
     public int[] replaceElements(int[] arr) {

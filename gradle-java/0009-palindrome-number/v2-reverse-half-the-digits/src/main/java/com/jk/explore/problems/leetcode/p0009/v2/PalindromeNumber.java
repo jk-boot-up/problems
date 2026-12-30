@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0009.v2;
 
-import java.util.*;
-
 public class PalindromeNumber {
 
     public boolean isPalindrome(int x) {

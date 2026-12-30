@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0617.v1;
 
-import java.util.*;
-
 public class MergeTwoBinaryTrees {
 
     public TreeNode mergeTrees(TreeNode root1, TreeNode root2) {

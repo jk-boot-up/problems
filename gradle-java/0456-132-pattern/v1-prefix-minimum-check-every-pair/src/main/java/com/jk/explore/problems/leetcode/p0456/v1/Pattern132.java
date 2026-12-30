@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0456.v1;
 
-import java.util.*;
-
 public class Pattern132 {
 
     public boolean find132pattern(int[] nums) {

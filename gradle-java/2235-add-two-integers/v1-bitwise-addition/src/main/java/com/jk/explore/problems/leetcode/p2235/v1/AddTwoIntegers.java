@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2235.v1;
 
-import java.util.*;
-
 public class AddTwoIntegers {
 
     public int sum(int num1, int num2) {

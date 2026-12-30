@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3005.v1;
 
-import java.util.*;
-
 public class MaxFrequencyElements {
 
     public int maxFrequencyElements(int[] nums) {

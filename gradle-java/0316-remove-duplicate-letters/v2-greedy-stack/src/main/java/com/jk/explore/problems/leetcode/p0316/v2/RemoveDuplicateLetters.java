@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0316.v2;
 
-import java.util.*;
-
 public class RemoveDuplicateLetters {
 
     public String removeDuplicateLetters(String s) {

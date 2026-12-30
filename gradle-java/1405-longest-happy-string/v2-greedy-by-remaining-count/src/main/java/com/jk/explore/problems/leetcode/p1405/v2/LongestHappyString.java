@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1405.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class LongestHappyString {
 
@@ -9,7 +9,7 @@ public class LongestHappyString {
         StringBuilder sb = new StringBuilder();
         while (true) {
             Integer[] order = {0, 1, 2};
-            Arrays.sort(order, (x, y) -> left[y] - left[x]);
+            Arrays.sort(order, (x, y) -> Integer.compare(left[y], left[x]));
             boolean placed = false;
             for (int i : order) {
                 if (left[i] == 0) break;

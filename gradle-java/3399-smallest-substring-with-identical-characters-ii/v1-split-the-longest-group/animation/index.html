@@ -236,7 +236,7 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p3399.v1;
 
-import java.util.*;
+import java.util.PriorityQueue;
 
 public class ShortestIdenticalRun {
 
@@ -244,7 +244,7 @@ public class ShortestIdenticalRun {
         int n = s.length(), odd = 0;
         for (int i = 0; i &lt; n; i++) if ((s.charAt(i) - &#x27;0&#x27;) != i % 2) odd++;
         if (Math.min(odd, n - odd) &lt;= numOps) return 1;
-        PriorityQueue&lt;int[]&gt; groups = new PriorityQueue&lt;&gt;((a, b) -&gt; b[0] - a[0]); // longest piece, group length, pieces
+        PriorityQueue&lt;int[]&gt; groups = new PriorityQueue&lt;&gt;((a, b) -&gt; Integer.compare(b[0], a[0])); // longest piece, group length, pieces
         for (int i = 1, from = 0; i &lt;= n; i++) {
             if (i &lt; n &amp;&amp; s.charAt(i) == s.charAt(from)) continue;
             groups.add(new int[]{i - from, i - from, 1});

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0874.v2;
 
-import java.util.*;
-
 public class WalkingRobot {
 
     public int robotSim(int[] commands, int[][] obstacles) {

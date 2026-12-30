@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0991.v2;
 
-import java.util.*;
-
 public class BrokenCalculator {
 
     public int brokenCalc(int startValue, int target) {

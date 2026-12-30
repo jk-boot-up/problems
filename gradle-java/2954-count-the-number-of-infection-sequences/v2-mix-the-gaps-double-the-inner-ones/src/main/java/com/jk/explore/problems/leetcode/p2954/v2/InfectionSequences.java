@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2954.v2;
 
-import java.util.*;
-
 public class InfectionSequences {
 
     private static final long MOD = 1_000_000_007;

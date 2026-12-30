@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0008.v2;
 
-import java.util.*;
-
 public class StringToInteger {
 
     private static final int START = 0, SIGN = 1, NUMBER = 2, END = 3;

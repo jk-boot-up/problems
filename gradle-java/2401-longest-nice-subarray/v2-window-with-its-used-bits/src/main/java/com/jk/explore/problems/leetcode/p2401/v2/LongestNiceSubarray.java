@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2401.v2;
 
-import java.util.*;
-
 public class LongestNiceSubarray {
 
     public int longestNiceSubarray(int[] nums) {

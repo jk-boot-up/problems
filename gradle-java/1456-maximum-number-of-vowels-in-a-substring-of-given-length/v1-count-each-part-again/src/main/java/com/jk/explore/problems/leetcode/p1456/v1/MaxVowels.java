@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1456.v1;
 
-import java.util.*;
-
 public class MaxVowels {
 
     public int maxVowels(String s, int k) {

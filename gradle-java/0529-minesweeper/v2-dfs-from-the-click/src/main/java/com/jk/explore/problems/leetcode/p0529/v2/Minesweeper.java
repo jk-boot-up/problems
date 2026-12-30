@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0529.v2;
 
-import java.util.*;
-
 public class Minesweeper {
 
     public char[][] updateBoard(char[][] board, int[] click) {

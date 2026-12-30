@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1669.v2;
 
-import java.util.*;
-
 public class MergeInBetween {
 
     public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0740.v2;
 
-import java.util.*;
-
 public class DeleteAndEarn {
 
     public int deleteAndEarn(int[] nums) {

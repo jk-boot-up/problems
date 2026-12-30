@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2251.v1;
 
-import java.util.*;
-
 public class FlowersInFullBloom {
 
     public int[] fullBloomFlowers(int[][] flowers, int[] people) {

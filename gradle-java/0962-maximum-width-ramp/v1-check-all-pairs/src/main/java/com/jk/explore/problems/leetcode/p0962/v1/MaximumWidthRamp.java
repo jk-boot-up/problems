@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0962.v1;
 
-import java.util.*;
-
 public class MaximumWidthRamp {
 
     public int maxWidthRamp(int[] nums) {

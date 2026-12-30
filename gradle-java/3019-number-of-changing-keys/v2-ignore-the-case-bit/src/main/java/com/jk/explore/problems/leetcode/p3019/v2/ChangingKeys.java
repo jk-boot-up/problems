@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3019.v2;
 
-import java.util.*;
-
 public class ChangingKeys {
 
     public int countKeyChanges(String s) {

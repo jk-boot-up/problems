@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0657.v2;
 
-import java.util.*;
-
 public class RobotReturnToOrigin {
 
     public boolean judgeCircle(String moves) {

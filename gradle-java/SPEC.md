@@ -23,6 +23,8 @@ Each problem has its own folder, `NNNN-slug/`, with a README holding the stateme
 
 * Java 25, Gradle 9.8.2, JUnit 6.
 * Solutions do not use `java.util.HashMap` or `HashSet`; they use the hand-written `MyHashMap` and `MyHashSet`.
+* Imports name each class; there is no `import java.util.*`.
+* Numbers are compared with `Integer.compare` or `Comparator.comparing…`, never by subtraction, and the middle of a range is `(lo + hi) >>> 1`: neither can overflow.
 * Tests cover the examples from the statement and edge cases. All variants of a problem pass the same tests.
 
 ### Complexity

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0142.v2;
 
-import java.util.*;
-
 public class LinkedListCycleII {
 
     public ListNode detectCycle(ListNode head) {

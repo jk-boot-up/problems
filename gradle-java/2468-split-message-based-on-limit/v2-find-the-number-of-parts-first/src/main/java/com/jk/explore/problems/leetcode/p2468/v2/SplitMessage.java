@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2468.v2;
 
-import java.util.*;
-
 public class SplitMessage {
 
     public String[] splitMessage(String message, int limit) {

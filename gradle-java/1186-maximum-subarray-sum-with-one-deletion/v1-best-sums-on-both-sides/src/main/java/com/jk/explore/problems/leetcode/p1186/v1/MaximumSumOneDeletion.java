@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1186.v1;
 
-import java.util.*;
-
 public class MaximumSumOneDeletion {
 
     public int maximumSum(int[] arr) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0917.v2;
 
-import java.util.*;
-
 public class ReverseOnlyLetters {
 
     public String reverseOnlyLetters(String s) {

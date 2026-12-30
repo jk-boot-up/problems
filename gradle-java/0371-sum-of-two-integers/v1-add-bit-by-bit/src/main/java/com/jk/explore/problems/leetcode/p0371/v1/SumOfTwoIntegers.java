@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0371.v1;
 
-import java.util.*;
-
 public class SumOfTwoIntegers {
 
     public int getSum(int a, int b) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0925.v2;
 
-import java.util.*;
-
 public class LongPressedName {
 
     public boolean isLongPressedName(String name, String typed) {

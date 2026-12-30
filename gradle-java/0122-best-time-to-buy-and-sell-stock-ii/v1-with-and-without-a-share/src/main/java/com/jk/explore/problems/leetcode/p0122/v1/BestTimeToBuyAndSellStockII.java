@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0122.v1;
 
-import java.util.*;
-
 public class BestTimeToBuyAndSellStockII {
 
     public int maxProfit(int[] prices) {

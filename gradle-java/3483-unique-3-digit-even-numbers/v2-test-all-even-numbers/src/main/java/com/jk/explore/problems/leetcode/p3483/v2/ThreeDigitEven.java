@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3483.v2;
 
-import java.util.*;
-
 public class ThreeDigitEven {
 
     public int totalNumbers(int[] digits) {

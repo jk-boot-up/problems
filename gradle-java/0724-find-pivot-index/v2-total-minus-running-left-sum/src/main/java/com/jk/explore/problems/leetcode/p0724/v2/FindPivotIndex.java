@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0724.v2;
 
-import java.util.*;
-
 public class FindPivotIndex {
 
     public int pivotIndex(int[] nums) {

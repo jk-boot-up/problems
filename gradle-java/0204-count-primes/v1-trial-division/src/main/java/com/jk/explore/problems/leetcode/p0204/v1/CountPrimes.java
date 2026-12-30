@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0204.v1;
 
-import java.util.*;
-
 public class CountPrimes {
 
     public int countPrimes(int n) {

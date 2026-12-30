@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p0950.v2;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Arrays;
+import java.util.Deque;
 
 public class RevealCardsIncreasing {
 

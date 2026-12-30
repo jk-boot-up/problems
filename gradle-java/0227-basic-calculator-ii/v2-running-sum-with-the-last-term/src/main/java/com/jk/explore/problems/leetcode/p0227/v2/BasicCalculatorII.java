@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0227.v2;
 
-import java.util.*;
-
 public class BasicCalculatorII {
 
     public int calculate(String s) {

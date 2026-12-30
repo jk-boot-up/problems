@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1922.v1;
 
-import java.util.*;
-
 public class CountGoodNumbers {
 
     public int countGoodNumbers(long n) {

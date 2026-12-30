@@ -1,6 +1,5 @@
 package com.jk.explore.problems.leetcode.p0127.v2;
 
-
 /**
  * A hash map written from scratch (no java.util.HashMap), showing the core idea:
  *

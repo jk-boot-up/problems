@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1888.v2;
 
-import java.util.*;
-
 public class AlternatingRotation {
 
     public int minFlips(String s) {

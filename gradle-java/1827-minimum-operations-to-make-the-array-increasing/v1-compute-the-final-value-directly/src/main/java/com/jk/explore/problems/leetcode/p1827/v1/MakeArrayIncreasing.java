@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1827.v1;
 
-import java.util.*;
-
 public class MakeArrayIncreasing {
 
     public int minOperations(int[] nums) {

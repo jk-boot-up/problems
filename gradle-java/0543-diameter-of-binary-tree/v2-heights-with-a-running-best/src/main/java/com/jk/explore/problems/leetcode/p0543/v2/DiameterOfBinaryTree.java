@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0543.v2;
 
-import java.util.*;
-
 public class DiameterOfBinaryTree {
 
     private int best;

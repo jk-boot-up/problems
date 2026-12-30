@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0541.v2;
 
-import java.util.*;
-
 public class ReverseStringTwo {
 
     public String reverseStr(String s, int k) {

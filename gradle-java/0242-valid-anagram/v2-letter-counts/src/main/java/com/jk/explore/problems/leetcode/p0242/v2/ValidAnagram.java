@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0242.v2;
 
-import java.util.*;
-
 public class ValidAnagram {
 
     public boolean isAnagram(String s, String t) {

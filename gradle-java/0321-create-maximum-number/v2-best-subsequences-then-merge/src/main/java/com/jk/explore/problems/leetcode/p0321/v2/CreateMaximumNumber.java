@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0321.v2;
 
-import java.util.*;
-
 public class CreateMaximumNumber {
 
     public int[] maxNumber(int[] nums1, int[] nums2, int k) {

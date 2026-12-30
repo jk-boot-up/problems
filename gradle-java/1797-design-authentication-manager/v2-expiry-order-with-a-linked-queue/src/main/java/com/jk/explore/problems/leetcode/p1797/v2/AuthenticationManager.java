@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1797.v2;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class AuthenticationManager {
 

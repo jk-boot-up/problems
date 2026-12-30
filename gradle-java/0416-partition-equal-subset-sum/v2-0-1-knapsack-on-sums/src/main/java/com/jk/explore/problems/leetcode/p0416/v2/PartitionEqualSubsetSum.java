@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0416.v2;
 
-import java.util.*;
-
 public class PartitionEqualSubsetSum {
 
     public boolean canPartition(int[] nums) {

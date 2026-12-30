@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0475.v3;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class Heaters {
 

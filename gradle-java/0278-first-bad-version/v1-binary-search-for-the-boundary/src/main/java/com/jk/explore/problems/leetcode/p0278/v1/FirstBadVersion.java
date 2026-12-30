@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0278.v1;
 
-import java.util.*;
-
 public class FirstBadVersion {
 
     private final java.util.function.IntPredicate isBadVersion;

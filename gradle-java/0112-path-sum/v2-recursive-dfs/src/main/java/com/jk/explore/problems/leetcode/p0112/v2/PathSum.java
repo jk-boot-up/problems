@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0112.v2;
 
-import java.util.*;
-
 public class PathSum {
 
     public boolean hasPathSum(TreeNode root, int targetSum) {

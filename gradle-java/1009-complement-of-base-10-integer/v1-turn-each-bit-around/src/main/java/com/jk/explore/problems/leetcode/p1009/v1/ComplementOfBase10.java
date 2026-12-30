@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1009.v1;
 
-import java.util.*;
-
 public class ComplementOfBase10 {
 
     public int bitwiseComplement(int n) {

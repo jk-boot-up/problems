@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0337.v1;
 
-import java.util.*;
-
 public class HouseRobberIII {
 
     public int rob(TreeNode root) {

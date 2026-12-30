@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2657.v2;
 
-import java.util.*;
-
 public class PrefixCommonArray {
 
     public int[] findThePrefixCommonArray(int[] A, int[] B) {

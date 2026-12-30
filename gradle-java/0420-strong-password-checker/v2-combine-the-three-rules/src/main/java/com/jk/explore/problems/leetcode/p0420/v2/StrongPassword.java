@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0420.v2;
 
-import java.util.*;
-
 public class StrongPassword {
 
     public int strongPasswordChecker(String password) {

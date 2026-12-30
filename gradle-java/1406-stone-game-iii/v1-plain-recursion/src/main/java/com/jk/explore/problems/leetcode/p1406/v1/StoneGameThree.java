@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1406.v1;
 
-import java.util.*;
-
 public class StoneGameThree {
 
     public String stoneGameIII(int[] stoneValue) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0345.v2;
 
-import java.util.*;
-
 public class ReverseVowels {
 
     private static boolean vowel(char c) {

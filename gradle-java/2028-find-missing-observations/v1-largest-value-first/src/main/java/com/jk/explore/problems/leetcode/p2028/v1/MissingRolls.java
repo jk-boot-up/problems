@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2028.v1;
 
-import java.util.*;
-
 public class MissingRolls {
 
     public int[] missingRolls(int[] rolls, int mean, int n) {

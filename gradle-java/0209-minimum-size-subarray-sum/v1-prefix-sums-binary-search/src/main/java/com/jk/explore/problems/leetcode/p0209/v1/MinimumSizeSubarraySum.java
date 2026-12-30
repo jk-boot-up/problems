@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0209.v1;
 
-import java.util.*;
-
 public class MinimumSizeSubarraySum {
 
     public int minSubArrayLen(int target, int[] nums) {

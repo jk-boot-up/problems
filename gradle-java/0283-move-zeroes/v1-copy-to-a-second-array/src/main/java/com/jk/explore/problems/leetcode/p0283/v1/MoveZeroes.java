@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0283.v1;
 
-import java.util.*;
-
 public class MoveZeroes {
 
     public void moveZeroes(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1372.v2;
 
-import java.util.*;
-
 public class LongestZigZag {
 
     private int best;

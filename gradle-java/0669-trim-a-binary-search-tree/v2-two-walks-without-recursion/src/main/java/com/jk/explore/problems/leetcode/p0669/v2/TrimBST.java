@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0669.v2;
 
-import java.util.*;
-
 public class TrimBST {
 
     public TreeNode trimBST(TreeNode root, int low, int high) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1356.v1;
 
-import java.util.*;
-
 public class SortByBits {
 
     public int[] sortByBits(int[] arr) {

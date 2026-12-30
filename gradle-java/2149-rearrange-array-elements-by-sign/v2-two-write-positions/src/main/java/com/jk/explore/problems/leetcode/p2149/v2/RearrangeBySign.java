@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2149.v2;
 
-import java.util.*;
-
 public class RearrangeBySign {
 
     public int[] rearrangeArray(int[] nums) {

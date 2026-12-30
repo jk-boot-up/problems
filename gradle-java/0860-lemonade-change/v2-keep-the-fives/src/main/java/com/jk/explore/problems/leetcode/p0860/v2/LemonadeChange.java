@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0860.v2;
 
-import java.util.*;
-
 public class LemonadeChange {
 
     public boolean lemonadeChange(int[] bills) {

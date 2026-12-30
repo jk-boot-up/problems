@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1534.v1;
 
-import java.util.*;
-
 public class GoodTriplets {
 
     public int countGoodTriplets(int[] arr, int a, int b, int c) {

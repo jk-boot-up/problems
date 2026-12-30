@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1743.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class RestoreArrayFromPairs {
 

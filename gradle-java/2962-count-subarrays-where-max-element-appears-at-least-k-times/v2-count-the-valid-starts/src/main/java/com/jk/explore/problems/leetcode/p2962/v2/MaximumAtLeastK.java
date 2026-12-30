@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2962.v2;
 
-import java.util.*;
-
 public class MaximumAtLeastK {
 
     public long countSubarrays(int[] nums, int k) {

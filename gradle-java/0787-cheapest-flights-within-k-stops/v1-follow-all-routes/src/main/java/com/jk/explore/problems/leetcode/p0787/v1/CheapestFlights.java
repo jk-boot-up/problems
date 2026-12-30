@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0787.v1;
 
-import java.util.*;
-
 public class CheapestFlights {
 
     public int findCheapestPrice(int n, int[][] flights, int src, int dst, int k) {

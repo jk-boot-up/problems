@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0868.v2;
 
-import java.util.*;
-
 public class BinaryGap {
 
     public int binaryGap(int n) {

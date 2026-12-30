@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0127.v2;
 
-import java.util.*;
+import java.util.List;
 
 public class WordLadder {
 

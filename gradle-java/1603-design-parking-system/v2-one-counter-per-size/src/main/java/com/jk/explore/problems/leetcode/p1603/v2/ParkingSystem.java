@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1603.v2;
 
-import java.util.*;
-
 public class ParkingSystem {
 
     private final int[] free;

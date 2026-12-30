@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1478.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class AllocateMailboxes {
 
@@ -17,7 +17,7 @@ public class AllocateMailboxes {
         for (int to = from; to < h.length; to++) {
             int rest = serve(h, to + 1, k - 1);
             if (rest == Integer.MAX_VALUE) continue;
-            int median = h[(from + to) / 2];
+            int median = h[(from + to) >>> 1];
             for (int i = from; i <= to; i++) rest += Math.abs(h[i] - median);
             best = Math.min(best, rest);
         }

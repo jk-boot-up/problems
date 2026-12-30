@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2016.v1;
 
-import java.util.*;
-
 public class MaximumIncrease {
 
     public int maximumDifference(int[] nums) {

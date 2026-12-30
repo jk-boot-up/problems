@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1802.v1;
 
-import java.util.*;
-
 public class BoundedArrayMaximum {
 
     public int maxValue(int n, int index, int maxSum) {

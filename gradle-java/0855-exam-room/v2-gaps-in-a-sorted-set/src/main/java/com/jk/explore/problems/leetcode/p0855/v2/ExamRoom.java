@@ -1,12 +1,12 @@
 package com.jk.explore.problems.leetcode.p0855.v2;
 
-import java.util.*;
+import java.util.TreeSet;
 
 public class ExamRoom {
 
     private final int n;
     private final TreeSet<Integer> students = new TreeSet<>();
-    private final TreeSet<int[]> gaps = new TreeSet<>((x, y) -> distance(x) != distance(y) ? distance(y) - distance(x) : x[0] - y[0]);
+    private final TreeSet<int[]> gaps = new TreeSet<>((x, y) -> distance(x) != distance(y) ? Integer.compare(distance(y), distance(x)) : Integer.compare(x[0], y[0]));
 
     public ExamRoom(int n) {
         this.n = n;

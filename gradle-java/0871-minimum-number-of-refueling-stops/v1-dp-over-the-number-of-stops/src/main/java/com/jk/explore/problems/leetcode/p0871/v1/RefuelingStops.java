@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0871.v1;
 
-import java.util.*;
-
 public class RefuelingStops {
 
     public int minRefuelStops(int target, int startFuel, int[][] stations) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2448.v2;
 
-import java.util.*;
-
 public class MinCostToEqualize {
 
     public long minCost(int[] nums, int[] cost) {
@@ -11,7 +9,7 @@ public class MinCostToEqualize {
             hi = Math.max(hi, x);
         }
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (total(nums, cost, mid) > total(nums, cost, mid + 1)) lo = mid + 1;
             else hi = mid;
         }

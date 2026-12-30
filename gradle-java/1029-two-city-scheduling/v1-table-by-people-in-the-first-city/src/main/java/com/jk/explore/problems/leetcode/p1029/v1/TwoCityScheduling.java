@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1029.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class TwoCityScheduling {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3090.v1;
 
-import java.util.*;
-
 public class MaxLengthTwoOccurrences {
 
     public int maximumLengthSubstring(String s) {

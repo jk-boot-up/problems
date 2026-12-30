@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1390.v1;
 
-import java.util.*;
-
 public class FourDivisors {
 
     public int sumFourDivisors(int[] nums) {

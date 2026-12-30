@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0062.v1;
 
-import java.util.*;
-
 public class UniquePaths {
 
     public int uniquePaths(int m, int n) {

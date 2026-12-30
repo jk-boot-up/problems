@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3010.v2;
 
-import java.util.*;
-
 public class ThreePartsMinimumCost {
 
     public int minimumCost(int[] nums) {

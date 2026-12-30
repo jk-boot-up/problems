@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1206.v1;
 
-import java.util.*;
-
 public class Skiplist {
 
     private static class Node {

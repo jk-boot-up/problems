@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1463.v1;
 
-import java.util.*;
-
 public class CherryPickupTwo {
 
     private int[][] grid;

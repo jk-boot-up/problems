@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0217.v2;
 
-import java.util.*;
-
 public class ContainsDuplicate {
 
     public boolean containsDuplicate(int[] nums) {

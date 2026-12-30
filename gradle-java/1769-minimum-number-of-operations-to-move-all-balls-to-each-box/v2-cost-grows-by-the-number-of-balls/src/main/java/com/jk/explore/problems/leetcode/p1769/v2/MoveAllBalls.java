@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1769.v2;
 
-import java.util.*;
-
 public class MoveAllBalls {
 
     public int[] minOperations(String boxes) {

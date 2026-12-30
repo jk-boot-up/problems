@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0990.v2;
 
-import java.util.*;
-
 public class EquationsPossible {
 
     public boolean equationsPossible(String[] equations) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1461.v2;
 
-import java.util.*;
-
 public class AllBinaryCodes {
 
     public boolean hasAllCodes(String s, int k) {

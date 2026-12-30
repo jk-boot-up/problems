@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1711.v1;
 
-import java.util.*;
-
 public class GoodMeals {
 
     public int countPairs(int[] deliciousness) {

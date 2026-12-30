@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0560.v1;
 
-import java.util.*;
-
 public class SubarraySumEqualsK {
 
     public int subarraySum(int[] nums, int k) {

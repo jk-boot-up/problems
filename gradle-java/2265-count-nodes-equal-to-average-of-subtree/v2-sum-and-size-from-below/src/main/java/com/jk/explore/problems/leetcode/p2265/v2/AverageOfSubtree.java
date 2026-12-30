@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2265.v2;
 
-import java.util.*;
-
 public class AverageOfSubtree {
 
     private int count;

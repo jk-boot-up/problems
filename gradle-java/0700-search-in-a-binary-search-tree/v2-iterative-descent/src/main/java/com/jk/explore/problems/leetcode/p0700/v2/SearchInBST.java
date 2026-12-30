@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0700.v2;
 
-import java.util.*;
-
 public class SearchInBST {
 
     public TreeNode searchBST(TreeNode root, int val) {

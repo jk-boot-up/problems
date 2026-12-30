@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0215.v3;
 
-import java.util.*;
+import java.util.Random;
 
 public class KthLargest {
 

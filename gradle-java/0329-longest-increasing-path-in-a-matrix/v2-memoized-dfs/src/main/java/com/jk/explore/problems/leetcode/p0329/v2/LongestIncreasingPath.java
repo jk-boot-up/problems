@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0329.v2;
 
-import java.util.*;
-
 public class LongestIncreasingPath {
 
     private static final int[][] DIRS = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};

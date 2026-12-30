@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1052.v1;
 
-import java.util.*;
-
 public class GrumpyBookstoreOwner {
 
     public int maxSatisfied(int[] customers, int[] grumpy, int minutes) {

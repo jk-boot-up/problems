@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1207.v2;
 
-import java.util.*;
-
 public class UniqueOccurrences {
 
     public boolean uniqueOccurrences(int[] arr) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1385.v1;
 
-import java.util.*;
-
 public class DistanceValue {
 
     public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {

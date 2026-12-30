@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1325.v1;
 
-import java.util.*;
-
 public class DeleteLeavesWithValue {
 
     private boolean changed;

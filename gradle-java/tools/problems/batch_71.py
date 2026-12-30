@@ -271,7 +271,7 @@ public class MinimumTripTime {
         for (int t : time) fastest = Math.min(fastest, t);
         long lo = fastest, hi = (long) fastest * totalTrips;
         while (lo < hi) {
-            long mid = (lo + hi) / 2, trips = 0;
+            long mid = (lo + hi) >>> 1, trips = 0;
             for (int t : time) trips += mid / t;
             if (trips >= totalTrips) hi = mid;
             else lo = mid + 1;
@@ -1741,7 +1741,7 @@ public class ValidSquare {
 
     public boolean validSquare(int[] p1, int[] p2, int[] p3, int[] p4) {
         int[][] p = {p1, p2, p3, p4};
-        Arrays.sort(p, (a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        Arrays.sort(p, (a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         int side = square(p[0], p[1]);
         return side > 0 && side == square(p[1], p[3]) && side == square(p[3], p[2]) && side == square(p[2], p[0])
                 && square(p[0], p[3]) == square(p[1], p[2]);
@@ -1886,7 +1886,7 @@ public class CountRangeSums {
 
     private int sort(long[] p, long[] buffer, int from, int to, int lower, int upper) {
         if (to - from < 2) return 0;
-        int mid = (from + to) / 2;
+        int mid = (from + to) >>> 1;
         int count = sort(p, buffer, from, mid, lower, upper) + sort(p, buffer, mid, to, lower, upper);
         for (int i = from, lo = mid, hi = mid; i < mid; i++) {
             while (lo < to && p[lo] - p[i] < lower) lo++;

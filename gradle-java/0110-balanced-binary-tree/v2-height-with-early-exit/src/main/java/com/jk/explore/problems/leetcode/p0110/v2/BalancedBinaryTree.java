@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0110.v2;
 
-import java.util.*;
-
 public class BalancedBinaryTree {
 
     public boolean isBalanced(TreeNode root) {

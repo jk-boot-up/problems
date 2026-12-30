@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0844.v1;
 
-import java.util.*;
-
 public class BackspaceStringCompare {
 
     public boolean backspaceCompare(String s, String t) {

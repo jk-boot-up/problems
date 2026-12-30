@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2081.v1;
 
-import java.util.*;
-
 public class MirrorNumbers {
 
     public long kMirror(int k, int n) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1044.v1;
 
-import java.util.*;
-
 public class LongestDuplicateSubstring {
 
     public String longestDupSubstring(String s) {

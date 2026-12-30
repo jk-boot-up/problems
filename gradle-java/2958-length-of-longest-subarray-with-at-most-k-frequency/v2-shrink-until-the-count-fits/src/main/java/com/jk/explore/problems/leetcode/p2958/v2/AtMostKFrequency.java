@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2958.v2;
 
-import java.util.*;
-
 public class AtMostKFrequency {
 
     public int maxSubarrayLength(int[] nums, int k) {

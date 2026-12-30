@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0098.v2;
 
-import java.util.*;
-
 public class ValidateBST {
 
     public boolean isValidBST(TreeNode root) {

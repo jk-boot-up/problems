@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1288.v1;
 
-import java.util.*;
-
 public class CoveredIntervals {
 
     public int removeCoveredIntervals(int[][] intervals) {

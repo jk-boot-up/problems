@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2520.v1;
 
-import java.util.*;
-
 public class DigitsThatDivide {
 
     public int countDigits(int num) {

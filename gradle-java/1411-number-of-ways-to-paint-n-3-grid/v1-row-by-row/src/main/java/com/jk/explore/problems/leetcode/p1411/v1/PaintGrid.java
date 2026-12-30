@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1411.v1;
 
-import java.util.*;
-
 public class PaintGrid {
 
     public int numOfWays(int n) {

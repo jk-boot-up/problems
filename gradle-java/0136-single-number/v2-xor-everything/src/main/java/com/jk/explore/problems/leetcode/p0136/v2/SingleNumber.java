@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0136.v2;
 
-import java.util.*;
-
 public class SingleNumber {
 
     public int singleNumber(int[] nums) {

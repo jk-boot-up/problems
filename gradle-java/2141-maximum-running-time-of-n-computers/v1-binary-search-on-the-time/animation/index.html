@@ -235,8 +235,6 @@ n = 2, [1,1,1,1] → 2</code></pre>
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p2141.v1;
 
-import java.util.*;
-
 public class MaxRunningTime {
 
     public long maxRunTime(int n, int[] batteries) {
@@ -244,7 +242,7 @@ public class MaxRunningTime {
         for (int b : batteries) hi += b;
         hi /= n;
         while (lo &lt; hi) {
-            long mid = (lo + hi + 1) / 2, usable = 0;
+            long mid = (lo + hi + 1) &gt;&gt;&gt; 1, usable = 0;
             for (int b : batteries) usable += Math.min(b, mid);
             if (usable &gt;= n * mid) lo = mid;
             else hi = mid - 1;

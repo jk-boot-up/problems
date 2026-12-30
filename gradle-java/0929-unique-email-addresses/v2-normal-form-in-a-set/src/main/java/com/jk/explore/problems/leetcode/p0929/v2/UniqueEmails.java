@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0929.v2;
 
-import java.util.*;
-
 public class UniqueEmails {
 
     public int numUniqueEmails(String[] emails) {

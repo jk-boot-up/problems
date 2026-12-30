@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0013.v1;
 
-import java.util.*;
-
 public class RomanToInteger {
 
     public int romanToInt(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2429.v2;
 
-import java.util.*;
-
 public class MinimizeXor {
 
     public int minimizeXor(int num1, int num2) {

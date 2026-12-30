@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0792.v1;
 
-import java.util.*;
-
 public class MatchingSubsequences {
 
     public int numMatchingSubseq(String s, String[] words) {

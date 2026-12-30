@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0805.v2;
 
-import java.util.*;
-
 public class SplitSameAverage {
 
     public boolean splitArraySameAverage(int[] nums) {

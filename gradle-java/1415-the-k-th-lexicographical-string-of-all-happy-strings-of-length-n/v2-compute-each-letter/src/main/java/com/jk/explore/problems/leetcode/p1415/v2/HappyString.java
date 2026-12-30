@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1415.v2;
 
-import java.util.*;
-
 public class HappyString {
 
     public String getHappyString(int n, int k) {

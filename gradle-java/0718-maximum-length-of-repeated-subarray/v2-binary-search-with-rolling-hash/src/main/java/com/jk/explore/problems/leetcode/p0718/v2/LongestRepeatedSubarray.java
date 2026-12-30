@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0718.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class LongestRepeatedSubarray {
 
@@ -9,7 +9,7 @@ public class LongestRepeatedSubarray {
     public int findLength(int[] nums1, int[] nums2) {
         int lo = 0, hi = Math.min(nums1.length, nums2.length);
         while (lo < hi) {
-            int length = (lo + hi + 1) / 2;
+            int length = (lo + hi + 1) >>> 1;
             if (common(nums1, nums2, length)) lo = length;
             else hi = length - 1;
         }

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0977.v2;
 
-import java.util.*;
-
 public class SquaresOfSortedArray {
 
     public int[] sortedSquares(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0010.v1;
 
-import java.util.*;
-
 public class RegularExpressionMatching {
 
     public boolean isMatch(String s, String p) {

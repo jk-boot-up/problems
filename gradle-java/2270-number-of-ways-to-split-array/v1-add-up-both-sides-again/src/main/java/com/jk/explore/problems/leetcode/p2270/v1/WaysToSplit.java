@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2270.v1;
 
-import java.util.*;
-
 public class WaysToSplit {
 
     public int waysToSplitArray(int[] nums) {

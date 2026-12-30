@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1963.v1;
 
-import java.util.*;
-
 public class MinSwapsBalanced {
 
     public int minSwaps(String s) {

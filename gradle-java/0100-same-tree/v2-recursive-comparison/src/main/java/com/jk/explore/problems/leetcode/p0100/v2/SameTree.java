@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0100.v2;
 
-import java.util.*;
-
 public class SameTree {
 
     public boolean isSameTree(TreeNode p, TreeNode q) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0566.v2;
 
-import java.util.*;
-
 public class ReshapeMatrix {
 
     public int[][] matrixReshape(int[][] mat, int r, int c) {

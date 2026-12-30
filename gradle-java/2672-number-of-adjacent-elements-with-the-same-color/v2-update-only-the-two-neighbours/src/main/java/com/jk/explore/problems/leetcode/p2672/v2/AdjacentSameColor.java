@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2672.v2;
 
-import java.util.*;
-
 public class AdjacentSameColor {
 
     public int[] colorTheArray(int n, int[][] queries) {

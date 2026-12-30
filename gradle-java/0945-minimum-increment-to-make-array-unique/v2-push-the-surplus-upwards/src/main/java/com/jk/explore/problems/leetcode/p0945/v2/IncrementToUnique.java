@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0945.v2;
 
-import java.util.*;
-
 public class IncrementToUnique {
 
     public int minIncrementForUnique(int[] nums) {

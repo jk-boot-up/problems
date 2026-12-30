@@ -1143,7 +1143,7 @@ public class IntersectionSizeTwo {
 
     public int intersectionSizeTwo(int[][] intervals) {
         int[][] sorted = intervals.clone();
-        Arrays.sort(sorted, (a, b) -> a[0] != b[0] ? b[0] - a[0] : a[1] - b[1]);
+        Arrays.sort(sorted, (a, b) -> a[0] != b[0] ? Integer.compare(b[0], a[0]) : Integer.compare(a[1], b[1]));
         int[] needed = new int[sorted.length];
         Arrays.fill(needed, 2);
         int size = 0;
@@ -1189,7 +1189,7 @@ public class IntersectionSizeTwo {
 
     public int intersectionSizeTwo(int[][] intervals) {
         int[][] sorted = intervals.clone();
-        Arrays.sort(sorted, (a, b) -> a[1] != b[1] ? a[1] - b[1] : b[0] - a[0]);
+        Arrays.sort(sorted, (a, b) -> a[1] != b[1] ? Integer.compare(a[1], b[1]) : Integer.compare(b[0], a[0]));
         int size = 0, second = -1, last = -1;
         for (int[] interval : sorted) {
             if (interval[0] <= second) continue;

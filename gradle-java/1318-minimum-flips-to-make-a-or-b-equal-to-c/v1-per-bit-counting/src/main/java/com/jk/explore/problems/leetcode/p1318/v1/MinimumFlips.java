@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1318.v1;
 
-import java.util.*;
-
 public class MinimumFlips {
 
     public int minFlips(int a, int b, int c) {

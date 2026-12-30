@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0853.v1;
 
-import java.util.*;
-
 public class CarFleet {
 
     public int carFleet(int target, int[] position, int[] speed) {

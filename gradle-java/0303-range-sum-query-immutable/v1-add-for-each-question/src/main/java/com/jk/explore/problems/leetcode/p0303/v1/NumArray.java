@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0303.v1;
 
-import java.util.*;
-
 public class NumArray {
 
     private final int[] nums;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3432.v1;
 
-import java.util.*;
-
 public class EvenPartitions {
 
     public int countPartitions(int[] nums) {

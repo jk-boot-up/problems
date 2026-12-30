@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0035.v2;
 
-import java.util.*;
-
 public class SearchInsertPosition {
 
     public int searchInsert(int[] nums, int target) {

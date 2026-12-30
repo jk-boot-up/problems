@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p2009.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class MakeArrayContinuous {
 

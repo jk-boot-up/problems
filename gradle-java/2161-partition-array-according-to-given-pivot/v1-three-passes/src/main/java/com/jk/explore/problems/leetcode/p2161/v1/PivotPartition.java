@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2161.v1;
 
-import java.util.*;
-
 public class PivotPartition {
 
     public int[] pivotArray(int[] nums, int pivot) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2169.v2;
 
-import java.util.*;
-
 public class OperationsToZero {
 
     public int countOperations(int num1, int num2) {

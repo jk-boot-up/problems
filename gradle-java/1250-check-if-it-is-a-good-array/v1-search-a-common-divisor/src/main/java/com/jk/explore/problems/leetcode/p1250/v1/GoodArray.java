@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1250.v1;
 
-import java.util.*;
-
 public class GoodArray {
 
     public boolean isGoodArray(int[] nums) {

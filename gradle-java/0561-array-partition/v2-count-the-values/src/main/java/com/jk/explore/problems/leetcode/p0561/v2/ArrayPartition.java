@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0561.v2;
 
-import java.util.*;
-
 public class ArrayPartition {
 
     public int arrayPairSum(int[] nums) {

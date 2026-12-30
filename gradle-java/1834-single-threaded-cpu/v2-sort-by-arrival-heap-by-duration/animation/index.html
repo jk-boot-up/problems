@@ -235,7 +235,9 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1834.v2;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.PriorityQueue;
 
 public class SingleThreadedCpu {
 
@@ -244,7 +246,7 @@ public class SingleThreadedCpu {
         Integer[] byArrival = new Integer[n];
         for (int i = 0; i &lt; n; i++) byArrival[i] = i;
         Arrays.sort(byArrival, Comparator.comparingInt(i -&gt; tasks[i][0]));
-        PriorityQueue&lt;Integer&gt; ready = new PriorityQueue&lt;&gt;((a, b) -&gt; tasks[a][1] != tasks[b][1] ? tasks[a][1] - tasks[b][1] : a - b);
+        PriorityQueue&lt;Integer&gt; ready = new PriorityQueue&lt;&gt;((a, b) -&gt; tasks[a][1] != tasks[b][1] ? Integer.compare(tasks[a][1], tasks[b][1]) : Integer.compare(a, b));
         int[] order = new int[n];
         long time = 0;
         for (int done = 0; done &lt; n; ) {

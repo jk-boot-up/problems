@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0019.v2;
 
-import java.util.*;
-
 public class RemoveNthFromEnd {
 
     public ListNode removeNthFromEnd(ListNode head, int n) {

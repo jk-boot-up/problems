@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2048.v1;
 
-import java.util.*;
-
 public class BalancedNumber {
 
     public int nextBeautifulNumber(int n) {

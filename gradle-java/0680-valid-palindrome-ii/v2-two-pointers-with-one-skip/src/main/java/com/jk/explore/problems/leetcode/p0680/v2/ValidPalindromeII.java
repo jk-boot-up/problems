@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0680.v2;
 
-import java.util.*;
-
 public class ValidPalindromeII {
 
     public boolean validPalindrome(String s) {

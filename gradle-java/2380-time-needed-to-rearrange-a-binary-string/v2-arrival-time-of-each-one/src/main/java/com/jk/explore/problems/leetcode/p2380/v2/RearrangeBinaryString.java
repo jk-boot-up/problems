@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2380.v2;
 
-import java.util.*;
-
 public class RearrangeBinaryString {
 
     public int secondsToRemoveOccurrences(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3532.v1;
 
-import java.util.*;
-
 public class PathExistence {
 
     public boolean[] pathExistenceQueries(int n, int[] nums, int maxDiff, int[][] queries) {

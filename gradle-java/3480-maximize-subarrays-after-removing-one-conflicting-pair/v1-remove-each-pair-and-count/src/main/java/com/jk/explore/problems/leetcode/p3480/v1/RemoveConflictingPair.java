@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3480.v1;
 
-import java.util.*;
-
 public class RemoveConflictingPair {
 
     public long maxSubarrays(int n, int[][] conflictingPairs) {

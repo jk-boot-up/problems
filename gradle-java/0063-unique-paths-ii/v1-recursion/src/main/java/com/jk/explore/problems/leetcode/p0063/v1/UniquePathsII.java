@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0063.v1;
 
-import java.util.*;
-
 public class UniquePathsII {
 
     public int uniquePathsWithObstacles(int[][] obstacleGrid) {

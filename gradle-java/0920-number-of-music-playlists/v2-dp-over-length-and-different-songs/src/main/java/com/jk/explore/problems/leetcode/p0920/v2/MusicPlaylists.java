@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0920.v2;
 
-import java.util.*;
-
 public class MusicPlaylists {
 
     public int numMusicPlaylists(int n, int goal, int k) {

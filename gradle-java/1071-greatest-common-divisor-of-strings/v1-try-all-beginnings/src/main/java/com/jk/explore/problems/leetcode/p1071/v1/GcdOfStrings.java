@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1071.v1;
 
-import java.util.*;
-
 public class GcdOfStrings {
 
     public String gcdOfStrings(String str1, String str2) {

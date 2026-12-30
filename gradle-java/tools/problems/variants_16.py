@@ -339,7 +339,7 @@ public class FrequencySort {
             count[c]++;
             letters.add(c);
         }
-        letters.sort((a, b) -> count[a] != count[b] ? count[b] - count[a] : a - b);
+        letters.sort((a, b) -> count[a] != count[b] ? Integer.compare(count[b], count[a]) : Integer.compare(a, b));
         StringBuilder out = new StringBuilder();
         for (char c : letters) out.append(c);
         return out.toString();

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0980.v2;
 
-import java.util.*;
-
 public class UniquePathsThree {
 
     public int uniquePathsIII(int[][] grid) {

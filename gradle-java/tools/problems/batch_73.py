@@ -860,7 +860,7 @@ public class DistanceValue {
         for (int x : arr1) {
             int lo = 0, hi = sorted.length;
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (sorted[mid] >= x - d) hi = mid;
                 else lo = mid + 1;
             }
@@ -1193,7 +1193,7 @@ public class BestTeam {
         int n = scores.length, best = 0;
         int[][] players = new int[n][];
         for (int i = 0; i < n; i++) players[i] = new int[]{ages[i], scores[i]};
-        Arrays.sort(players, (a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        Arrays.sort(players, (a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         int[] team = new int[n];
         for (int i = 0; i < n; i++) {
             for (int j = 0; j < i; j++) if (players[j][1] <= players[i][1]) team[i] = Math.max(team[i], team[j]);
@@ -1240,7 +1240,7 @@ public class BestTeam {
         Arrays.sort(sorted);
         Integer[] order = new Integer[n];
         Arrays.setAll(order, i -> i);
-        Arrays.sort(order, (a, b) -> ages[a] != ages[b] ? ages[a] - ages[b] : scores[a] - scores[b]);
+        Arrays.sort(order, (a, b) -> ages[a] != ages[b] ? Integer.compare(ages[a], ages[b]) : Integer.compare(scores[a], scores[b]));
         int best = 0;
         for (int p : order) {
             int rank = Arrays.binarySearch(sorted, scores[p]), team = 0;
@@ -1795,7 +1795,7 @@ public class SuperEggDrop {
             for (int f = 1; f <= n; f++) {
                 int lo = 1, hi = f; // first floor where breaking is at least as bad
                 while (lo < hi) {
-                    int x = (lo + hi) / 2;
+                    int x = (lo + hi) >>> 1;
                     if (fewer[x - 1] >= moves[f - x]) hi = x;
                     else lo = x + 1;
                 }

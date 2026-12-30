@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1281.v2;
 
-import java.util.*;
-
 public class ProductMinusSum {
 
     public int subtractProductAndSum(int n) {

@@ -1,6 +1,5 @@
 package com.jk.explore.problems.leetcode.p0090.v1;
 
-
 /**
  * A hash set written from scratch (no java.util.HashSet): it is a {@link MyHashMap} whose keys are the elements
  * and whose values are ignored, so it inherits the bucket array, chaining and resizing.

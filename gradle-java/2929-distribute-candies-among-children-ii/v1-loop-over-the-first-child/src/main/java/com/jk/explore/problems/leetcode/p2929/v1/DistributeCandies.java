@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2929.v1;
 
-import java.util.*;
-
 public class DistributeCandies {
 
     public long distributeCandies(int n, int limit) {

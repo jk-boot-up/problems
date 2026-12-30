@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0633.v2;
 
-import java.util.*;
-
 public class SumOfSquareNumbers {
 
     public boolean judgeSquareSum(int c) {

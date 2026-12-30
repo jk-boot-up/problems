@@ -603,7 +603,7 @@ public class ArrangingCoins {
     public int arrangeCoins(int n) {
         long lo = 1, hi = n;
         while (lo < hi) {
-            long mid = (lo + hi + 1) / 2;
+            long mid = (lo + hi + 1) >>> 1;
             if (mid * (mid + 1) / 2 <= n) lo = mid;
             else hi = mid - 1;
         }
@@ -1479,7 +1479,7 @@ public class SingleThreadedCpu {
         Integer[] byArrival = new Integer[n];
         for (int i = 0; i < n; i++) byArrival[i] = i;
         Arrays.sort(byArrival, Comparator.comparingInt(i -> tasks[i][0]));
-        PriorityQueue<Integer> ready = new PriorityQueue<>((a, b) -> tasks[a][1] != tasks[b][1] ? tasks[a][1] - tasks[b][1] : a - b);
+        PriorityQueue<Integer> ready = new PriorityQueue<>((a, b) -> tasks[a][1] != tasks[b][1] ? Integer.compare(tasks[a][1], tasks[b][1]) : Integer.compare(a, b));
         int[] order = new int[n];
         long time = 0;
         for (int done = 0; done < n; ) {

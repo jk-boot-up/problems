@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p2035.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 public class MinimumPartitionDifference {
 

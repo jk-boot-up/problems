@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2598.v1;
 
-import java.util.*;
-
 public class MaximumMex {
 
     public int findSmallestInteger(int[] nums, int value) {

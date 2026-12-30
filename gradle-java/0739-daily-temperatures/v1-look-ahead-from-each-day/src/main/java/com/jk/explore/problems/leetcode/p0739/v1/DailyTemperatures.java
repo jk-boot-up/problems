@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0739.v1;
 
-import java.util.*;
-
 public class DailyTemperatures {
 
     public int[] dailyTemperatures(int[] temperatures) {

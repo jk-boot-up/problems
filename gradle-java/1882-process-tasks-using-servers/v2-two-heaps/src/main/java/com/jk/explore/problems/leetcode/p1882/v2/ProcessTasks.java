@@ -1,11 +1,12 @@
 package com.jk.explore.problems.leetcode.p1882.v2;
 
-import java.util.*;
+import java.util.Comparator;
+import java.util.PriorityQueue;
 
 public class ProcessTasks {
 
     public int[] assignTasks(int[] servers, int[] tasks) {
-        PriorityQueue<int[]> free = new PriorityQueue<>((a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]); // weight, index
+        PriorityQueue<int[]> free = new PriorityQueue<>((a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1])); // weight, index
         PriorityQueue<long[]> busy = new PriorityQueue<>(Comparator.comparingLong(a -> a[0])); // finish, index
         for (int i = 0; i < servers.length; i++) free.add(new int[]{servers[i], i});
         int[] answer = new int[tasks.length];

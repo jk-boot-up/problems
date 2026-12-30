@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2918.v2;
 
-import java.util.*;
-
 public class MinimumEqualSum {
 
     public long minSum(int[] nums1, int[] nums2) {

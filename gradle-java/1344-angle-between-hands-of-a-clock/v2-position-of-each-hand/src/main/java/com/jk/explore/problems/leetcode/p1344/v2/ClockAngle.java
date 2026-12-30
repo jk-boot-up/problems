@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1344.v2;
 
-import java.util.*;
-
 public class ClockAngle {
 
     public double angleClock(int hour, int minutes) {

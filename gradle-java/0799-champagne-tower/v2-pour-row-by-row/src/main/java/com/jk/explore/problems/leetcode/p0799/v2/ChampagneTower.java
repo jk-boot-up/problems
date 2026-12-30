@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0799.v2;
 
-import java.util.*;
-
 public class ChampagneTower {
 
     public double champagneTower(int poured, int query_row, int query_glass) {

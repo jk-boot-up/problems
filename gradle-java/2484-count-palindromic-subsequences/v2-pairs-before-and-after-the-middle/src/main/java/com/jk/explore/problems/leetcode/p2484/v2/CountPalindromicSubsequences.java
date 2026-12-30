@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2484.v2;
 
-import java.util.*;
-
 public class CountPalindromicSubsequences {
 
     public int countPalindromes(String s) {

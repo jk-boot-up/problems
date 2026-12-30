@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1674.v2;
 
-import java.util.*;
-
 public class MakeComplementary {
 
     public int minMoves(int[] nums, int limit) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0101.v2;
 
-import java.util.*;
-
 public class SymmetricTree {
 
     public boolean isSymmetric(TreeNode root) {

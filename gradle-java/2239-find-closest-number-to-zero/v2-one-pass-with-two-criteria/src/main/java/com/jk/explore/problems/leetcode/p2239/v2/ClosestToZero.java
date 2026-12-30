@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2239.v2;
 
-import java.util.*;
-
 public class ClosestToZero {
 
     public int findClosestNumber(int[] nums) {

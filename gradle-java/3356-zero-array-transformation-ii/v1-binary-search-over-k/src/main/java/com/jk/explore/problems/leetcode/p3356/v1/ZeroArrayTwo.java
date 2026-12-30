@@ -1,14 +1,12 @@
 package com.jk.explore.problems.leetcode.p3356.v1;
 
-import java.util.*;
-
 public class ZeroArrayTwo {
 
     public int minZeroArray(int[] nums, int[][] queries) {
         int lo = 0, hi = queries.length;
         if (!enough(nums, queries, hi)) return -1;
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (enough(nums, queries, mid)) hi = mid;
             else lo = mid + 1;
         }

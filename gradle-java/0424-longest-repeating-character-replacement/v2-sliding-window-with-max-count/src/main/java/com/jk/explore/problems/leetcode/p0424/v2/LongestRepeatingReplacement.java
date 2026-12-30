@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0424.v2;
 
-import java.util.*;
-
 public class LongestRepeatingReplacement {
 
     public int characterReplacement(String s, int k) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0983.v2;
 
-import java.util.*;
-
 public class MinCostForTickets {
 
     public int mincostTickets(int[] days, int[] costs) {

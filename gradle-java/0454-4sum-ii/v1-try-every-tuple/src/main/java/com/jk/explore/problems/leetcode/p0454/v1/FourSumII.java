@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0454.v1;
 
-import java.util.*;
-
 public class FourSumII {
 
     public int fourSumCount(int[] nums1, int[] nums2, int[] nums3, int[] nums4) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2011.v1;
 
-import java.util.*;
-
 public class VariableOperations {
 
     public int finalValueAfterOperations(String[] operations) {

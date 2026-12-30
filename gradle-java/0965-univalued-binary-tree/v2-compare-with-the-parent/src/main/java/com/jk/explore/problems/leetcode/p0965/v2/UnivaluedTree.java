@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0965.v2;
 
-import java.util.*;
-
 public class UnivaluedTree {
 
     public boolean isUnivalTree(TreeNode root) {

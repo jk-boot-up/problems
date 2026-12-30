@@ -1,11 +1,11 @@
 package com.jk.explore.problems.leetcode.p1760.v1;
 
-import java.util.*;
+import java.util.PriorityQueue;
 
 public class MinimumBagLimit {
 
     public int minimumSize(int[] nums, int maxOperations) {
-        PriorityQueue<int[]> bags = new PriorityQueue<>((a, b) -> largest(b) - largest(a));
+        PriorityQueue<int[]> bags = new PriorityQueue<>((a, b) -> Integer.compare(largest(b), largest(a)));
         for (int x : nums) bags.add(new int[]{x, 1});
         for (int k = 0; k < maxOperations; k++) {
             int[] bag = bags.poll();

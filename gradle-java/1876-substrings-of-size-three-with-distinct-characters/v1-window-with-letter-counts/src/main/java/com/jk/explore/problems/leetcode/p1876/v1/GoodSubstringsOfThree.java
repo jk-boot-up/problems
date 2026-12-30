@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1876.v1;
 
-import java.util.*;
-
 public class GoodSubstringsOfThree {
 
     public int countGoodSubstrings(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2833.v2;
 
-import java.util.*;
-
 public class FurthestPoint {
 
     public int furthestDistanceFromOrigin(String moves) {

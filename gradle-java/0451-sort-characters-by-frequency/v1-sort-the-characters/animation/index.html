@@ -236,7 +236,8 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p0451.v1;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class FrequencySort {
 
@@ -247,7 +248,7 @@ public class FrequencySort {
             count[c]++;
             letters.add(c);
         }
-        letters.sort((a, b) -&gt; count[a] != count[b] ? count[b] - count[a] : a - b);
+        letters.sort((a, b) -&gt; count[a] != count[b] ? Integer.compare(count[b], count[a]) : Integer.compare(a, b));
         StringBuilder out = new StringBuilder();
         for (char c : letters) out.append(c);
         return out.toString();

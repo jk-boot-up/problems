@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1482.v2;
 
-import java.util.*;
-
 public class DaysForBouquets {
 
     public int minDays(int[] bloomDay, int m, int k) {

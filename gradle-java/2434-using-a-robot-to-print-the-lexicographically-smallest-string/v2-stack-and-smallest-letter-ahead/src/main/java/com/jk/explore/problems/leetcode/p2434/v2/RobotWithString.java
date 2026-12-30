@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2434.v2;
 
-import java.util.*;
-
 public class RobotWithString {
 
     public String robotWithString(String s) {

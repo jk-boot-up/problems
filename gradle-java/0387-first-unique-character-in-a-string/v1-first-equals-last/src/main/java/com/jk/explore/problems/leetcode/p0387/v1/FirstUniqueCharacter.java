@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0387.v1;
 
-import java.util.*;
-
 public class FirstUniqueCharacter {
 
     public int firstUniqChar(String s) {

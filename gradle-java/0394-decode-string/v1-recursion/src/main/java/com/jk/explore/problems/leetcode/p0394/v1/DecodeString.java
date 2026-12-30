@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0394.v1;
 
-import java.util.*;
-
 public class DecodeString {
 
     private String s;

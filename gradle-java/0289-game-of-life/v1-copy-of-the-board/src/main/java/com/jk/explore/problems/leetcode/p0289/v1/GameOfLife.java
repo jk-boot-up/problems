@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0289.v1;
 
-import java.util.*;
-
 public class GameOfLife {
 
     public void gameOfLife(int[][] board) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0814.v1;
 
-import java.util.*;
-
 public class PruneTree {
 
     public TreeNode pruneTree(TreeNode root) {

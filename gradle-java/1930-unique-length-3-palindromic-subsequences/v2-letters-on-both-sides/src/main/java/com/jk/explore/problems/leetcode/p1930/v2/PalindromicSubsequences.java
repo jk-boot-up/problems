@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1930.v2;
 
-import java.util.*;
-
 public class PalindromicSubsequences {
 
     public int countPalindromicSubsequence(String s) {

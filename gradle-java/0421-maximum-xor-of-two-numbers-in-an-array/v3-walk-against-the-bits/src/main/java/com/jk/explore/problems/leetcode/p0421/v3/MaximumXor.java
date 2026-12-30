@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0421.v3;
 
-import java.util.*;
-
 public class MaximumXor {
 
     public int findMaximumXOR(int[] nums) {

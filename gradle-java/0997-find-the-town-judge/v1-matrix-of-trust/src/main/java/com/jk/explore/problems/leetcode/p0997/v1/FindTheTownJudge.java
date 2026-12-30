@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0997.v1;
 
-import java.util.*;
-
 public class FindTheTownJudge {
 
     public int findJudge(int n, int[][] trust) {

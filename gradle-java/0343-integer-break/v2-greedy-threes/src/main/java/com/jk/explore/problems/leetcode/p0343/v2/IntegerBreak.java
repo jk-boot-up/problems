@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0343.v2;
 
-import java.util.*;
-
 public class IntegerBreak {
 
     public int integerBreak(int n) {

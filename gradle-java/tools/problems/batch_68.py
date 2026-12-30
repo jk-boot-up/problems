@@ -580,7 +580,7 @@ public class PeakInGrid {
     public int[] findPeakGrid(int[][] mat) {
         int lo = 0, hi = mat[0].length - 1;
         while (true) {
-            int c = (lo + hi) / 2, r = 0;
+            int c = (lo + hi) >>> 1, r = 0;
             for (int i = 1; i < mat.length; i++) if (mat[i][c] > mat[r][c]) r = i;
             if (c > lo && mat[r][c - 1] > mat[r][c]) hi = c - 1;
             else if (c < hi && mat[r][c + 1] > mat[r][c]) lo = c + 1;
@@ -1806,7 +1806,7 @@ public class FindInMountainArray {
     public int findInMountainArray(int target, MountainArray mountainArr) {
         int lo = 0, hi = mountainArr.length() - 1;
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (mountainArr.get(mid) < mountainArr.get(mid + 1)) lo = mid + 1;
             else hi = mid;
         }
@@ -1816,7 +1816,7 @@ public class FindInMountainArray {
 
     private int search(MountainArray a, int target, int lo, int hi, int sign) {
         while (lo <= hi) {
-            int mid = (lo + hi) / 2, compare = sign * Integer.compare(a.get(mid), target);
+            int mid = (lo + hi) >>> 1, compare = sign * Integer.compare(a.get(mid), target);
             if (compare == 0) return mid;
             if (compare < 0) lo = mid + 1;
             else hi = mid - 1;

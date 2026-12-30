@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0048.v2;
 
-import java.util.*;
-
 public class RotateImage {
 
     public void rotate(int[][] matrix) {

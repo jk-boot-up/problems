@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1039.v1;
 
-import java.util.*;
-
 public class PolygonTriangulation {
 
     public int minScoreTriangulation(int[] values) {

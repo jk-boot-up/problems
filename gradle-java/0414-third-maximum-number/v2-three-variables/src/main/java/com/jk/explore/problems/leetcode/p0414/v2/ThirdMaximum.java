@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0414.v2;
 
-import java.util.*;
-
 public class ThirdMaximum {
 
     public int thirdMax(int[] nums) {

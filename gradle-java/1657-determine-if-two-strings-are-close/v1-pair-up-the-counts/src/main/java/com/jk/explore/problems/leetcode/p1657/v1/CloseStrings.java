@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1657.v1;
 
-import java.util.*;
-
 public class CloseStrings {
 
     public boolean closeStrings(String word1, String word2) {

@@ -1,12 +1,12 @@
 package com.jk.explore.problems.leetcode.p0939.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class MinimumAreaRectangle {
 
     public int minAreaRect(int[][] points) {
         int[][] p = points.clone();
-        Arrays.sort(p, (a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        Arrays.sort(p, (a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         MyHashMap<Long, Integer> last = new MyHashMap<>();
         int best = Integer.MAX_VALUE;
         for (int j = 0; j < p.length; j++) {

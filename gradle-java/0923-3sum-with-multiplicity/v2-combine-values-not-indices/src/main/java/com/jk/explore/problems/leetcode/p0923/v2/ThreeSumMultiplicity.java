@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0923.v2;
 
-import java.util.*;
-
 public class ThreeSumMultiplicity {
 
     public int threeSumMulti(int[] arr, int target) {

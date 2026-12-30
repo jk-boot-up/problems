@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0011.v1;
 
-import java.util.*;
-
 public class ContainerWithMostWater {
 
     public int maxArea(int[] height) {

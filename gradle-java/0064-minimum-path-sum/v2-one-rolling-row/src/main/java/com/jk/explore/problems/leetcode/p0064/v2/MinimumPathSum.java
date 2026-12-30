@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0064.v2;
 
-import java.util.*;
-
 public class MinimumPathSum {
 
     public int minPathSum(int[][] grid) {

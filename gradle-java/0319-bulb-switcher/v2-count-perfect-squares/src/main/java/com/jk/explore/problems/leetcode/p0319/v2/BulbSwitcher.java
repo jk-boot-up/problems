@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0319.v2;
 
-import java.util.*;
-
 public class BulbSwitcher {
 
     public int bulbSwitch(int n) {

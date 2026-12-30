@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0060.v1;
 
-import java.util.*;
-
 public class PermutationSequence {
 
     public String getPermutation(int n, int k) {

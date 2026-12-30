@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2035.v1;
 
-import java.util.*;
-
 public class MinimumPartitionDifference {
 
     public int minimumDifference(int[] nums) {

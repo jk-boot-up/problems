@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1376.v2;
 
-import java.util.*;
-
 public class TimeToInform {
 
     public int numOfMinutes(int n, int headID, int[] manager, int[] informTime) {

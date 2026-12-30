@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0239.v1;
 
-import java.util.*;
-
 public class SlidingWindowMaximum {
 
     public int[] maxSlidingWindow(int[] nums, int k) {

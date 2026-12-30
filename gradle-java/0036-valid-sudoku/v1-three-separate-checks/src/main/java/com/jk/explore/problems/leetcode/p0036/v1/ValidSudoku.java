@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0036.v1;
 
-import java.util.*;
-
 public class ValidSudoku {
 
     public boolean isValidSudoku(char[][] board) {

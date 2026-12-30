@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1758.v1;
 
-import java.util.*;
-
 public class AlternatingBinaryString {
 
     public int minOperations(String s) {

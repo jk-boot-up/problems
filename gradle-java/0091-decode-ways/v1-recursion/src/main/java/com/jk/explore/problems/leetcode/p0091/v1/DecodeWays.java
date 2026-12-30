@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0091.v1;
 
-import java.util.*;
-
 public class DecodeWays {
 
     public int numDecodings(String s) {

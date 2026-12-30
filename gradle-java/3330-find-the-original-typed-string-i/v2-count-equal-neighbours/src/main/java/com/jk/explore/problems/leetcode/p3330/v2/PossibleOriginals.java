@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3330.v2;
 
-import java.util.*;
-
 public class PossibleOriginals {
 
     public int possibleStringCount(String word) {

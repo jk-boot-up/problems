@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1865.v1;
 
-import java.util.*;
-
 public class FindSumPairs {
 
     private final int[] nums1, nums2;

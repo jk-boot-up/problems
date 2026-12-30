@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2451.v2;
 
-import java.util.*;
-
 public class OddString {
 
     public String oddString(String[] words) {

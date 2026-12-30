@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3418.v1;
 
-import java.util.*;
-
 public class RobotMoney {
 
     private int[][] coins;

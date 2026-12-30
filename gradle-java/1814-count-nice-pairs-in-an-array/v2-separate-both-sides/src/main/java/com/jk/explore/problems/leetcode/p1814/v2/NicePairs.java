@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1814.v2;
 
-import java.util.*;
-
 public class NicePairs {
 
     public int countNicePairs(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2296.v1;
 
-import java.util.*;
-
 public class TextEditor {
 
     private final StringBuilder text = new StringBuilder();

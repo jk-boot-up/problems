@@ -234,13 +234,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p0855.v2;
 
-import java.util.*;
+import java.util.TreeSet;
 
 public class ExamRoom {
 
     private final int n;
     private final TreeSet&lt;Integer&gt; students = new TreeSet&lt;&gt;();
-    private final TreeSet&lt;int[]&gt; gaps = new TreeSet&lt;&gt;((x, y) -&gt; distance(x) != distance(y) ? distance(y) - distance(x) : x[0] - y[0]);
+    private final TreeSet&lt;int[]&gt; gaps = new TreeSet&lt;&gt;((x, y) -&gt; distance(x) != distance(y) ? Integer.compare(distance(y), distance(x)) : Integer.compare(x[0], y[0]));
 
     public ExamRoom(int n) {
         this.n = n;

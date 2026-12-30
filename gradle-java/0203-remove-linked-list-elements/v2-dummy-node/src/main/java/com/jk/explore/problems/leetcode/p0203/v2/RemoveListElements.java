@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0203.v2;
 
-import java.util.*;
-
 public class RemoveListElements {
 
     public ListNode removeElements(ListNode head, int val) {

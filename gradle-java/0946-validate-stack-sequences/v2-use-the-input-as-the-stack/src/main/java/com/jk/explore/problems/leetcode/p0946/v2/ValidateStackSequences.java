@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0946.v2;
 
-import java.util.*;
-
 public class ValidateStackSequences {
 
     public boolean validateStackSequences(int[] pushed, int[] popped) {

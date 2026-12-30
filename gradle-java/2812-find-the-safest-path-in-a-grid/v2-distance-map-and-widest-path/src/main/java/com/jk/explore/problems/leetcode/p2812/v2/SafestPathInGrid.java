@@ -1,6 +1,9 @@
 package com.jk.explore.problems.leetcode.p2812.v2;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.List;
+import java.util.PriorityQueue;
 
 public class SafestPathInGrid {
 
@@ -24,7 +27,7 @@ public class SafestPathInGrid {
                 queue.add(new int[]{r, c});
             }
         }
-        PriorityQueue<int[]> heap = new PriorityQueue<>((a, b) -> b[2] - a[2]);
+        PriorityQueue<int[]> heap = new PriorityQueue<>((a, b) -> Integer.compare(b[2], a[2]));
         boolean[][] seen = new boolean[n][n];
         heap.add(new int[]{0, 0, far[0][0]});
         seen[0][0] = true;

@@ -278,7 +278,7 @@ java=r'''
 public class LongestHappyString {
 
     public String longestDiverseString(int a, int b, int c) {
-        PriorityQueue<int[]> heap = new PriorityQueue<>((x, y) -> y[1] - x[1]);
+        PriorityQueue<int[]> heap = new PriorityQueue<>((x, y) -> Integer.compare(y[1], x[1]));
         int[] counts = {a, b, c};
         for (int i = 0; i < 3; i++) if (counts[i] > 0) heap.add(new int[]{'a' + i, counts[i]});
         StringBuilder out = new StringBuilder();

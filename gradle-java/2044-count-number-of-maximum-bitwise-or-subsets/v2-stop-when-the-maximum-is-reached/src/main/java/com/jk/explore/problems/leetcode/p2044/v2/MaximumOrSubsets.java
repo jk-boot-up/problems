@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2044.v2;
 
-import java.util.*;
-
 public class MaximumOrSubsets {
 
     public int countMaxOrSubsets(int[] nums) {

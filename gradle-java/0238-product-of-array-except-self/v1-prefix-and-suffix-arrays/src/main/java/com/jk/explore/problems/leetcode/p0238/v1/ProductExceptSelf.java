@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0238.v1;
 
-import java.util.*;
-
 public class ProductExceptSelf {
 
     public int[] productExceptSelf(int[] nums) {

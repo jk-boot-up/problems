@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2974.v1;
 
-import java.util.*;
-
 public class NumberGame {
 
     public int[] numberGame(int[] nums) {

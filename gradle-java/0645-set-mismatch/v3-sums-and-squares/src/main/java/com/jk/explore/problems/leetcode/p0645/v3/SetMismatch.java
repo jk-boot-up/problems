@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0645.v3;
 
-import java.util.*;
-
 public class SetMismatch {
 
     public int[] findErrorNums(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1262.v2;
 
-import java.util.*;
-
 public class GreatestSumDivisibleByThree {
 
     public int maxSumDivThree(int[] nums) {

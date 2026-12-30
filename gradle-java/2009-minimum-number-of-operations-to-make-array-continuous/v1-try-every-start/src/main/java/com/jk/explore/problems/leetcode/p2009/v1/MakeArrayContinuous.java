@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2009.v1;
 
-import java.util.*;
-
 public class MakeArrayContinuous {
 
     public int minOperations(int[] nums) {

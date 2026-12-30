@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0765.v1;
 
-import java.util.*;
-
 public class CouplesHoldingHands {
 
     public int minSwapsCouples(int[] row) {

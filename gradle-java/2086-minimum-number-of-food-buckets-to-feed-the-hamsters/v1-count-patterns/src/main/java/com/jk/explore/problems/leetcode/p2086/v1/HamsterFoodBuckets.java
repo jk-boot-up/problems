@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2086.v1;
 
-import java.util.*;
-
 public class HamsterFoodBuckets {
 
     public int minimumBuckets(String hamsters) {

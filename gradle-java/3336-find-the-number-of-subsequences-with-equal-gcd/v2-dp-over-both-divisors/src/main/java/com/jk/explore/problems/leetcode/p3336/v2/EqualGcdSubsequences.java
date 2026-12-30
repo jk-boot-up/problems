@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3336.v2;
 
-import java.util.*;
-
 public class EqualGcdSubsequences {
 
     public int subsequencePairCount(int[] nums) {

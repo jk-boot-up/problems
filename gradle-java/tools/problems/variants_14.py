@@ -307,7 +307,7 @@ public class ReorganizeString {
     public String reorganizeString(String s) {
         int[] count = new int[26];
         for (char c : s.toCharArray()) count[c - 'a']++;
-        PriorityQueue<Integer> heap = new PriorityQueue<>((a, b) -> count[b] - count[a]);
+        PriorityQueue<Integer> heap = new PriorityQueue<>((a, b) -> Integer.compare(count[b], count[a]));
         for (int c = 0; c < 26; c++) if (count[c] > 0) heap.add(c);
         StringBuilder out = new StringBuilder();
         int waiting = -1;

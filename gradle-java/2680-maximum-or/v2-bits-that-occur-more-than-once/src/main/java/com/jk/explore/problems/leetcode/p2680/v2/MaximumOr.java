@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2680.v2;
 
-import java.util.*;
-
 public class MaximumOr {
 
     public long maximumOr(int[] nums, int k) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0324.v2;
 
-import java.util.*;
-
 public class WiggleSortTwo {
 
     public void wiggleSort(int[] nums) {

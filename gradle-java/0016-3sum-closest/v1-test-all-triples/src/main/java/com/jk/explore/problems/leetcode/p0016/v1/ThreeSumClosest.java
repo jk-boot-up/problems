@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0016.v1;
 
-import java.util.*;
-
 public class ThreeSumClosest {
 
     public int threeSumClosest(int[] nums, int target) {

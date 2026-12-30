@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1008.v1;
 
-import java.util.*;
-
 public class BstFromPreorder {
 
     public TreeNode bstFromPreorder(int[] preorder) {

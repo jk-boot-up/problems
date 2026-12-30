@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1696.v1;
 
-import java.util.*;
-
 public class JumpGameSix {
 
     public int maxResult(int[] nums, int k) {

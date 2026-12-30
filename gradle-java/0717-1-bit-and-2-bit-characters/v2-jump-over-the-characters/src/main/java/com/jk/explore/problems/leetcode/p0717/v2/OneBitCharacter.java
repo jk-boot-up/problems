@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0717.v2;
 
-import java.util.*;
-
 public class OneBitCharacter {
 
     public boolean isOneBitCharacter(int[] bits) {

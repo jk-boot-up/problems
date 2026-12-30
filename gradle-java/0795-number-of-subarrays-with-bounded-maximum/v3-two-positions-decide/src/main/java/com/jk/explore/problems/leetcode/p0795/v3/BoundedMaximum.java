@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0795.v3;
 
-import java.util.*;
-
 public class BoundedMaximum {
 
     public int numSubarrayBoundedMax(int[] nums, int left, int right) {

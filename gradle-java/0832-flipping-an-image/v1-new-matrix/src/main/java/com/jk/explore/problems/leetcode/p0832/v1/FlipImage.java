@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0832.v1;
 
-import java.util.*;
-
 public class FlipImage {
 
     public int[][] flipAndInvertImage(int[][] image) {

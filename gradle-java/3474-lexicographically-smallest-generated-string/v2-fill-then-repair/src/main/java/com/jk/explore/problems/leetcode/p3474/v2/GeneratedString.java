@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3474.v2;
 
-import java.util.*;
-
 public class GeneratedString {
 
     public String generateString(String str1, String str2) {

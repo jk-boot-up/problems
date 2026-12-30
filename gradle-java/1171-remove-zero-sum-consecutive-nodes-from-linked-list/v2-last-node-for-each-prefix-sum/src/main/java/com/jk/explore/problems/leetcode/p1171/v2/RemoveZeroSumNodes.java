@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1171.v2;
 
-import java.util.*;
-
 public class RemoveZeroSumNodes {
 
     public ListNode removeZeroSumSublists(ListNode head) {

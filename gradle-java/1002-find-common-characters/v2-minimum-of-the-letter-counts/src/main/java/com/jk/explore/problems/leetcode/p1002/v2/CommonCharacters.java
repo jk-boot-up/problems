@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p1002.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 public class CommonCharacters {
 

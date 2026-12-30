@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0538.v2;
 
-import java.util.*;
-
 public class BSTToGreaterTree {
 
     private int sum;

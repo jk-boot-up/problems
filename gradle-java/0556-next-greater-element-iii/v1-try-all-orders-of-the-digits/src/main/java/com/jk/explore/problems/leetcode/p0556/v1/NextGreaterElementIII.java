@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0556.v1;
 
-import java.util.*;
-
 public class NextGreaterElementIII {
 
     private long best;

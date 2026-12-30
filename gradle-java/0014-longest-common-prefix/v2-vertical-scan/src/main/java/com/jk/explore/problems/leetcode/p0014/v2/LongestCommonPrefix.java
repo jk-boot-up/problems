@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0014.v2;
 
-import java.util.*;
-
 public class LongestCommonPrefix {
 
     public String longestCommonPrefix(String[] strs) {

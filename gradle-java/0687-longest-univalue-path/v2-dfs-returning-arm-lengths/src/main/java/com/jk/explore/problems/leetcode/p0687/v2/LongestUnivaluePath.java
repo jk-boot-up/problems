@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0687.v2;
 
-import java.util.*;
-
 public class LongestUnivaluePath {
 
     private int best;

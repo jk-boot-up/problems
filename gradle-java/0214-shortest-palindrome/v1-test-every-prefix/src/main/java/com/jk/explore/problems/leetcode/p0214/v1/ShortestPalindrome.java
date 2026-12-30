@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0214.v1;
 
-import java.util.*;
-
 public class ShortestPalindrome {
 
     public String shortestPalindrome(String s) {

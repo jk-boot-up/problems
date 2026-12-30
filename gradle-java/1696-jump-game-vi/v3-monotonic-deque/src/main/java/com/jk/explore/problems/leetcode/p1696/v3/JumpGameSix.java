@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1696.v3;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class JumpGameSix {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2461.v2;
 
-import java.util.*;
-
 public class DistinctWindowSum {
 
     public long maximumSubarraySum(int[] nums, int k) {

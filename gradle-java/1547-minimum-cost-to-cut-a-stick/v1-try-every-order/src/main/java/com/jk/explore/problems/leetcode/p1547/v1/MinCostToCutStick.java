@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1547.v1;
 
-import java.util.*;
-
 public class MinCostToCutStick {
 
     public int minCost(int n, int[] cuts) {

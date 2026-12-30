@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3356.v2;
 
-import java.util.*;
-
 public class ZeroArrayTwo {
 
     public int minZeroArray(int[] nums, int[][] queries) {

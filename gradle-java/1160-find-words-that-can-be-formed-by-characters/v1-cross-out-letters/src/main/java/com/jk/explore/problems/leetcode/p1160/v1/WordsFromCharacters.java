@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1160.v1;
 
-import java.util.*;
-
 public class WordsFromCharacters {
 
     public int countCharacters(String[] words, String chars) {

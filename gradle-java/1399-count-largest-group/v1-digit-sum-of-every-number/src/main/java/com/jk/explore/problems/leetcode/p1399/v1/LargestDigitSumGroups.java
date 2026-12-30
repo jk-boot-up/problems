@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1399.v1;
 
-import java.util.*;
-
 public class LargestDigitSumGroups {
 
     public int countLargestGroup(int n) {

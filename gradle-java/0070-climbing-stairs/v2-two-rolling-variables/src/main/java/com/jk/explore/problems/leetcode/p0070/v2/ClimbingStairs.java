@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0070.v2;
 
-import java.util.*;
-
 public class ClimbingStairs {
 
     public int climbStairs(int n) {

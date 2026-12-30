@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0149.v1;
 
-import java.util.*;
-
 public class MaxPointsOnALine {
 
     public int maxPoints(int[][] points) {

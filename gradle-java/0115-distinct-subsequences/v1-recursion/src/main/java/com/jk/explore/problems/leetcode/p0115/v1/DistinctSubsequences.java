@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0115.v1;
 
-import java.util.*;
-
 public class DistinctSubsequences {
 
     public int numDistinct(String s, String t) {

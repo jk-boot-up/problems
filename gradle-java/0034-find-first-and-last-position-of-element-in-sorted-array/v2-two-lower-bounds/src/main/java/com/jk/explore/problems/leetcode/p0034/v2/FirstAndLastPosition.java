@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0034.v2;
 
-import java.util.*;
-
 public class FirstAndLastPosition {
 
     public int[] searchRange(int[] nums, int target) {

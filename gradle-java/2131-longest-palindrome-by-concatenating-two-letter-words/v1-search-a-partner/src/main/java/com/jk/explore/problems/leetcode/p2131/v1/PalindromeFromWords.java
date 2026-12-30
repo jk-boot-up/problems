@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2131.v1;
 
-import java.util.*;
-
 public class PalindromeFromWords {
 
     public int longestPalindrome(String[] words) {

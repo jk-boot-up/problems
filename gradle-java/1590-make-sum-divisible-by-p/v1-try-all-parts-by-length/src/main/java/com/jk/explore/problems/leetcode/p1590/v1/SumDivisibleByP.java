@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1590.v1;
 
-import java.util.*;
-
 public class SumDivisibleByP {
 
     public int minSubarray(int[] nums, int p) {

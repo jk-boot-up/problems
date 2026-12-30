@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1137.v1;
 
-import java.util.*;
-
 public class Tribonacci {
 
     public int tribonacci(int n) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0085.v1;
 
-import java.util.*;
-
 public class MaximalRectangle {
 
     public int maximalRectangle(char[][] matrix) {

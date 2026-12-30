@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2542.v1;
 
-import java.util.*;
-
 public class MaximumSubsequenceScore {
 
     public long maxScore(int[] nums1, int[] nums2, int k) {

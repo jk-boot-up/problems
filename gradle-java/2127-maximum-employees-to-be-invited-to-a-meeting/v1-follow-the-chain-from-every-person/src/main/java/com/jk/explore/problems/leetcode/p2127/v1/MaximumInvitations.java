@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2127.v1;
 
-import java.util.*;
-
 public class MaximumInvitations {
 
     public int maximumInvitations(int[] favorite) {

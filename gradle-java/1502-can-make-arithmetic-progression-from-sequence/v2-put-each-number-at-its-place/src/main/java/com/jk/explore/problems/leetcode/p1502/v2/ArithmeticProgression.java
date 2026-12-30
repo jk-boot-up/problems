@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1502.v2;
 
-import java.util.*;
-
 public class ArithmeticProgression {
 
     public boolean canMakeArithmeticProgression(int[] arr) {

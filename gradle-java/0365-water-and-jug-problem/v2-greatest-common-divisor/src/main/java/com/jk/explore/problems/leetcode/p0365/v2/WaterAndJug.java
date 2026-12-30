@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0365.v2;
 
-import java.util.*;
-
 public class WaterAndJug {
 
     public boolean canMeasureWater(int x, int y, int target) {

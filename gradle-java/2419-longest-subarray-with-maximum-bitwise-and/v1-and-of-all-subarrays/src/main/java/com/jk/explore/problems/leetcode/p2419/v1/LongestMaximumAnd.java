@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2419.v1;
 
-import java.util.*;
-
 public class LongestMaximumAnd {
 
     public int longestSubarray(int[] nums) {

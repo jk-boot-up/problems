@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2043.v1;
 
-import java.util.*;
-
 public class SimpleBankSystem {
 
     private final MyHashMap<Integer, Long> accounts = new MyHashMap<>();

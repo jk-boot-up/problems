@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1109.v1;
 
-import java.util.*;
-
 public class FlightBookings {
 
     public int[] corpFlightBookings(int[][] bookings, int n) {

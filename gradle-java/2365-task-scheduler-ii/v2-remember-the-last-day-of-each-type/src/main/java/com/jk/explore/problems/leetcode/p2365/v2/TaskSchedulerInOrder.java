@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2365.v2;
 
-import java.util.*;
-
 public class TaskSchedulerInOrder {
 
     public long taskSchedulerII(int[] tasks, int space) {

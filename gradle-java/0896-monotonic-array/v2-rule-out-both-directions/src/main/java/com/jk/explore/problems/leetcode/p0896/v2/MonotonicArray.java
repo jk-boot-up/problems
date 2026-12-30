@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0896.v2;
 
-import java.util.*;
-
 public class MonotonicArray {
 
     public boolean isMonotonic(int[] nums) {

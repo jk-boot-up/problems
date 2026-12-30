@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0463.v1;
 
-import java.util.*;
-
 public class IslandPerimeter {
 
     public int islandPerimeter(int[][] grid) {

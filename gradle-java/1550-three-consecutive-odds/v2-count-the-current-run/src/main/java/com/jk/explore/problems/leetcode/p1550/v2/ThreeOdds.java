@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1550.v2;
 
-import java.util.*;
-
 public class ThreeOdds {
 
     public boolean threeConsecutiveOdds(int[] arr) {

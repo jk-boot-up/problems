@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0941.v2;
 
-import java.util.*;
-
 public class ValidMountain {
 
     public boolean validMountainArray(int[] arr) {

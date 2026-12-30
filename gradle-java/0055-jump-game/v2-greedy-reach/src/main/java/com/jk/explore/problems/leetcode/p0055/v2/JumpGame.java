@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0055.v2;
 
-import java.util.*;
-
 public class JumpGame {
 
     public boolean canJump(int[] nums) {

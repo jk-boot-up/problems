@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0160.v1;
 
-import java.util.*;
-
 public class IntersectionOfTwoLists {
 
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {

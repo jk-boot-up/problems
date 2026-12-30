@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3069.v1;
 
-import java.util.*;
-
 public class DistributeElements {
 
     public int[] resultArray(int[] nums) {

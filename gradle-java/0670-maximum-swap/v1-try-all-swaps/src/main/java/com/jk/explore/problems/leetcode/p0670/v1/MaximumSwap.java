@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0670.v1;
 
-import java.util.*;
-
 public class MaximumSwap {
 
     public int maximumSwap(int num) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2130.v2;
 
-import java.util.*;
-
 public class MaximumTwinSum {
 
     public int pairSum(ListNode head) {

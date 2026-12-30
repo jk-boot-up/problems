@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2785.v2;
 
-import java.util.*;
-
 public class SortVowels {
 
     public String sortVowels(String s) {

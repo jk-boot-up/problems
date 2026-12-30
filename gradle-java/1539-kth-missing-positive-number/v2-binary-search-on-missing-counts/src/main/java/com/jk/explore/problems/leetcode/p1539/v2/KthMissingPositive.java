@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1539.v2;
 
-import java.util.*;
-
 public class KthMissingPositive {
 
     public int findKthPositive(int[] arr, int k) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2145.v1;
 
-import java.util.*;
-
 public class HiddenSequences {
 
     public int numberOfArrays(int[] differences, int lower, int upper) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1319.v2;
 
-import java.util.*;
-
 public class ConnectNetwork {
 
     public int makeConnected(int n, int[][] connections) {

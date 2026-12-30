@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1297.v1;
 
-import java.util.*;
-
 public class MaxSubstringOccurrences {
 
     public int maxFreq(String s, int maxLetters, int minSize, int maxSize) {

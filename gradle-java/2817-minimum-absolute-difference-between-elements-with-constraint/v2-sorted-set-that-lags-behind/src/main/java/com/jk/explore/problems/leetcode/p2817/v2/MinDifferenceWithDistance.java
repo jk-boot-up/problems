@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p2817.v2;
 
-import java.util.*;
+import java.util.List;
+import java.util.TreeSet;
 
 public class MinDifferenceWithDistance {
 

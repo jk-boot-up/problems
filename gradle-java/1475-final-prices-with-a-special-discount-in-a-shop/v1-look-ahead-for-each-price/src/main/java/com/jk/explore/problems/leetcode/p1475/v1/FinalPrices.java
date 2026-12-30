@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1475.v1;
 
-import java.util.*;
-
 public class FinalPrices {
 
     public int[] finalPrices(int[] prices) {

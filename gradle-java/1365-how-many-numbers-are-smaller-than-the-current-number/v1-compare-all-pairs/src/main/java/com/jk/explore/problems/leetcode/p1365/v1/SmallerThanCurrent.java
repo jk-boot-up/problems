@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1365.v1;
 
-import java.util.*;
-
 public class SmallerThanCurrent {
 
     public int[] smallerNumbersThanCurrent(int[] nums) {

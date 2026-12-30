@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0650.v2;
 
-import java.util.*;
-
 public class TwoKeysKeyboard {
 
     public int minSteps(int n) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1710.v2;
 
-import java.util.*;
-
 public class MaximumUnitsOnTruck {
 
     public int maximumUnits(int[][] boxTypes, int truckSize) {

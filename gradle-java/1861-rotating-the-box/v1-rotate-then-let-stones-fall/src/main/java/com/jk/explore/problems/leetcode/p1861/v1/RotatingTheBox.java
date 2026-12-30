@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1861.v1;
 
-import java.util.*;
-
 public class RotatingTheBox {
 
     public char[][] rotateTheBox(char[][] boxGrid) {

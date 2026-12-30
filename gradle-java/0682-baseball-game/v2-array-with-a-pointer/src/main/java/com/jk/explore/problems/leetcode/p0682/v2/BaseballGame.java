@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0682.v2;
 
-import java.util.*;
-
 public class BaseballGame {
 
     public int calPoints(String[] operations) {

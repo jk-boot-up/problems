@@ -1,6 +1,10 @@
 package com.jk.explore.problems.leetcode.p0721.v1;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Deque;
+import java.util.List;
 
 public class AccountsMerge {
 

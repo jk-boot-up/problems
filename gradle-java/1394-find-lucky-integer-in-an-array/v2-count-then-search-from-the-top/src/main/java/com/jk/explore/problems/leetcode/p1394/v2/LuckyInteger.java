@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1394.v2;
 
-import java.util.*;
-
 public class LuckyInteger {
 
     public int findLucky(int[] arr) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0086.v2;
 
-import java.util.*;
-
 public class PartitionList {
 
     public ListNode partition(ListNode head, int x) {

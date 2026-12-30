@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0134.v2;
 
-import java.util.*;
-
 public class GasStation {
 
     public int canCompleteCircuit(int[] gas, int[] cost) {

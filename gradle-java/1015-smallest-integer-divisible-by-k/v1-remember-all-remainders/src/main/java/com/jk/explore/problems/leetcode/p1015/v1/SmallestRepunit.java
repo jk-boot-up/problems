@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1015.v1;
 
-import java.util.*;
-
 public class SmallestRepunit {
 
     public int smallestRepunitDivByK(int k) {

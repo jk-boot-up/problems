@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1796.v1;
 
-import java.util.*;
-
 public class SecondLargestDigit {
 
     public int secondHighest(String s) {

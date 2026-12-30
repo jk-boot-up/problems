@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0468.v1;
 
-import java.util.*;
-
 public class ValidateIPAddress {
 
     private static final String V4 = "(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)";

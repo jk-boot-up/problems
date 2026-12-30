@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0114.v2;
 
-import java.util.*;
-
 public class FlattenTree {
 
     public void flatten(TreeNode root) {

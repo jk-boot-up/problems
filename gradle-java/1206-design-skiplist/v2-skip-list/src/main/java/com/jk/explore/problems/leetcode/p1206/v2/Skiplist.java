@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1206.v2;
 
-import java.util.*;
+import java.util.Random;
 
 public class Skiplist {
 

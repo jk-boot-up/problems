@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0581.v2;
 
-import java.util.*;
-
 public class ShortestUnsortedSubarray {
 
     public int findUnsortedSubarray(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0221.v1;
 
-import java.util.*;
-
 public class MaximalSquare {
 
     public int maximalSquare(char[][] matrix) {

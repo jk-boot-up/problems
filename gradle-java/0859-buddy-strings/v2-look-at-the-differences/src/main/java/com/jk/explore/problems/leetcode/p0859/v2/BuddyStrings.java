@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0859.v2;
 
-import java.util.*;
-
 public class BuddyStrings {
 
     public boolean buddyStrings(String s, String goal) {

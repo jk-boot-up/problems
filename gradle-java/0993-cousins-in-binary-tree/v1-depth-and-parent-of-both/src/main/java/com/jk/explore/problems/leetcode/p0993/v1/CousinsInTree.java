@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0993.v1;
 
-import java.util.*;
-
 public class CousinsInTree {
 
     private TreeNode parentX, parentY;

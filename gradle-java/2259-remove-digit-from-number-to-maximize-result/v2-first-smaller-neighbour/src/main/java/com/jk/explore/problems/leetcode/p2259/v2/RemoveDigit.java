@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2259.v2;
 
-import java.util.*;
-
 public class RemoveDigit {
 
     public String removeDigit(String number, char digit) {

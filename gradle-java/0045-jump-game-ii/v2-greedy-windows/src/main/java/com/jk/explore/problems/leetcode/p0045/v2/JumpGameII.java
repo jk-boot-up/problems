@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0045.v2;
 
-import java.util.*;
-
 public class JumpGameII {
 
     public int jump(int[] nums) {

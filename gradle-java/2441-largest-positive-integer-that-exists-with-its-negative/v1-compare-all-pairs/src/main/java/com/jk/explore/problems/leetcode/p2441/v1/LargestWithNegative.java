@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2441.v1;
 
-import java.util.*;
-
 public class LargestWithNegative {
 
     public int findMaxK(int[] nums) {

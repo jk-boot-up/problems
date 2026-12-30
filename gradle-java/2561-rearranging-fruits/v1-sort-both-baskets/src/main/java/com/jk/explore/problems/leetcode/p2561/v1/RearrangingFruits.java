@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p2561.v1;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 
 public class RearrangingFruits {
 

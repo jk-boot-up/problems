@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2303.v2;
 
-import java.util.*;
-
 public class CalculateTax {
 
     public double calculateTax(int[][] brackets, int income) {

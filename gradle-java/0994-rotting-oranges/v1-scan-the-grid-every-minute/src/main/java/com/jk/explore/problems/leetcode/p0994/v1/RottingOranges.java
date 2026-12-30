@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0994.v1;
 
-import java.util.*;
-
 public class RottingOranges {
 
     public int orangesRotting(int[][] grid) {

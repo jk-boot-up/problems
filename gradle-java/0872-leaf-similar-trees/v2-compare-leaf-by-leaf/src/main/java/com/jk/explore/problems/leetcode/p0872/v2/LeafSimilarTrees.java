@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p0872.v2;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
+import java.util.List;
 
 public class LeafSimilarTrees {
 

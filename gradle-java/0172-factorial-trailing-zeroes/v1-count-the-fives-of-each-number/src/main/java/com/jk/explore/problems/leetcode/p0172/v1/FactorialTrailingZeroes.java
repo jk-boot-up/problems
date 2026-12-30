@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0172.v1;
 
-import java.util.*;
-
 public class FactorialTrailingZeroes {
 
     public int trailingZeroes(int n) {

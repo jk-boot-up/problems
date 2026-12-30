@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1700.v2;
 
-import java.util.*;
-
 public class StudentsUnableToEat {
 
     public int countStudents(int[] students, int[] sandwiches) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0109.v1;
 
-import java.util.*;
-
 public class SortedListToBST {
 
     public TreeNode sortedListToBST(ListNode head) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2333.v2;
 
-import java.util.*;
-
 public class MinSumSquaredDifference {
 
     public long minSumSquareDiff(int[] nums1, int[] nums2, int k1, int k2) {

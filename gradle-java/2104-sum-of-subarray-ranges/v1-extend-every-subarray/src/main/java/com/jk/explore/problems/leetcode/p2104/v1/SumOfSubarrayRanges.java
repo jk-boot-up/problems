@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2104.v1;
 
-import java.util.*;
-
 public class SumOfSubarrayRanges {
 
     public long subArrayRanges(int[] nums) {

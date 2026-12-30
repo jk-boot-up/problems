@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0050.v1;
 
-import java.util.*;
-
 public class PowXN {
 
     public double myPow(double x, int n) {

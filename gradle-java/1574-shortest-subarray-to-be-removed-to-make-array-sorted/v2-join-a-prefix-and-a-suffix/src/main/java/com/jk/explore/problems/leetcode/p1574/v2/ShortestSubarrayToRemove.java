@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1574.v2;
 
-import java.util.*;
-
 public class ShortestSubarrayToRemove {
 
     public int findLengthOfShortestSubarray(int[] arr) {

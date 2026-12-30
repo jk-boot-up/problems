@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0664.v1;
 
-import java.util.*;
-
 public class StrangePrinter {
 
     public int strangePrinter(String s) {

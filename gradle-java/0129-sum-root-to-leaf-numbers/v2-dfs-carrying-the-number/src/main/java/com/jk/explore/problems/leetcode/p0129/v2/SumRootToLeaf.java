@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0129.v2;
 
-import java.util.*;
-
 public class SumRootToLeaf {
 
     public int sumNumbers(TreeNode root) {

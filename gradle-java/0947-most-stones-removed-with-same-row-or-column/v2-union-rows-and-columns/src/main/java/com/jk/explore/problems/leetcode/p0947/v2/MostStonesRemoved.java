@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0947.v2;
 
-import java.util.*;
-
 public class MostStonesRemoved {
 
     private final MyHashMap<Integer, Integer> parent = new MyHashMap<>();

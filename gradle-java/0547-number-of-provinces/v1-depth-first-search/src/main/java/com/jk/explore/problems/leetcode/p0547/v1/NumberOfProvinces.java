@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0547.v1;
 
-import java.util.*;
-
 public class NumberOfProvinces {
 
     public int findCircleNum(int[][] isConnected) {

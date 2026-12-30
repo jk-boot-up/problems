@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0258.v1;
 
-import java.util.*;
-
 public class AddDigits {
 
     public int addDigits(int num) {

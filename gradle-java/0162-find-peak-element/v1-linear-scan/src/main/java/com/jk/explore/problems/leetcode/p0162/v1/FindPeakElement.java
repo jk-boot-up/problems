@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0162.v1;
 
-import java.util.*;
-
 public class FindPeakElement {
 
     public int findPeakElement(int[] nums) {

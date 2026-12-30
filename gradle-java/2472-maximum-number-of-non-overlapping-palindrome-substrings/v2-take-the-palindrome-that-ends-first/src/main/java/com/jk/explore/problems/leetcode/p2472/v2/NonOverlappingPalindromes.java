@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2472.v2;
 
-import java.util.*;
-
 public class NonOverlappingPalindromes {
 
     public int maxPalindromes(String s, int k) {

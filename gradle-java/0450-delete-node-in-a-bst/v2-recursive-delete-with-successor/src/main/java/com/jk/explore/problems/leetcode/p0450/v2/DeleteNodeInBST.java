@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0450.v2;
 
-import java.util.*;
-
 public class DeleteNodeInBST {
 
     public TreeNode deleteNode(TreeNode root, int key) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2529.v2;
 
-import java.util.*;
-
 public class PositiveNegativeCount {
 
     public int maximumCount(int[] nums) {
@@ -11,7 +9,7 @@ public class PositiveNegativeCount {
     private int firstAtLeast(int[] nums, int target) {
         int lo = 0, hi = nums.length;
         while (lo < hi) {
-            int mid = (lo + hi) / 2;
+            int mid = (lo + hi) >>> 1;
             if (nums[mid] >= target) hi = mid;
             else lo = mid + 1;
         }

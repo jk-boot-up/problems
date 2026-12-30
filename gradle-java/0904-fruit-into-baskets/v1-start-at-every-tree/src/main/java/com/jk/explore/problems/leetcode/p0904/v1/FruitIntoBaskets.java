@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0904.v1;
 
-import java.util.*;
-
 public class FruitIntoBaskets {
 
     public int totalFruit(int[] fruits) {

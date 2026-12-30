@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2768.v1;
 
-import java.util.*;
-
 public class CountBlackBlocks {
 
     public long[] countBlackBlocks(int m, int n, int[][] coordinates) {

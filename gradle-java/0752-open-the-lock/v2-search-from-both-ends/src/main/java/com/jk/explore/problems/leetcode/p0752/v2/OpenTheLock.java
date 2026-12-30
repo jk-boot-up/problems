@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0752.v2;
 
-import java.util.*;
-
 public class OpenTheLock {
 
     public int openLock(String[] deadends, String target) {

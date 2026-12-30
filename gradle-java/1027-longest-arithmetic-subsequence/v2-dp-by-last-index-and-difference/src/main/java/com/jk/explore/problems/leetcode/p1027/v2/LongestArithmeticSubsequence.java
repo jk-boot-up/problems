@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1027.v2;
 
-import java.util.*;
-
 public class LongestArithmeticSubsequence {
 
     public int longestArithSeqLength(int[] nums) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0268.v2;
 
-import java.util.*;
-
 public class MissingNumber {
 
     public int missingNumber(int[] nums) {

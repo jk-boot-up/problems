@@ -236,7 +236,7 @@ scores = [1,2,3,5], ages = [8,9,10,1]      → 6</code></pre>
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v1)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1626.v1;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class BestTeam {
 
@@ -244,7 +244,7 @@ public class BestTeam {
         int n = scores.length, best = 0;
         int[][] players = new int[n][];
         for (int i = 0; i &lt; n; i++) players[i] = new int[]{ages[i], scores[i]};
-        Arrays.sort(players, (a, b) -&gt; a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        Arrays.sort(players, (a, b) -&gt; a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         int[] team = new int[n];
         for (int i = 0; i &lt; n; i++) {
             for (int j = 0; j &lt; i; j++) if (players[j][1] &lt;= players[i][1]) team[i] = Math.max(team[i], team[j]);

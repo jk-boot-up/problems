@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0153.v2;
 
-import java.util.*;
-
 public class FindMinimumRotated {
 
     public int findMin(int[] nums) {

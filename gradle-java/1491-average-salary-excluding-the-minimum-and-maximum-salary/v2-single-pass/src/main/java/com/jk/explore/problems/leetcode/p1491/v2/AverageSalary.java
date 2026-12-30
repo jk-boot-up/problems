@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1491.v2;
 
-import java.util.*;
-
 public class AverageSalary {
 
     public double average(int[] salary) {

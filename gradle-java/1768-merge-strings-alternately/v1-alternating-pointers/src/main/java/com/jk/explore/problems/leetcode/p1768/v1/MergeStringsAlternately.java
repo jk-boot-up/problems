@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1768.v1;
 
-import java.util.*;
-
 public class MergeStringsAlternately {
 
     public String mergeAlternately(String word1, String word2) {

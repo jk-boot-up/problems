@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0958.v1;
 
-import java.util.*;
-
 public class CompleteTree {
 
     public boolean isCompleteTree(TreeNode root) {

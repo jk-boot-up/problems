@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0819.v2;
 
-import java.util.*;
-
 public class MostCommonWord {
 
     public String mostCommonWord(String paragraph, String[] banned) {

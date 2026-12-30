@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0526.v1;
 
-import java.util.*;
-
 public class BeautifulArrangement {
 
     public int countArrangement(int n) {

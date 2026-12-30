@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0460.v1;
 
-import java.util.*;
-
 public class LFUCache {
 
     private final int capacity;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1639.v2;
 
-import java.util.*;
-
 public class WaysToFormTarget {
 
     public int numWays(String[] words, String target) {

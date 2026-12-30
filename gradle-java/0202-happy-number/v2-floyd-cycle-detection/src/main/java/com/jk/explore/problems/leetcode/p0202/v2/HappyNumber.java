@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0202.v2;
 
-import java.util.*;
-
 public class HappyNumber {
 
     private static int next(int x) {

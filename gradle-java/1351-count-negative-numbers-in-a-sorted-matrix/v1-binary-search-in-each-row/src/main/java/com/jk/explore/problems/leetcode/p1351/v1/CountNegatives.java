@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1351.v1;
 
-import java.util.*;
-
 public class CountNegatives {
 
     public int countNegatives(int[][] grid) {
@@ -9,7 +7,7 @@ public class CountNegatives {
         for (int[] row : grid) {
             int low = 0, high = row.length;
             while (low < high) {
-                int mid = (low + high) / 2;
+                int mid = (low + high) >>> 1;
                 if (row[mid] < 0) high = mid;
                 else low = mid + 1;
             }

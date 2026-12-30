@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0376.v2;
 
-import java.util.*;
-
 public class WiggleSubsequence {
 
     public int wiggleMaxLength(int[] nums) {

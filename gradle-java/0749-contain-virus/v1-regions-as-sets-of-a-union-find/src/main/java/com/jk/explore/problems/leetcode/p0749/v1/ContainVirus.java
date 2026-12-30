@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0749.v1;
 
-import java.util.*;
-
 public class ContainVirus {
 
     private static final int[][] DIRS = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}};

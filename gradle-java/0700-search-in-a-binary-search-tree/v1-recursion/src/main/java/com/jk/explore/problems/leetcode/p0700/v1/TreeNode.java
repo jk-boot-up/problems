@@ -1,6 +1,10 @@
 package com.jk.explore.problems.leetcode.p0700.v1;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Deque;
+import java.util.LinkedList;
+import java.util.List;
 
 /** Binary tree node used by the LeetCode tree problems. */
 public class TreeNode {
@@ -31,7 +35,7 @@ public class TreeNode {
     /** Serializes a tree to LeetCode level-order notation with trailing nulls removed. */
     public static List<Integer> toList(TreeNode root) {
         List<Integer> out = new ArrayList<>();
-        Deque<TreeNode> queue = new LinkedList<>();
+        Deque<TreeNode> queue = new LinkedList<>(); // ArrayDeque does not allow null
         queue.add(root);
         while (!queue.isEmpty()) {
             TreeNode node = queue.poll();

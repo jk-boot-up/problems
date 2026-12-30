@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0021.v2;
 
-import java.util.*;
-
 public class MergeTwoSortedLists {
 
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1446.v2;
 
-import java.util.*;
-
 public class PowerOfString {
 
     public int maxPower(String s) {

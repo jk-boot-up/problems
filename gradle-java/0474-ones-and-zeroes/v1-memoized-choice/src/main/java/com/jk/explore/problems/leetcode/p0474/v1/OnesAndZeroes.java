@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0474.v1;
 
-import java.util.*;
-
 public class OnesAndZeroes {
 
     private int[][] weight;

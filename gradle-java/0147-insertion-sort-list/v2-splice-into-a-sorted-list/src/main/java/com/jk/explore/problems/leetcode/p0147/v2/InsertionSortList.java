@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0147.v2;
 
-import java.util.*;
-
 public class InsertionSortList {
 
     public ListNode insertionSortList(ListNode head) {

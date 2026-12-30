@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1081.v1;
 
-import java.util.*;
-
 public class SmallestDistinctSubsequence {
 
     private String best;

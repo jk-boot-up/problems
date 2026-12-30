@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3345.v1;
 
-import java.util.*;
-
 public class DivisibleDigitProduct {
 
     public int smallestNumber(int n, int t) {

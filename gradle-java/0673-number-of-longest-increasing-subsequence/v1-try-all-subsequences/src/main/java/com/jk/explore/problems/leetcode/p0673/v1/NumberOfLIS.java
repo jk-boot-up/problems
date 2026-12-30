@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0673.v1;
 
-import java.util.*;
-
 public class NumberOfLIS {
 
     private int longest, count;

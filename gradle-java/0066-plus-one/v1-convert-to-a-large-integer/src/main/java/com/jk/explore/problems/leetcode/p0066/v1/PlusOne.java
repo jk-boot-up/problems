@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0066.v1;
 
-import java.util.*;
-
 public class PlusOne {
 
     public int[] plusOne(int[] digits) {

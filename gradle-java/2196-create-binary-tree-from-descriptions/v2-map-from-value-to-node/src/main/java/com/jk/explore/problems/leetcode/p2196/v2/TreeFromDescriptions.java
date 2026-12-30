@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2196.v2;
 
-import java.util.*;
-
 public class TreeFromDescriptions {
 
     public TreeNode createBinaryTree(int[][] descriptions) {

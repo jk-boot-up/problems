@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0079.v2;
 
-import java.util.*;
-
 public class WordSearch {
 
     public boolean exist(char[][] board, String word) {

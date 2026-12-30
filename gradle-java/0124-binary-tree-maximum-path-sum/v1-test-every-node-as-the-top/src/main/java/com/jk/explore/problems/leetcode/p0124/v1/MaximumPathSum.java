@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0124.v1;
 
-import java.util.*;
-
 public class MaximumPathSum {
 
     public int maxPathSum(TreeNode root) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0211.v2;
 
-import java.util.*;
-
 public class WordDictionary {
 
     private static final class Node {

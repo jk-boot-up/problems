@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2360.v2;
 
-import java.util.*;
-
 public class LongestCycle {
 
     public int longestCycle(int[] edges) {

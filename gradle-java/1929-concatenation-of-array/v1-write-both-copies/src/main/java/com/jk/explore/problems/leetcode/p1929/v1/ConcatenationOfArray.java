@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1929.v1;
 
-import java.util.*;
-
 public class ConcatenationOfArray {
 
     public int[] getConcatenation(int[] nums) {

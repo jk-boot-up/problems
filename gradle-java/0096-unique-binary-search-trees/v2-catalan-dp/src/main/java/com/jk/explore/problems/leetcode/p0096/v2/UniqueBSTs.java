@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0096.v2;
 
-import java.util.*;
-
 public class UniqueBSTs {
 
     public int numTrees(int n) {

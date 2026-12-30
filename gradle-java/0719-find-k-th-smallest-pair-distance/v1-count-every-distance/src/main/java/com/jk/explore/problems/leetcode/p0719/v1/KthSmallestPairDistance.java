@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0719.v1;
 
-import java.util.*;
-
 public class KthSmallestPairDistance {
 
     public int smallestDistancePair(int[] nums, int k) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1051.v2;
 
-import java.util.*;
-
 public class HeightChecker {
 
     public int heightChecker(int[] heights) {

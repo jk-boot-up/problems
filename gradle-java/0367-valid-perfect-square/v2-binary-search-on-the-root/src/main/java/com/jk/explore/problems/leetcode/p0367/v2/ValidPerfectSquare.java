@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0367.v2;
 
-import java.util.*;
-
 public class ValidPerfectSquare {
 
     public boolean isPerfectSquare(int num) {

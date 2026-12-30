@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1863.v2;
 
-import java.util.*;
-
 public class SubsetXorTotals {
 
     public int subsetXORSum(int[] nums) {

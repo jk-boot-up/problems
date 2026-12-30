@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3202.v2;
 
-import java.util.*;
-
 public class ValidSubsequenceTwo {
 
     public int maximumLength(int[] nums, int k) {

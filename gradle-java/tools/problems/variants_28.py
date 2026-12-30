@@ -18,7 +18,7 @@ public class CountNegatives {
         for (int[] row : grid) {
             int low = 0, high = row.length;
             while (low < high) {
-                int mid = (low + high) / 2;
+                int mid = (low + high) >>> 1;
                 if (row[mid] < 0) high = mid;
                 else low = mid + 1;
             }
@@ -284,7 +284,7 @@ java=r'''
 public class MaximumUnitsOnTruck {
 
     public int maximumUnits(int[][] boxTypes, int truckSize) {
-        Arrays.sort(boxTypes, (a, b) -> b[1] - a[1]);
+        Arrays.sort(boxTypes, (a, b) -> Integer.compare(b[1], a[1]));
         int units = 0;
         for (int[] type : boxTypes) {
             int boxes = Math.min(type[0], truckSize);

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0037.v1;
 
-import java.util.*;
-
 public class SudokuSolver {
 
     public void solveSudoku(char[][] board) {

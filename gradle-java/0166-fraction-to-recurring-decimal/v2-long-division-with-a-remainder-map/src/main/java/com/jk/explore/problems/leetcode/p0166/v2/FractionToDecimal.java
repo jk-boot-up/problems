@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0166.v2;
 
-import java.util.*;
-
 public class FractionToDecimal {
 
     public String fractionToDecimal(int numerator, int denominator) {

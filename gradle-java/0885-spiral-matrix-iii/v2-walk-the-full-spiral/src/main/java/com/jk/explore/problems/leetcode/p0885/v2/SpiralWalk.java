@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0885.v2;
 
-import java.util.*;
-
 public class SpiralWalk {
 
     public int[][] spiralMatrixIII(int rows, int cols, int rStart, int cStart) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2948.v1;
 
-import java.util.*;
-
 public class SmallestArrayBySwapping {
 
     public int[] lexicographicallySmallestArray(int[] nums, int limit) {

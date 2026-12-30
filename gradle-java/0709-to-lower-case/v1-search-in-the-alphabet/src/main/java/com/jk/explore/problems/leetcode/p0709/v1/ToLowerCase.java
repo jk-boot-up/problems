@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0709.v1;
 
-import java.util.*;
-
 public class ToLowerCase {
 
     public String toLowerCase(String s) {

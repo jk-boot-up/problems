@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2747.v1;
 
-import java.util.*;
-
 public class ZeroRequestServers {
 
     public int[] countServers(int n, int[][] logs, int x, int[] queries) {

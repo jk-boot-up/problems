@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1647.v1;
 
-import java.util.*;
-
 public class UniqueFrequencies {
 
     public int minDeletions(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0400.v1;
 
-import java.util.*;
-
 public class NthDigit {
 
     public int findNthDigit(int n) {

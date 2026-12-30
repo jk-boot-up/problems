@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2193.v1;
 
-import java.util.*;
-
 public class PalindromeMoves {
 
     public int minMovesToMakePalindrome(String s) {

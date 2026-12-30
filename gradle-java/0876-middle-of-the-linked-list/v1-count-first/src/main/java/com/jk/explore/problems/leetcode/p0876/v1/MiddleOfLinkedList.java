@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0876.v1;
 
-import java.util.*;
-
 public class MiddleOfLinkedList {
 
     public ListNode middleNode(ListNode head) {

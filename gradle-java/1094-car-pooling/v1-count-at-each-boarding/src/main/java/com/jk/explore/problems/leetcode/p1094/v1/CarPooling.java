@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1094.v1;
 
-import java.util.*;
-
 public class CarPooling {
 
     public boolean carPooling(int[][] trips, int capacity) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0498.v2;
 
-import java.util.*;
-
 public class DiagonalTraverse {
 
     public int[] findDiagonalOrder(int[][] mat) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0088.v2;
 
-import java.util.*;
-
 public class MergeSortedArray {
 
     public void merge(int[] nums1, int m, int[] nums2, int n) {

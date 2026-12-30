@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0930.v3;
 
-import java.util.*;
-
 public class BinarySubarraysWithSum {
 
     public int numSubarraysWithSum(int[] nums, int goal) {

@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p2187.v1;
 
-import java.util.*;
+import java.util.Comparator;
+import java.util.PriorityQueue;
 
 public class MinimumTripTime {
 

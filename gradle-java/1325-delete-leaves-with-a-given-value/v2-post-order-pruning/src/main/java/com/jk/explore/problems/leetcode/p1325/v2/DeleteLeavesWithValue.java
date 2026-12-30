@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1325.v2;
 
-import java.util.*;
-
 public class DeleteLeavesWithValue {
 
     public TreeNode removeLeafNodes(TreeNode root, int target) {

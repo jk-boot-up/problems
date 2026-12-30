@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0821.v1;
 
-import java.util.*;
-
 public class DistanceToCharacter {
 
     public int[] shortestToChar(String s, char c) {

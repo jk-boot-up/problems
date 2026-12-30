@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1732.v2;
 
-import java.util.*;
-
 public class HighestAltitude {
 
     public int largestAltitude(int[] gain) {

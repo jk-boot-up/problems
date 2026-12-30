@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2101.v2;
 
-import java.util.*;
-
 public class DetonateBombs {
 
     public int maximumDetonation(int[][] bombs) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1249.v2;
 
-import java.util.*;
-
 public class MinRemoveToMakeValid {
 
     public String minRemoveToMakeValid(String s) {

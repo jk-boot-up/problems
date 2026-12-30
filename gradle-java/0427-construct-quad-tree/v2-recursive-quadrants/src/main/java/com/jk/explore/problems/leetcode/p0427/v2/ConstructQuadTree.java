@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0427.v2;
 
-import java.util.*;
-
 public class ConstructQuadTree {
 
     /** Quad tree node. */

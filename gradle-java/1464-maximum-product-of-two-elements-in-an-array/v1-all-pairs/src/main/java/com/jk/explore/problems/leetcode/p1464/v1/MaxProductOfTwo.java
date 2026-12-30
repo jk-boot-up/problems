@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1464.v1;
 
-import java.util.*;
-
 public class MaxProductOfTwo {
 
     public int maxProduct(int[] nums) {

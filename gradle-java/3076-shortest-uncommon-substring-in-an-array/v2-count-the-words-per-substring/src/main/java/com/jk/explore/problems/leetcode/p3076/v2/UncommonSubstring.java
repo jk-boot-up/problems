@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3076.v2;
 
-import java.util.*;
-
 public class UncommonSubstring {
 
     public String[] shortestSubstrings(String[] arr) {

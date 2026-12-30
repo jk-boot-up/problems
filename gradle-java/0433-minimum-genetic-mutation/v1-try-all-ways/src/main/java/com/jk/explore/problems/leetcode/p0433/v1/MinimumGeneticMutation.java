@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0433.v1;
 
-import java.util.*;
-
 public class MinimumGeneticMutation {
 
     public int minMutation(String startGene, String endGene, String[] bank) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0718.v1;
 
-import java.util.*;
-
 public class LongestRepeatedSubarray {
 
     public int findLength(int[] nums1, int[] nums2) {

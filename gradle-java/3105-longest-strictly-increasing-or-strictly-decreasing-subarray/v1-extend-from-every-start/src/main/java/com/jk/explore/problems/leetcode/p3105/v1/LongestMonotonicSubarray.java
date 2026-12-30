@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3105.v1;
 
-import java.util.*;
-
 public class LongestMonotonicSubarray {
 
     public int longestMonotonicSubarray(int[] nums) {

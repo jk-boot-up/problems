@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0007.v1;
 
-import java.util.*;
-
 public class ReverseInteger {
 
     public int reverse(int x) {

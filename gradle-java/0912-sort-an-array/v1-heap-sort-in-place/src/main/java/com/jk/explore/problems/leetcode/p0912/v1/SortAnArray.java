@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0912.v1;
 
-import java.util.*;
-
 public class SortAnArray {
 
     public int[] sortArray(int[] nums) {

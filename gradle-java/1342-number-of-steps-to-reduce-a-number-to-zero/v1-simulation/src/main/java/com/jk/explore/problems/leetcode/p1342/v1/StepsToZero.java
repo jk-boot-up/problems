@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1342.v1;
 
-import java.util.*;
-
 public class StepsToZero {
 
     public int numberOfSteps(int num) {

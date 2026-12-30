@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1041.v1;
 
-import java.util.*;
-
 public class RobotBoundedInCircle {
 
     public boolean isRobotBounded(String instructions) {

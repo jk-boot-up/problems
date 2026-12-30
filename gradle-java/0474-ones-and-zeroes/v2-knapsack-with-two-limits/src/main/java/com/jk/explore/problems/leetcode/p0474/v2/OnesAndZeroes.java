@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0474.v2;
 
-import java.util.*;
-
 public class OnesAndZeroes {
 
     public int findMaxForm(String[] strs, int m, int n) {

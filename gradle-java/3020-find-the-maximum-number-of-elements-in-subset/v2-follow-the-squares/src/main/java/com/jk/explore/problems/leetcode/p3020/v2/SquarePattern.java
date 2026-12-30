@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3020.v2;
 
-import java.util.*;
-
 public class SquarePattern {
 
     public int maximumLength(int[] nums) {

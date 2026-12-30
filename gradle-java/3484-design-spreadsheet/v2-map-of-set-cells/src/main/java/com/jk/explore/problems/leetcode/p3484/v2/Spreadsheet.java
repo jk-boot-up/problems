@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3484.v2;
 
-import java.util.*;
-
 public class Spreadsheet {
 
     private final MyHashMap<String, Integer> cells = new MyHashMap<>();

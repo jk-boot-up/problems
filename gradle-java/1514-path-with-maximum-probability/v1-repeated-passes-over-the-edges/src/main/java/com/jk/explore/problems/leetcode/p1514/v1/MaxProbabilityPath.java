@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1514.v1;
 
-import java.util.*;
-
 public class MaxProbabilityPath {
 
     public double maxProbability(int n, int[][] edges, double[] succProb, int start, int end) {

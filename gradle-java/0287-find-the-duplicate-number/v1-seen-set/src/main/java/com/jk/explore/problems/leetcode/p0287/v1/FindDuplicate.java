@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0287.v1;
 
-import java.util.*;
-
 public class FindDuplicate {
 
     public int findDuplicate(int[] nums) {

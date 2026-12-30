@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0100.v1;
 
-import java.util.*;
+import java.util.LinkedList;
 
 public class SameTree {
 

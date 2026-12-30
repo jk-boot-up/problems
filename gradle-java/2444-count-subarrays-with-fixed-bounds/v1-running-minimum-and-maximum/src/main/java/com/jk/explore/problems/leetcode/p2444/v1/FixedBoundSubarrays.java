@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2444.v1;
 
-import java.util.*;
-
 public class FixedBoundSubarrays {
 
     public long countSubarrays(int[] nums, int minK, int maxK) {

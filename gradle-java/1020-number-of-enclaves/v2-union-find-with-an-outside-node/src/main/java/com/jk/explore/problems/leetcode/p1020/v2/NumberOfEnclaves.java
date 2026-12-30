@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1020.v2;
 
-import java.util.*;
-
 public class NumberOfEnclaves {
 
     public int numEnclaves(int[][] grid) {

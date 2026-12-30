@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1047.v2;
 
-import java.util.*;
-
 public class RemoveAdjacentDuplicates {
 
     public String removeDuplicates(String s) {

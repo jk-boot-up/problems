@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0507.v2;
 
-import java.util.*;
-
 public class PerfectNumber {
 
     public boolean checkPerfectNumber(int num) {

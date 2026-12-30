@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1498.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class NumSubseqSumCondition {
 

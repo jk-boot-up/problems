@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0845.v1;
 
-import java.util.*;
-
 public class LongestMountain {
 
     public int longestMountain(int[] arr) {

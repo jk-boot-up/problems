@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1248.v3;
 
-import java.util.*;
-
 public class NiceSubarrays {
 
     public int numberOfSubarrays(int[] nums, int k) {

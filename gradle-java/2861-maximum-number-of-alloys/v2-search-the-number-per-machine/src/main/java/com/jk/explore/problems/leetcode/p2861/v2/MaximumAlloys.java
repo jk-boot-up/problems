@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p2861.v2;
 
-import java.util.*;
+import java.util.List;
 
 public class MaximumAlloys {
 

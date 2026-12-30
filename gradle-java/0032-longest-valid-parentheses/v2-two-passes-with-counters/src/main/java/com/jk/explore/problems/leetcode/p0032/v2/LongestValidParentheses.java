@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0032.v2;
 
-import java.util.*;
-
 public class LongestValidParentheses {
 
     public int longestValidParentheses(String s) {

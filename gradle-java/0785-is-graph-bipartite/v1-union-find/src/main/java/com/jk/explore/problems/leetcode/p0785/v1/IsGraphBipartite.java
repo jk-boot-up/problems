@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0785.v1;
 
-import java.util.*;
-
 public class IsGraphBipartite {
 
     public boolean isBipartite(int[][] graph) {

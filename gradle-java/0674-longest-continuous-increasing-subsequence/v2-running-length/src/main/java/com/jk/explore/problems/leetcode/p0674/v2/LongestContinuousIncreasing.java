@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0674.v2;
 
-import java.util.*;
-
 public class LongestContinuousIncreasing {
 
     public int findLengthOfLCIS(int[] nums) {

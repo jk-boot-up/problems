@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1347.v2;
 
-import java.util.*;
-
 public class MinStepsAnagram {
 
     public int minSteps(String s, String t) {

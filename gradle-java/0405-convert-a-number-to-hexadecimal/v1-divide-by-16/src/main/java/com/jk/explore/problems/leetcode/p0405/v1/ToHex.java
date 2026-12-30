@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0405.v1;
 
-import java.util.*;
-
 public class ToHex {
 
     public String toHex(int num) {

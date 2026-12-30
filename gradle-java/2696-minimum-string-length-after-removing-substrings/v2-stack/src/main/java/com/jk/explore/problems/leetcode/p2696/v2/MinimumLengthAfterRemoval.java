@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p2696.v2;
 
-import java.util.*;
+import java.util.ArrayDeque;
+import java.util.Deque;
 
 public class MinimumLengthAfterRemoval {
 

@@ -605,7 +605,7 @@ java=r'''
 public class MinimumBagLimit {
 
     public int minimumSize(int[] nums, int maxOperations) {
-        PriorityQueue<int[]> bags = new PriorityQueue<>((a, b) -> largest(b) - largest(a));
+        PriorityQueue<int[]> bags = new PriorityQueue<>((a, b) -> Integer.compare(largest(b), largest(a)));
         for (int x : nums) bags.add(new int[]{x, 1});
         for (int k = 0; k < maxOperations; k++) {
             int[] bag = bags.poll();
@@ -1768,7 +1768,7 @@ public class MatchingSubsequences {
                 List<Integer> list = places.get(word.charAt(k) - 'a');
                 int lo = 0, hi = list.size();
                 while (lo < hi) {
-                    int mid = (lo + hi) / 2;
+                    int mid = (lo + hi) >>> 1;
                     if (list.get(mid) > last) hi = mid;
                     else lo = mid + 1;
                 }

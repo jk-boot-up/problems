@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1559.v2;
 
-import java.util.*;
-
 public class CyclesInGrid {
 
     public boolean containsCycle(char[][] grid) {

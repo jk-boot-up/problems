@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2615.v1;
 
-import java.util.*;
-
 public class SumOfDistances {
 
     public long[] distance(int[] nums) {

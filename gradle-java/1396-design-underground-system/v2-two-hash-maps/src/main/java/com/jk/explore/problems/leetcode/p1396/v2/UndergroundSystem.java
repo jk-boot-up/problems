@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1396.v2;
 
-import java.util.*;
-
 public class UndergroundSystem {
 
     private record Trip(String station, int time) {}

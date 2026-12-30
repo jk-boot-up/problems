@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2438.v2;
 
-import java.util.*;
-
 public class PowerRangeProducts {
 
     public int[] productQueries(int n, int[][] queries) {

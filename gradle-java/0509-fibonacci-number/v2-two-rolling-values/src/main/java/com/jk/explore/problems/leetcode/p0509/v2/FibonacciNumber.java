@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0509.v2;
 
-import java.util.*;
-
 public class FibonacciNumber {
 
     public int fib(int n) {

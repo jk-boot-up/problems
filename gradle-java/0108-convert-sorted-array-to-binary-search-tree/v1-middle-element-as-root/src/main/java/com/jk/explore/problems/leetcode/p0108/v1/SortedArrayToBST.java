@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0108.v1;
 
-import java.util.*;
-
 public class SortedArrayToBST {
 
     public TreeNode sortedArrayToBST(int[] nums) {

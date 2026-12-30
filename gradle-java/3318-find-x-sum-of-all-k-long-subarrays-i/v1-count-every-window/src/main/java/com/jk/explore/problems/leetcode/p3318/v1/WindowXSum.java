@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3318.v1;
 
-import java.util.*;
-
 public class WindowXSum {
 
     public int[] findXSum(int[] nums, int k, int x) {

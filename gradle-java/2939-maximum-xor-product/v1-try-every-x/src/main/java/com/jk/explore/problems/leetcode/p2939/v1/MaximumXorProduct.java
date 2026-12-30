@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2939.v1;
 
-import java.util.*;
-
 public class MaximumXorProduct {
 
     public int maximumXorProduct(long a, long b, int n) {

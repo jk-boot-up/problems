@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0778.v2;
 
-import java.util.*;
-
 public class SwimInRisingWater {
 
     public int swimInWater(int[][] grid) {

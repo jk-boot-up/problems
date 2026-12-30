@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0647.v2;
 
-import java.util.*;
-
 public class PalindromicSubstrings {
 
     public int countSubstrings(String s) {

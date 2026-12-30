@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1382.v1;
 
-import java.util.*;
-
 public class BalanceTree {
 
     public TreeNode balanceBST(TreeNode root) {

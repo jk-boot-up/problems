@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1304.v2;
 
-import java.util.*;
-
 public class SumZero {
 
     public int[] sumZero(int n) {

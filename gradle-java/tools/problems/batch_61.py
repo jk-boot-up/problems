@@ -347,7 +347,7 @@ java=r'''
 public class JumpGameSix {
 
     public int maxResult(int[] nums, int k) {
-        PriorityQueue<int[]> best = new PriorityQueue<>((a, b) -> b[0] - a[0]);
+        PriorityQueue<int[]> best = new PriorityQueue<>((a, b) -> Integer.compare(b[0], a[0]));
         int score = nums[0];
         best.add(new int[]{score, 0});
         for (int i = 1; i < nums.length; i++) {
@@ -492,7 +492,7 @@ public class EventsByValue {
         for (int i = 0; i < n; i++) {
             int lo = 0, hi = i;
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (e[mid][1] < e[i][0]) lo = mid + 1;
                 else hi = mid;
             }
@@ -1142,7 +1142,7 @@ public class MinimumAreaRectangle {
 
     public int minAreaRect(int[][] points) {
         int[][] p = points.clone();
-        Arrays.sort(p, (a, b) -> a[0] != b[0] ? a[0] - b[0] : a[1] - b[1]);
+        Arrays.sort(p, (a, b) -> a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(a[1], b[1]));
         MyHashMap<Long, Integer> last = new MyHashMap<>();
         int best = Integer.MAX_VALUE;
         for (int j = 0; j < p.length; j++) {
@@ -1246,7 +1246,7 @@ public class TaxiEarnings {
         for (int i = 0; i < r.length; i++) {
             int lo = 0, hi = i;
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (r[mid][1] <= r[i][0]) lo = mid + 1;
                 else hi = mid;
             }

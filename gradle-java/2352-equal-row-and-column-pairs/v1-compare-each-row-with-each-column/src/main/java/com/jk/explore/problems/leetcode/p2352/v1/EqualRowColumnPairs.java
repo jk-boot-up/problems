@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2352.v1;
 
-import java.util.*;
-
 public class EqualRowColumnPairs {
 
     public int equalPairs(int[][] grid) {

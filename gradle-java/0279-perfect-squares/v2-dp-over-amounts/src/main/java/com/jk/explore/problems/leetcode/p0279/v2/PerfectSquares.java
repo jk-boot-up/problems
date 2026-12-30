@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0279.v2;
 
-import java.util.*;
-
 public class PerfectSquares {
 
     public int numSquares(int n) {

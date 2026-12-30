@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3034.v1;
 
-import java.util.*;
-
 public class MatchPattern {
 
     public int countMatchingSubarrays(int[] nums, int[] pattern) {

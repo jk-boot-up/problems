@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0012.v1;
 
-import java.util.*;
-
 public class IntegerToRoman {
 
     private static final String[] THOUSANDS = {"", "M", "MM", "MMM"};

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0082.v1;
 
-import java.util.*;
-
 public class RemoveDuplicatesListII {
 
     public ListNode deleteDuplicates(ListNode head) {

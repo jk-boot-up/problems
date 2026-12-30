@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1752.v1;
 
-import java.util.*;
-
 public class SortedAndRotated {
 
     public boolean check(int[] nums) {

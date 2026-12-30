@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0233.v2;
 
-import java.util.*;
-
 public class NumberOfDigitOne {
 
     public int countDigitOne(int n) {

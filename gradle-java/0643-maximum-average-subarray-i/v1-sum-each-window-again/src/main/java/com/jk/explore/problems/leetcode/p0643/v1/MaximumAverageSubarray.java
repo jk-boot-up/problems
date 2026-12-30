@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0643.v1;
 
-import java.util.*;
-
 public class MaximumAverageSubarray {
 
     public double findMaxAverage(int[] nums, int k) {

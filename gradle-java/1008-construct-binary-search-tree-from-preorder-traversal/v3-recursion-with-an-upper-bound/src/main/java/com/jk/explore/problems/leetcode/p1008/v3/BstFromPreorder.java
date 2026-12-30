@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1008.v3;
 
-import java.util.*;
-
 public class BstFromPreorder {
 
     private int next;

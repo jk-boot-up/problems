@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0392.v2;
 
-import java.util.*;
-
 public class IsSubsequence {
 
     public boolean isSubsequence(String s, String t) {

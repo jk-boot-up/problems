@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0518.v2;
 
-import java.util.*;
-
 public class CoinChangeII {
 
     public int change(int amount, int[] coins) {

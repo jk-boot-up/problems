@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0980.v1;
 
-import java.util.*;
-
 public class UniquePathsThree {
 
     private MyHashMap<Integer, Integer> memo;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1381.v1;
 
-import java.util.*;
-
 public class CustomStack {
 
     private final int[] values;

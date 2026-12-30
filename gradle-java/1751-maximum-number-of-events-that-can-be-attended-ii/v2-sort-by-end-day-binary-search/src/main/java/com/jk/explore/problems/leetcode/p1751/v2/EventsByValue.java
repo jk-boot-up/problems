@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1751.v2;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.Comparator;
 
 public class EventsByValue {
 
@@ -12,7 +13,7 @@ public class EventsByValue {
         for (int i = 0; i < n; i++) {
             int lo = 0, hi = i;
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (e[mid][1] < e[i][0]) lo = mid + 1;
                 else hi = mid;
             }

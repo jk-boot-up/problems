@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1266.v2;
 
-import java.util.*;
-
 public class VisitAllPoints {
 
     public int minTimeToVisitAllPoints(int[][] points) {

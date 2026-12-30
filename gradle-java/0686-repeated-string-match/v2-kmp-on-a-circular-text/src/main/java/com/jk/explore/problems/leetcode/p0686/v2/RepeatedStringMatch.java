@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0686.v2;
 
-import java.util.*;
-
 public class RepeatedStringMatch {
 
     public int repeatedStringMatch(String a, String b) {

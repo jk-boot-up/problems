@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0006.v2;
 
-import java.util.*;
-
 public class ZigzagConversion {
 
     public String convert(String s, int numRows) {

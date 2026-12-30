@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1792.v2;
 
-import java.util.*;
+import java.util.PriorityQueue;
 
 public class AveragePassRatio {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1028.v1;
 
-import java.util.*;
-
 public class RecoverTree {
 
     private String s;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0813.v1;
 
-import java.util.*;
-
 public class SumOfAverages {
 
     public double largestSumOfAverages(int[] nums, int k) {

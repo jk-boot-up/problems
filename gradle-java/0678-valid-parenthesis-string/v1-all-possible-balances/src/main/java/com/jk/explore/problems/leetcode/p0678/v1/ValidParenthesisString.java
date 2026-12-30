@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0678.v1;
 
-import java.util.*;
-
 public class ValidParenthesisString {
 
     public boolean checkValidString(String s) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0968.v2;
 
-import java.util.*;
-
 public class BinaryTreeCameras {
 
     private static final int UNCOVERED = 0, CAMERA = 1, COVERED = 2;

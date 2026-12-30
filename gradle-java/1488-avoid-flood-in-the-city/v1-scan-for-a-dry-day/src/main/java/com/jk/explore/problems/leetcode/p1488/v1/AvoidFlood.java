@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1488.v1;
 
-import java.util.*;
-
 public class AvoidFlood {
 
     public int[] avoidFlood(int[] rains) {

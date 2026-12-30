@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2336.v1;
 
-import java.util.*;
-
 public class SmallestInfiniteSet {
 
     private final MyHashSet<Integer> removed = new MyHashSet<>();

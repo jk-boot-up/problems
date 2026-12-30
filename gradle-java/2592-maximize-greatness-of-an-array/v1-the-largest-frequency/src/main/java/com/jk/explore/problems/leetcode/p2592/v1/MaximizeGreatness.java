@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2592.v1;
 
-import java.util.*;
-
 public class MaximizeGreatness {
 
     public int maximizeGreatness(int[] nums) {

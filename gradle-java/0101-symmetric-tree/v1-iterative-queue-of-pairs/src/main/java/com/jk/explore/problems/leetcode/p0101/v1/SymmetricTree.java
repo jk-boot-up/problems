@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0101.v1;
 
-import java.util.*;
+import java.util.Deque;
+import java.util.LinkedList;
 
 public class SymmetricTree {
 

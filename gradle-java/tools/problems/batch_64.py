@@ -625,7 +625,7 @@ public class ShortestSubarrayToRemove {
         for (int left = 0; left < start && (left == 0 || arr[left - 1] <= arr[left]); left++) {
             int lo = start, hi = n;
             while (lo < hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) >>> 1;
                 if (arr[mid] >= arr[left]) hi = mid;
                 else lo = mid + 1;
             }
@@ -1124,7 +1124,7 @@ public class KthSmallestPairDistance {
         Arrays.sort(nums);
         int lo = 0, hi = nums[nums.length - 1] - nums[0];
         while (lo < hi) {
-            int limit = (lo + hi) / 2, pairs = 0;
+            int limit = (lo + hi) >>> 1, pairs = 0;
             for (int l = 0, r = 1; r < nums.length; r++) {
                 while (nums[r] - nums[l] > limit) l++;
                 pairs += r - l;
@@ -1333,7 +1333,7 @@ public class LongestRepeatedSubarray {
     public int findLength(int[] nums1, int[] nums2) {
         int lo = 0, hi = Math.min(nums1.length, nums2.length);
         while (lo < hi) {
-            int length = (lo + hi + 1) / 2;
+            int length = (lo + hi + 1) >>> 1;
             if (common(nums1, nums2, length)) lo = length;
             else hi = length - 1;
         }
@@ -1405,7 +1405,7 @@ public class ClosestToZero {
     public int findClosestNumber(int[] nums) {
         List<Integer> list = new ArrayList<>();
         for (int x : nums) list.add(x);
-        list.sort((a, b) -> Math.abs(a) != Math.abs(b) ? Math.abs(a) - Math.abs(b) : b - a);
+        list.sort((a, b) -> Math.abs(a) != Math.abs(b) ? Integer.compare(Math.abs(a), Math.abs(b)) : Integer.compare(b, a));
         return list.getFirst();
     }
 }

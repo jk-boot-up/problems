@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0025.v2;
 
-import java.util.*;
-
 public class ReverseKGroup {
 
     public ListNode reverseKGroup(ListNode head, int k) {

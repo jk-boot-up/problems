@@ -1,6 +1,9 @@
 package com.jk.explore.problems.leetcode.p1606.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.PriorityQueue;
+import java.util.TreeSet;
 
 public class BusiestServers {
 

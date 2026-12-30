@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0968.v1;
 
-import java.util.*;
-
 public class BinaryTreeCameras {
 
     private static final int INF = 1_000_000;

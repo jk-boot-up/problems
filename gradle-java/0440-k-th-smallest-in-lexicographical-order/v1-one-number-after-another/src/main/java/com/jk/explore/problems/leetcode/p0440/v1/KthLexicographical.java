@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0440.v1;
 
-import java.util.*;
-
 public class KthLexicographical {
 
     public int findKthNumber(int n, int k) {

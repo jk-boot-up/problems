@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p1382.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class BalanceTree {
 
@@ -19,7 +20,7 @@ public class BalanceTree {
 
     private TreeNode build(List<TreeNode> sorted, int from, int to) {
         if (from > to) return null;
-        int mid = (from + to) / 2;
+        int mid = (from + to) >>> 1;
         TreeNode root = sorted.get(mid);
         root.left = build(sorted, from, mid - 1);
         root.right = build(sorted, mid + 1, to);

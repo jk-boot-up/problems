@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0697.v1;
 
-import java.util.*;
-
 public class DegreeOfArray {
 
     public int findShortestSubArray(int[] nums) {

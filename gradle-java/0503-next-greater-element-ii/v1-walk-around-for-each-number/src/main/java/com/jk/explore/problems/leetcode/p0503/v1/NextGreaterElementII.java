@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0503.v1;
 
-import java.util.*;
-
 public class NextGreaterElementII {
 
     public int[] nextGreaterElements(int[] nums) {

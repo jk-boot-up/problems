@@ -235,15 +235,13 @@ inventory = [3,5], orders = 6 → 19   (5 + 4 + 3 + 3 + 2 + 2)</code></pre>
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p1648.v2;
 
-import java.util.*;
-
 public class SellColoredBalls {
 
     public int maxProfit(int[] inventory, int orders) {
         long lo = 1, hi = 1;
         for (int x : inventory) hi = Math.max(hi, x + 1L);
         while (lo &lt; hi) {
-            long mid = (lo + hi) / 2, count = 0;
+            long mid = (lo + hi) &gt;&gt;&gt; 1, count = 0;
             for (int x : inventory) count += Math.max(0, x - mid + 1);
             if (count &lt;= orders) hi = mid;
             else lo = mid + 1;

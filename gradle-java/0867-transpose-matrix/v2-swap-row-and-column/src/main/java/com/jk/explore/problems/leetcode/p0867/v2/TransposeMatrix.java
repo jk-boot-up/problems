@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0867.v2;
 
-import java.util.*;
-
 public class TransposeMatrix {
 
     public int[][] transpose(int[][] matrix) {

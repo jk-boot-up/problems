@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1800.v2;
 
-import java.util.*;
-
 public class MaximumAscendingSum {
 
     public int maxAscendingSum(int[] nums) {

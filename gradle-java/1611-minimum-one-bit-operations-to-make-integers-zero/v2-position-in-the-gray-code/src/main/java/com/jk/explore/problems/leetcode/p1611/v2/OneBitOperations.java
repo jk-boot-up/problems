@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1611.v2;
 
-import java.util.*;
-
 public class OneBitOperations {
 
     public int minimumOneBitOperations(int n) {

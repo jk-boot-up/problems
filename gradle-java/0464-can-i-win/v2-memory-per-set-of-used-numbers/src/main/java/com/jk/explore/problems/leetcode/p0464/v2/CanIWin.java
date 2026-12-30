@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0464.v2;
 
-import java.util.*;
-
 public class CanIWin {
 
     private Boolean[] memo;

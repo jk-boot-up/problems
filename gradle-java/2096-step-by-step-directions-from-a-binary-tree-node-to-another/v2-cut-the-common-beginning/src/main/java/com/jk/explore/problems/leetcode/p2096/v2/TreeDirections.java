@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2096.v2;
 
-import java.util.*;
-
 public class TreeDirections {
 
     public String getDirections(TreeNode root, int startValue, int destValue) {

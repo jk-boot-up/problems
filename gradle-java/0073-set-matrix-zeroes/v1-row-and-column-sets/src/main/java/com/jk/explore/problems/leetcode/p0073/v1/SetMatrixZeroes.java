@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0073.v1;
 
-import java.util.*;
-
 public class SetMatrixZeroes {
 
     public void setZeroes(int[][] matrix) {

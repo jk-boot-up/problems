@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2483.v1;
 
-import java.util.*;
-
 public class BestClosingTime {
 
     public int bestClosingTime(String customers) {

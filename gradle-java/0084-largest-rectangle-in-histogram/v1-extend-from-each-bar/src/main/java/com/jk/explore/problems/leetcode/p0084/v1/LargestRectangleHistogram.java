@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0084.v1;
 
-import java.util.*;
-
 public class LargestRectangleHistogram {
 
     public int largestRectangleArea(int[] heights) {

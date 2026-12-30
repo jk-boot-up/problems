@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p2197.v2;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class ReplaceNonCoprimes {
 

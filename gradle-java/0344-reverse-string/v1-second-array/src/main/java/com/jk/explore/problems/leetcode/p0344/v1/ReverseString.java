@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0344.v1;
 
-import java.util.*;
-
 public class ReverseString {
 
     public void reverseString(char[] s) {

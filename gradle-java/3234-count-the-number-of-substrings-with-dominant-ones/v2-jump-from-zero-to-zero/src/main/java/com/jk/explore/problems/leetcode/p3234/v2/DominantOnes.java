@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3234.v2;
 
-import java.util.*;
-
 public class DominantOnes {
 
     public int numberOfSubstrings(String s) {

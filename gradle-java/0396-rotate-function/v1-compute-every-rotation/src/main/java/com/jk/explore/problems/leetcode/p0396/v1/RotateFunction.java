@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0396.v1;
 
-import java.util.*;
-
 public class RotateFunction {
 
     public int maxRotateFunction(int[] nums) {

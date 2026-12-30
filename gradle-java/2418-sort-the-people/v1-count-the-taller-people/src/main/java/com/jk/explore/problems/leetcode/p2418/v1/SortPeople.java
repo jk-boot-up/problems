@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2418.v1;
 
-import java.util.*;
-
 public class SortPeople {
 
     public String[] sortPeople(String[] names, int[] heights) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1541.v2;
 
-import java.util.*;
-
 public class BalanceDoubleParentheses {
 
     public int minInsertions(String s) {

@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0120.v2;
 
-import java.util.*;
+import java.util.List;
 
 public class Triangle {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0516.v2;
 
-import java.util.*;
-
 public class LongestPalindromicSubsequence {
 
     public int longestPalindromeSubseq(String s) {

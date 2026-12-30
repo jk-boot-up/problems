@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0567.v1;
 
-import java.util.*;
-
 public class PermutationInString {
 
     public boolean checkInclusion(String s1, String s2) {

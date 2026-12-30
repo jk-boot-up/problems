@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2078.v2;
 
-import java.util.*;
-
 public class FurthestHouses {
 
     public int maxDistance(int[] colors) {

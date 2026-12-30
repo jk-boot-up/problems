@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1823.v2;
 
-import java.util.*;
-
 public class CircularGameWinner {
 
     public int findTheWinner(int n, int k) {

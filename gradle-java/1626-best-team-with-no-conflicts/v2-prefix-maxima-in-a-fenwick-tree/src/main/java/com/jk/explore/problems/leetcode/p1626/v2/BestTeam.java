@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p1626.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class BestTeam {
 
@@ -10,7 +10,7 @@ public class BestTeam {
         Arrays.sort(sorted);
         Integer[] order = new Integer[n];
         Arrays.setAll(order, i -> i);
-        Arrays.sort(order, (a, b) -> ages[a] != ages[b] ? ages[a] - ages[b] : scores[a] - scores[b]);
+        Arrays.sort(order, (a, b) -> ages[a] != ages[b] ? Integer.compare(ages[a], ages[b]) : Integer.compare(scores[a], scores[b]));
         int best = 0;
         for (int p : order) {
             int rank = Arrays.binarySearch(sorted, scores[p]), team = 0;

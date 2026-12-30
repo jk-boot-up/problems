@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2116.v2;
 
-import java.util.*;
-
 public class ParenthesesCanBeValid {
 
     public boolean canBeValid(String s, String locked) {

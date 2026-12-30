@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0409.v2;
 
-import java.util.*;
-
 public class LongestPalindrome {
 
     public int longestPalindrome(String s) {

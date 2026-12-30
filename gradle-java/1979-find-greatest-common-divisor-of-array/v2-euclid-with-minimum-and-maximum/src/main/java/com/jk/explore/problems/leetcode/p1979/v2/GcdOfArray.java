@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1979.v2;
 
-import java.util.*;
-
 public class GcdOfArray {
 
     public int findGCD(int[] nums) {

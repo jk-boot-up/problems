@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1537.v1;
 
-import java.util.*;
-
 public class MaximumPathScore {
 
     public int maxSum(int[] nums1, int[] nums2) {

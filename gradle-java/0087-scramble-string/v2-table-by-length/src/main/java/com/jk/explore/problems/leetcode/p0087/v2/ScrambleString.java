@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0087.v2;
 
-import java.util.*;
-
 public class ScrambleString {
 
     public boolean isScramble(String s1, String s2) {

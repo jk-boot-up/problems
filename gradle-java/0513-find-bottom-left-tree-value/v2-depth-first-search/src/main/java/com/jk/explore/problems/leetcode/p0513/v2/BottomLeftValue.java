@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0513.v2;
 
-import java.util.*;
-
 public class BottomLeftValue {
 
     private int deepest, value;

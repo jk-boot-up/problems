@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0594.v1;
 
-import java.util.*;
-
 public class LongestHarmoniousSubsequence {
 
     public int findLHS(int[] nums) {

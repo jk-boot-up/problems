@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1005.v2;
 
-import java.util.*;
-
 public class SumAfterNegations {
 
     public int largestSumAfterKNegations(int[] nums, int k) {

@@ -236,8 +236,6 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p2040.v2;
 
-import java.util.*;
-
 public class KthProduct {
 
     public long kthSmallestProduct(int[] nums1, int[] nums2, long k) {
@@ -255,7 +253,7 @@ public class KthProduct {
         for (long a : nums1) {
             int lo = 0, hi = nums2.length; // first index where &quot;product &lt;= v&quot; changes
             while (lo &lt; hi) {
-                int mid = (lo + hi) / 2;
+                int mid = (lo + hi) &gt;&gt;&gt; 1;
                 if (a * nums2[mid] &lt;= v == a &gt;= 0) lo = mid + 1;
                 else hi = mid;
             }

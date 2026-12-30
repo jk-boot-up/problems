@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2843.v2;
 
-import java.util.*;
-
 public class SymmetricIntegers {
 
     public int countSymmetricIntegers(int low, int high) {

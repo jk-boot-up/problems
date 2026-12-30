@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0523.v2;
 
-import java.util.*;
-
 public class ContinuousSubarraySum {
 
     public boolean checkSubarraySum(int[] nums, int k) {

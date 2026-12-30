@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0455.v1;
 
-import java.util.*;
-
 public class AssignCookies {
 
     public int findContentChildren(int[] g, int[] s) {

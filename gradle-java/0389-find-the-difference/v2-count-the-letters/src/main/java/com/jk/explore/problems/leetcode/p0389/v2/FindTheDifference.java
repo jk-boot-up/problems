@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0389.v2;
 
-import java.util.*;
-
 public class FindTheDifference {
 
     public char findTheDifference(String s, String t) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1049.v2;
 
-import java.util.*;
-
 public class LastStoneWeight {
 
     public int lastStoneWeightII(int[] stones) {

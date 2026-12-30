@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1004.v2;
 
-import java.util.*;
-
 public class MaxConsecutiveOnesIII {
 
     public int longestOnes(int[] nums, int k) {

@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0958.v2;
 
-import java.util.*;
+import java.util.LinkedList;
+import java.util.Queue;
 
 public class CompleteTree {
 

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p3136.v2;
 
-import java.util.*;
-
 public class ValidWord {
 
     public boolean isValid(String word) {

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0564.v2;
 
-import java.util.*;
-
 public class ClosestPalindrome {
 
     public String nearestPalindromic(String n) {

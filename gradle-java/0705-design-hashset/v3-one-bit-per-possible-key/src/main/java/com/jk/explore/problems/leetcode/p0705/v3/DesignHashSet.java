@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0705.v3;
 
-import java.util.*;
-
 public class DesignHashSet {
 
     private final long[] bits = new long[1_000_001 / 64 + 1];

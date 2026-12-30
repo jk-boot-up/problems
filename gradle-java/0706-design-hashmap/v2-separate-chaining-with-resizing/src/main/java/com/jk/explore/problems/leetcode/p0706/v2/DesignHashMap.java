@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0706.v2;
 
-import java.util.*;
-
 public class DesignHashMap {
 
     private static final class Node {

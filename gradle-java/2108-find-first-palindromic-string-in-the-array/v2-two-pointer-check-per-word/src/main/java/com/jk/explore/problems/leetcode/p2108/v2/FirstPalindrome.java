@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2108.v2;
 
-import java.util.*;
-
 public class FirstPalindrome {
 
     public String firstPalindrome(String[] words) {

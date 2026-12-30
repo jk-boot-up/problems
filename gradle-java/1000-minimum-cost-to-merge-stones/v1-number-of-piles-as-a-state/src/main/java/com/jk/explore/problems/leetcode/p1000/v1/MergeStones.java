@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1000.v1;
 
-import java.util.*;
-
 public class MergeStones {
 
     private static final int NONE = 1_000_000;

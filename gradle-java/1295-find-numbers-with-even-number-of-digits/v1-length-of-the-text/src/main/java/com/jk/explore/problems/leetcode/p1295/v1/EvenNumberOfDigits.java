@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1295.v1;
 
-import java.util.*;
-
 public class EvenNumberOfDigits {
 
     public int findNumbers(int[] nums) {

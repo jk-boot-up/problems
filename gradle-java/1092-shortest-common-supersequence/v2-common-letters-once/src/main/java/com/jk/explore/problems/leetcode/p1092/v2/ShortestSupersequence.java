@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1092.v2;
 
-import java.util.*;
-
 public class ShortestSupersequence {
 
     public String shortestCommonSupersequence(String str1, String str2) {

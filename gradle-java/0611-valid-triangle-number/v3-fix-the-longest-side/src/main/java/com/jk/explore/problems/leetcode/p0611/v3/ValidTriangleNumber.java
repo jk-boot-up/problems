@@ -1,6 +1,6 @@
 package com.jk.explore.problems.leetcode.p0611.v3;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class ValidTriangleNumber {
 

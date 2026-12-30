@@ -234,13 +234,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
     <div class="kbd"><kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> step · <kbd>1</kbd>–<kbd>9</kbd> pick scenario · <kbd>N</kbd> narration on/off</div>
     <details class="code card"><summary>☕ Java solution (v2)</summary><pre class="java"><code id="javacode">package com.jk.explore.problems.leetcode.p0406.v2;
 
-import java.util.*;
+import java.util.Arrays;
 
 public class QueueReconstruction {
 
     public int[][] reconstructQueue(int[][] people) {
         int[][] sorted = people.clone(), queue = new int[people.length][];
-        Arrays.sort(sorted, (a, b) -&gt; a[0] != b[0] ? a[0] - b[0] : b[1] - a[1]);
+        Arrays.sort(sorted, (a, b) -&gt; a[0] != b[0] ? Integer.compare(a[0], b[0]) : Integer.compare(b[1], a[1]));
         for (int[] person : sorted) {
             int place = 0;
             for (int free = person[1]; free &gt; 0 || queue[place] != null; place++) if (queue[place] == null) free--;

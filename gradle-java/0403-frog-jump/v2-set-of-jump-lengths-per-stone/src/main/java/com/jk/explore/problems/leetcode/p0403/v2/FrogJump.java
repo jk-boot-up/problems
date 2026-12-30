@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0403.v2;
 
-import java.util.*;
-
 public class FrogJump {
 
     public boolean canCross(int[] stones) {

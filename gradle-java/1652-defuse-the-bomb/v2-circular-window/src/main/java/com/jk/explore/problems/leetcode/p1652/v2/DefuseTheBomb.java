@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1652.v2;
 
-import java.util.*;
-
 public class DefuseTheBomb {
 
     public int[] decrypt(int[] code, int k) {

@@ -1,6 +1,8 @@
 package com.jk.explore.problems.leetcode.p0382.v1;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Random;
 
 public class LinkedListRandomNode {
 

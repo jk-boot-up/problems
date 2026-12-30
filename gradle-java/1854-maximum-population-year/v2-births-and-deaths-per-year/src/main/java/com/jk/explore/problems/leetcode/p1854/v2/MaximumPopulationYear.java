@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1854.v2;
 
-import java.util.*;
-
 public class MaximumPopulationYear {
 
     public int maximumPopulation(int[][] logs) {

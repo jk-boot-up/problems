@@ -1,6 +1,7 @@
 package com.jk.explore.problems.leetcode.p0530.v1;
 
-import java.util.*;
+import java.util.List;
+import java.util.Objects;
 
 public class MinimumDifferenceBST {
 

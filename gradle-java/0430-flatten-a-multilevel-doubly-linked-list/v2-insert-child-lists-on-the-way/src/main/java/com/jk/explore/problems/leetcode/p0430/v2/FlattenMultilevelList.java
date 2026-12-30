@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p0430.v2;
 
-import java.util.*;
-
 public class FlattenMultilevelList {
 
     static class Node {

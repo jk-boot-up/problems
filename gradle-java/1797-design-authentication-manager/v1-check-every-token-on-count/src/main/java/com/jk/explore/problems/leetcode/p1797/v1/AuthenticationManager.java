@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p1797.v1;
 
-import java.util.*;
-
 public class AuthenticationManager {
 
     private final int timeToLive;

@@ -1,7 +1,5 @@
 package com.jk.explore.problems.leetcode.p2024.v1;
 
-import java.util.*;
-
 public class ExamConfusion {
 
     public int maxConsecutiveAnswers(String answerKey, int k) {
