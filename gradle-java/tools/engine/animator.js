@@ -282,8 +282,8 @@
     try { localStorage.setItem('algo-theme', t); } catch (e) { }
     document.querySelectorAll('.themes button').forEach(b => b.classList.toggle('on', b.dataset.theme === t));
   }
-  /* Prefer a female English voice: "Amy" first, then well-known female system voices. */
-  const FEMALE = [/\bamy\b/i, /uk english female/i, /\b(aria|jenny|libby|sonia|zira|hazel|susan|emma|ava|allison|samantha|serena|kate|karen|moira|tessa|fiona|victoria|joanna|salli|kimberly|olivia|natasha|clara)\b/i, /female/i, /woman/i];
+  /* Prefer a female English voice: "Samantha" first, then "Amy", then other well-known female system voices. */
+  const FEMALE = [/\bsamantha\b/i, /\bamy\b/i, /uk english female/i, /\b(aria|jenny|libby|sonia|zira|hazel|susan|emma|ava|allison|serena|kate|karen|moira|tessa|fiona|victoria|joanna|salli|kimberly|olivia|natasha|clara)\b/i, /female/i, /woman/i];
   function rankVoice(v) {
     const i = FEMALE.findIndex(re => re.test(v.name));
     return (i < 0 ? 50 : i) + (/en[-_]GB/i.test(v.lang) ? 0 : 0.5);
@@ -294,10 +294,10 @@
     const sel = $('voice');
     sel.innerHTML = vs.map((v, i) => `<option value="${i}">${esc(v.name)}${rankVoice(v) < 50 ? ' ♀' : ''}</option>`).join('') || '<option>default voice</option>';
     let saved = null;
-    try { saved = localStorage.getItem('algo-voice'); } catch (e) { }
+    try { saved = localStorage.getItem('algo-narrator'); } catch (e) { }
     voice = vs.find(v => v.name === saved) || vs[0] || null;
     if (voice) sel.value = String(vs.indexOf(voice));
-    sel.onchange = () => { voice = vs[+sel.value] || null; try { localStorage.setItem('algo-voice', voice ? voice.name : ''); } catch (e) { } };
+    sel.onchange = () => { voice = vs[+sel.value] || null; try { localStorage.setItem('algo-narrator', voice ? voice.name : ''); } catch (e) { } };
   }
   function setVoiceOn(on) {
     voiceOn = on;

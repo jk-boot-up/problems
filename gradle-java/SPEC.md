@@ -45,6 +45,9 @@ Each problem has its own folder, `NNNN-slug/`, with a README holding the stateme
 
 Every variant has `animation/index.html`, a single file that works offline.
 
+The narration uses the voice "Samantha" by default when the computer has it (Apple devices do), and otherwise another female English voice.
+The voice picked in the player is remembered.
+
 * **Walkthrough:** the algorithm is animated step by step on real input, with play, pause, step and speed controls.
 * **Audio narration:** each step is read aloud by the browser. A button (or the `N` key) turns the audio **on or off**, and the choice is remembered.
   With the audio off, the same text is still shown.

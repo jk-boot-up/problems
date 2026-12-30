@@ -420,7 +420,7 @@ def animation_html(p, vs, v, solution_src):
       <button id="last" title="Last step">⏭</button>
       <select id="speed" title="Speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
       <button id="voiceOn" class="toggle on" aria-pressed="true" title="Turn spoken narration on or off (N)">🔊 Narration on</button>
-      <select id="voice" title="Narrator voice (female voices marked ♀; Amy preferred when installed)"></select>
+      <select id="voice" title="Narrator voice (female voices marked ♀; Samantha preferred when installed)"></select>
       <span id="counter"></span>
     </div>
     <div id="timeline" title="Jump to a step"></div>
@@ -520,7 +520,7 @@ Open [`animation/index.html`](animation/index.html) in a browser. It has three t
 
 * **Problem:** the statement and the key idea.
 * **Walkthrough:** pick a scenario and press **Play**. Each step is animated and read aloud by your browser's speech
-  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Amy when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
+  engine (use the 🔊 *Narration* button to turn the voice on or off; a female voice, Samantha when installed, is preferred). Keys: space = play/pause, ← / → = step, 1–9 = scenario.
 * **Complexity:** time and space cost, plotted against the common growth curves{", and compared with the other approaches" if others else ""}.
 
 Switch between Light, Medium and Dark themes in the header.
