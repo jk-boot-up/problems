@@ -1,6 +1,8 @@
 # problems
 Explore general problems and solutions
 
+**The website: <https://jk-boot-up.github.io/problems/>**, with every problem and its animations.
+
 ## LeetCode problems (Java 25 + Gradle)
 
 All LeetCode solutions live in [`gradle-java/`](gradle-java/):

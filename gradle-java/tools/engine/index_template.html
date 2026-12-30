@@ -34,12 +34,18 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .num{color:var(--mut);font-variant-numeric:tabular-nums}
 .stage td{background:var(--panel2);padding:14px 12px}.stage b{font-size:16px}.stage span{color:var(--mut);display:block;margin-top:3px}
 .empty{padding:30px;text-align:center;color:var(--mut)}
+@media (max-width:820px){
+  header{position:static}thead{display:none}
+  table,tbody,tr,td{display:block}
+  tr{padding:8px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 12px}
+  td.num{display:inline-block;padding-right:0}.v{display:block;white-space:normal}
+}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <h1>LeetCode problem index</h1>
-  <div class="sub">Follow the learning order from top to bottom: each stage builds on the ones before it, and goes from easy to hard. Every problem is its own folder; every approach (v1, v2, …) is a standalone Java __JAVA__ / Gradle __GRADLE__ project with tests and a narrated animation.</div>
+  <div class="sub">Follow the learning order from top to bottom: each stage builds on the ones before it, and goes from easy to hard. Every problem is its own folder; every approach (v1, v2, …) is a standalone Java __JAVA__ / Gradle __GRADLE__ project with tests and a narrated animation. <a href="https://github.com/jk-boot-up/problems">All the code is on GitHub</a>. There is also a <a href="LEARNING_ORDER.html">checklist that remembers your progress</a>.</div>
   <div class="bar">
     <input id="q" placeholder="Search by number, title, topic or approach…" autofocus>
     <select id="diff"><option value="">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option></select>
@@ -60,6 +66,9 @@ const DATA = __DATA__;
 const STAGES = __STAGES__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// On the website, a problem's page is its folder on GitHub; in a copy on your computer, it is the README file.
+const GITHUB = 'https://github.com/jk-boot-up/problems/tree/master/gradle-java/';
+const doc = dir => location.protocol === 'file:' ? `${dir}/README.md` : GITHUB + dir;
 const order = { Easy: 0, Medium: 1, Hard: 2 };
 let sortKey = 'i', sortDir = 1;
 [...new Set(DATA.map(p => p.topic))].sort().forEach(t => $('topic').insertAdjacentHTML('beforeend', `<option>${esc(t)}</option>`));
@@ -70,7 +79,7 @@ function render() {
   rows.sort((a, b) => { const x = sortKey === 'diff' ? order[a.diff] - order[b.diff] : a[sortKey] < b[sortKey] ? -1 : a[sortKey] > b[sortKey] ? 1 : 0; return x * sortDir; });
   const staged = sortKey === 'i' && sortDir === 1; let last = -1;
   const head = p => { if (!staged || p.stage === last) return ''; last = p.stage; const n = rows.filter(r => r.stage === p.stage).length; return `<tr class="stage"><td colspan="7"><b>Stage ${p.stage + 1}: ${esc(STAGES[p.stage][0])}</b> <small class="num">${n} problems</small><span>${esc(STAGES[p.stage][1])}</span></td></tr>`; };
-  $('rows').innerHTML = rows.map(p => `${head(p)}<tr><td class="num">${p.i}</td><td class="num">${p.num}</td><td><a href="${p.dir}/README.md">${esc(p.title)}</a></td><td><span class="d ${p.diff}">${p.diff}</span></td><td>${esc(p.topic)}</td><td class="num">${p.companies || '–'}</td><td>${p.versions.map(v => `<span class="v"><a href="${p.dir}/${v.dir}/README.md">${v.v}</a> <small>${esc(v.name)} · time ${esc(v.time)} · space ${esc(v.space)}</small> <a href="${p.dir}/${v.dir}/animation/index.html" title="Open the animation">▶</a></span>`).join('<br>')}</td></tr>`).join('') || '<tr><td colspan="7" class="empty">No problems match.</td></tr>';
+  $('rows').innerHTML = rows.map(p => `${head(p)}<tr><td class="num">${p.i}</td><td class="num">${p.num}</td><td><a href="${doc(p.dir)}">${esc(p.title)}</a></td><td><span class="d ${p.diff}">${p.diff}</span></td><td>${esc(p.topic)}</td><td class="num">${p.companies || '–'}</td><td>${p.versions.map(v => `<span class="v"><a href="${doc(`${p.dir}/${v.dir}`)}">${v.v}</a> <small>${esc(v.name)} · time ${esc(v.time)} · space ${esc(v.space)}</small> <a href="${p.dir}/${v.dir}/animation/index.html" title="Open the animation">▶</a></span>`).join('<br>')}</td></tr>`).join('') || '<tr><td colspan="7" class="empty">No problems match.</td></tr>';
   const by = k => DATA.filter(p => p.diff === k).length;
   $('stats').innerHTML = `<span class="chip">${rows.length} of ${DATA.length} problems</span><span class="chip">${DATA.reduce((s, p) => s + p.versions.length, 0)} projects</span><span class="chip">Easy ${by('Easy')}</span><span class="chip">Medium ${by('Medium')}</span><span class="chip">Hard ${by('Hard')}</span>`;
 }
