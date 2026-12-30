@@ -57,7 +57,7 @@ The voice picked in the player is remembered.
 ## 4. Index
 
 * `index.html` (searchable) and `README.md` list every problem, approach and animation.
-* In `index.html`, the problem titles and the version names open the animation player directly; separate "code" links open the project. All of them open in a new tab.
+* In `index.html`, the problem titles and the version names open the animation player directly; separate "code" links open the project, and "how to run" links open the run guide of the version. All of them open in a new tab.
 * The default order is the **best order for learning**: stages that build on each other, from arrays to advanced structures; easy to hard
   within a stage; most asked by companies first within a difficulty.
 * `index.html` can also be sorted by number of companies or by LeetCode number.
