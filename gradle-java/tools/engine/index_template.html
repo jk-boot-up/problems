@@ -31,6 +31,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .Easy{background:var(--okbg);color:var(--ok)}.Medium{background:var(--curbg);color:var(--cur)}.Hard{background:var(--badbg);color:var(--bad)}
 .v{display:inline-block;margin:0 6px 4px 0;font-size:13px;white-space:nowrap}
 .v small{color:var(--mut)}
+.code{color:var(--mut);font-size:12px;text-decoration:underline}
 .num{color:var(--mut);font-variant-numeric:tabular-nums}
 .stage td{background:var(--panel2);padding:14px 12px}.stage b{font-size:16px}.stage span{color:var(--mut);display:block;margin-top:3px}
 .empty{padding:30px;text-align:center;color:var(--mut)}
@@ -57,7 +58,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 </div></header>
 <main class="wrap">
   <table>
-    <thead><tr><th data-k="i">#</th><th data-k="num">LeetCode</th><th data-k="title">Problem</th><th data-k="diff">Difficulty</th><th data-k="topic">Topic</th><th data-k="companies" title="Number of companies known to ask it">Companies</th><th>Approaches (project · animation)</th></tr></thead>
+    <thead><tr><th data-k="i">#</th><th data-k="num">LeetCode</th><th data-k="title">Problem</th><th data-k="diff">Difficulty</th><th data-k="topic">Topic</th><th data-k="companies" title="Number of companies known to ask it">Companies</th><th>Approaches (▶ animation · code)</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 </main>
@@ -66,6 +67,8 @@ const DATA = __DATA__;
 const STAGES = __STAGES__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Titles and versions open the animation; "code" opens the project.
+const anim = (p, v) => `${p.dir}/${v.dir}/animation/index.html#walk`;
 // On the website, a problem's page is its folder on GitHub; in a copy on your computer, it is the README file.
 const GITHUB = 'https://github.com/jk-boot-up/problems/tree/master/gradle-java/';
 const doc = dir => location.protocol === 'file:' ? `${dir}/README.md` : GITHUB + dir;
@@ -79,7 +82,7 @@ function render() {
   rows.sort((a, b) => { const x = sortKey === 'diff' ? order[a.diff] - order[b.diff] : a[sortKey] < b[sortKey] ? -1 : a[sortKey] > b[sortKey] ? 1 : 0; return x * sortDir; });
   const staged = sortKey === 'i' && sortDir === 1; let last = -1;
   const head = p => { if (!staged || p.stage === last) return ''; last = p.stage; const n = rows.filter(r => r.stage === p.stage).length; return `<tr class="stage"><td colspan="7"><b>Stage ${p.stage + 1}: ${esc(STAGES[p.stage][0])}</b> <small class="num">${n} problems</small><span>${esc(STAGES[p.stage][1])}</span></td></tr>`; };
-  $('rows').innerHTML = rows.map(p => `${head(p)}<tr><td class="num">${p.i}</td><td class="num">${p.num}</td><td><a href="${doc(p.dir)}">${esc(p.title)}</a></td><td><span class="d ${p.diff}">${p.diff}</span></td><td>${esc(p.topic)}</td><td class="num">${p.companies || '–'}</td><td>${p.versions.map(v => `<span class="v"><a href="${doc(`${p.dir}/${v.dir}`)}">${v.v}</a> <small>${esc(v.name)} · time ${esc(v.time)} · space ${esc(v.space)}</small> <a href="${p.dir}/${v.dir}/animation/index.html" title="Open the animation">▶</a></span>`).join('<br>')}</td></tr>`).join('') || '<tr><td colspan="7" class="empty">No problems match.</td></tr>';
+  $('rows').innerHTML = rows.map(p => `${head(p)}<tr><td class="num">${p.i}</td><td class="num">${p.num}</td><td><a href="${anim(p, p.versions[0])}" title="Open the animation of ${p.versions[0].v}">${esc(p.title)}</a> <a class="code" href="${doc(p.dir)}">code</a></td><td><span class="d ${p.diff}">${p.diff}</span></td><td>${esc(p.topic)}</td><td class="num">${p.companies || '–'}</td><td>${p.versions.map(v => `<span class="v"><a href="${anim(p, v)}" title="Open the animation">▶ ${v.v} ${esc(v.name)}</a> <small>time ${esc(v.time)} · space ${esc(v.space)}</small> <a class="code" href="${doc(`${p.dir}/${v.dir}`)}">code</a></span>`).join('<br>')}</td></tr>`).join('') || '<tr><td colspan="7" class="empty">No problems match.</td></tr>';
   const by = k => DATA.filter(p => p.diff === k).length;
   $('stats').innerHTML = `<span class="chip">${rows.length} of ${DATA.length} problems</span><span class="chip">${DATA.reduce((s, p) => s + p.versions.length, 0)} projects</span><span class="chip">Easy ${by('Easy')}</span><span class="chip">Medium ${by('Medium')}</span><span class="chip">Hard ${by('Hard')}</span>`;
 }

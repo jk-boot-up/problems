@@ -619,6 +619,7 @@ window.PROBLEM = {"num": 1160, "title": "Find Words That Can Be Formed by Charac
     if (synth) { loadVoices(); synth.onvoiceschanged = loadVoices; setVoiceOn(pref === 'on'); }
     else { setVoiceOn(false); $('voiceOn').disabled = true; $('voiceOn').title = 'This browser has no speech synthesis'; }
     selectScenario(0);
+    if (location.hash === '#walk') tab('walk'); // links from the index open straight on the animation
   });
 })();
 </script>

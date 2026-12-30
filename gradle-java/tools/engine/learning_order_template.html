@@ -79,8 +79,12 @@ boxes.forEach(b => { b.checked = done.has(b.value); b.onchange = () => { b.check
 $('first').onchange = () => { $('list').classList.toggle('first', $('first').checked); count(); };
 function setTheme(t) { document.documentElement.dataset.theme = t; save('algo-theme', t); document.querySelectorAll('.themes button').forEach(b => b.classList.toggle('on', b.dataset.theme === t)); }
 document.querySelectorAll('.themes button').forEach(b => (b.onclick = () => setTheme(b.dataset.theme)));
-// On the website, a problem's page is its folder on GitHub; in a copy on your computer, it is the README file.
-if (location.protocol !== 'file:') document.querySelectorAll('a[href$="/README.md"]').forEach(a => { a.href = 'https://github.com/jk-boot-up/problems/tree/master/gradle-java/' + a.getAttribute('href').replace(/\/README\.md$/, ''); });
+// Titles and version links open the animation straight on the walkthrough.
+document.querySelectorAll('.p').forEach(p => {
+  const links = p.querySelectorAll('.v a');
+  links.forEach(a => { a.href = a.getAttribute('href') + '#walk'; });
+  p.querySelector('.t a').href = links[0].getAttribute('href');
+});
 setTheme(load('algo-theme', 'dark'));
 count();
 </script>

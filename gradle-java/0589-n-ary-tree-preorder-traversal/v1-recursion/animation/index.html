@@ -632,6 +632,7 @@ window.PROBLEM = {"num": 589, "title": "N-ary Tree Preorder Traversal", "idea": 
     if (synth) { loadVoices(); synth.onvoiceschanged = loadVoices; setVoiceOn(pref === 'on'); }
     else { setVoiceOn(false); $('voiceOn').disabled = true; $('voiceOn').title = 'This browser has no speech synthesis'; }
     selectScenario(0);
+    if (location.hash === '#walk') tab('walk'); // links from the index open straight on the animation
   });
 })();
 </script>

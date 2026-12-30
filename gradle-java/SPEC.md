@@ -54,6 +54,7 @@ Every variant has `animation/index.html`, a single file that works offline.
 ## 4. Index
 
 * `index.html` (searchable) and `README.md` list every problem, approach and animation.
+* In `index.html`, the problem titles and the version names open the animation player directly; separate "code" links open the project.
 * The default order is the **best order for learning**: stages that build on each other, from arrays to advanced structures; easy to hard
   within a stage; most asked by companies first within a difficulty.
 * `index.html` can also be sorted by number of companies or by LeetCode number.
