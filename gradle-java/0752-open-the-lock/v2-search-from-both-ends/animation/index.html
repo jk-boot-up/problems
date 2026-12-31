@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -279,6 +286,7 @@ public class OpenTheLock {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 752, "title": "Open the Lock", "idea": "Two searches meet in the middle and see far fewer combinations.", "time": "O(10\u2074 \u00b7 8 \u00b7 4)", "timeWhy": "in the worst case as before; usually only a small part of it.", "space": "O(10\u2074)", "spaceWhy": "visited combinations.", "tc": "exp", "sc": "exp"};
 /*

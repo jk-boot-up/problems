@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -266,6 +273,7 @@ public class PaintGrid {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 1411, "title": "Number of Ways to Paint N \u00d7 3 Grid", "idea": "Rows have only two kinds of patterns, and the step to the next row is always the same matrix.", "time": "O(log n)", "timeWhy": "one squaring per bit of `n`.", "space": "O(1)", "spaceWhy": "2 \u00d7 2 matrices.", "tc": "log", "sc": "1"};
 /*

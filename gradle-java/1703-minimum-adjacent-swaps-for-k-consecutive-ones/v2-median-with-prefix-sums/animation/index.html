@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -267,6 +274,7 @@ public class ConsecutiveOnes {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 1703, "title": "Minimum Adjacent Swaps for K Consecutive Ones", "idea": "Subtract from each position its rank; then all ones must move to the same place, best to the median.", "time": "O(n)", "timeWhy": "one pass for `q`, one over the windows.", "space": "O(n)", "spaceWhy": "prefix sums.", "tc": "n", "sc": "n"};
 /*

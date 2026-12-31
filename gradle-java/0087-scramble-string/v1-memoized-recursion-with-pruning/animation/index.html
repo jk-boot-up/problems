@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -275,6 +282,7 @@ public class ScrambleString {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 87, "title": "Scramble String", "idea": "s2 is a scramble of s1 if some split of s1 matches s2's halves either in order or swapped, recursively.", "time": "O(n\u2074)", "timeWhy": "O(n\u00b3) distinct substring pairs, each trying O(n) splits.", "space": "O(n\u00b3)", "spaceWhy": "the memo.", "tc": "n", "sc": "n3"};
 /*

@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -272,6 +279,7 @@ public class RemoveConflictingPair {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 3480, "title": "Maximize Subarrays After Removing One Conflicting Pair", "idea": "For each right end, only the largest left partner limits the start; removing it gives the way to the second largest.", "time": "O(n + p)", "timeWhy": "`p` pairs, each processed once.", "space": "O(n + p)", "spaceWhy": "the partners by right number and the gains.", "tc": "n", "sc": "n"};
 /*

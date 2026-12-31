@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -320,6 +327,7 @@ public class ContainVirus {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 749, "title": "Contain Virus", "idea": "Join infected neighbours, then let every healthy cell look at the regions around it.", "time": "O(d \u00b7 m \u00b7 n)", "timeWhy": "`d` days, at most about `m + n`; the union-find steps are practically constant.", "space": "O(m \u00b7 n)", "spaceWhy": "parents, counters and the next state.", "tc": "n3", "sc": "n2"};
 /*

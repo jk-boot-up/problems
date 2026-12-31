@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -269,6 +276,7 @@ public class MinRemoveToMakeValid {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 1249, "title": "Minimum Remove to Make Valid Parentheses", "idea": "Unmatched ')' are found left to right; '(' still open at the end are unmatched too; delete exactly those.", "time": "O(n)", "timeWhy": "one pass and one for the deletion.", "space": "O(n)", "spaceWhy": "the stack and the marked positions.", "tc": "n", "sc": "n"};
 /*

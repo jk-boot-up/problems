@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -256,6 +263,7 @@ public class UniqueBSTs {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 96, "title": "Unique Binary Search Trees", "idea": "Choosing root r splits 1..n into r\u22121 left values and n\u2212r right values: G(n) = \u03a3 G(r\u22121)\u00b7G(n\u2212r) (Catalan numbers).", "time": "O(n\u00b2)", "timeWhy": "n sizes \u00d7 up to n roots.", "space": "O(n)", "spaceWhy": "the G array.", "tc": "n2", "sc": "n"};
 /*

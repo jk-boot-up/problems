@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -277,6 +284,7 @@ public class EvaluateDivision {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 399, "title": "Evaluate Division", "idea": "Each equation a / b = k is an edge a \u2192 b with weight k (and b \u2192 a with 1/k); a query is a path product.", "time": "O(Q\u00b7(V + E))", "timeWhy": "one graph search per query.", "space": "O(V + E)", "spaceWhy": "the adjacency maps.", "tc": "n", "sc": "n"};
 /*

@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -263,6 +270,7 @@ public class WindowXSum {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 3318, "title": "Find X-Sum of All K-Long Subarrays I", "idea": "Count and sort the values of each window from the beginning.", "time": "O(n \u00b7 (k + 50 \u00b7 x))", "timeWhy": "each window is counted, and the maximum is searched `x` times.", "space": "O(1)", "spaceWhy": "51 counters per window.", "tc": "n2", "sc": "1"};
 /*

@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -266,6 +273,7 @@ public class ImageOverlap {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 835, "title": "Image Overlap", "idea": "Each pair of ones asks for one translation; count which one is asked for most.", "time": "O(n\u00b2 + k\u2081 \u00b7 k\u2082)", "timeWhy": "`k\u2081` and `k\u2082` ones; O(n\u2074) if the images are full.", "space": "O(n\u00b2)", "spaceWhy": "the lists of ones and the counters.", "tc": "exp", "sc": "n2"};
 /*

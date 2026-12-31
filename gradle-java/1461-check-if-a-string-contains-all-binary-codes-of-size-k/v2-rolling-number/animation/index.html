@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -262,6 +269,7 @@ public class AllBinaryCodes {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 1461, "title": "Check If a String Contains All Binary Codes of Size K", "idea": "The code in the window is a number; one shift moves the window by one character.", "time": "O(n + 2^k)", "timeWhy": "constant work per character.", "space": "O(2^k)", "spaceWhy": "one mark per code. If `2^k > n`, the answer is false anyway.", "tc": "exp", "sc": "exp"};
 /*

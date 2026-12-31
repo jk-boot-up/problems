@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -263,6 +270,7 @@ public class DiceRollsTargetSum {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 1155, "title": "Number of Dice Rolls With Target Sum", "idea": "ways[d][s] adds up ways[d \u2212 1][s \u2212 f] over every face f of the last die.", "time": "O(n \u00b7 target \u00b7 k)", "timeWhy": "`k` faces for each pair of dice and sum.", "space": "O(target)", "spaceWhy": "two rows.", "tc": "n2", "sc": "n"};
 /*

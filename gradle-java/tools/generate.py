@@ -453,6 +453,7 @@ def animation_html(p, vs, v, solution_src):
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {json.dumps(meta)};
 {js}</script>

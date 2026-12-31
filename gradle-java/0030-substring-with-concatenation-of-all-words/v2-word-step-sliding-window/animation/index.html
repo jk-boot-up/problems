@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -293,6 +300,7 @@ public class SubstringConcatenation {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 30, "title": "Substring with Concatenation of All Words", "idea": "All words share one length L, so slide a word-sized window for each of the L starting offsets, counting words in the window.", "time": "O(n\u00b7L)", "timeWhy": "L offsets, each scanning about n / L words, and each word costs O(L) to cut out and hash.", "space": "O(k)", "spaceWhy": "the two word-count maps.", "tc": "n2", "sc": "n"};
 /*

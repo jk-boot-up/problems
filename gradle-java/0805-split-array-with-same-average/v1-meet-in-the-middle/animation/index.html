@@ -176,6 +176,13 @@ table.cmp tr.on td{background:var(--panel2);font-weight:700}
 #controls button.toggle.on{border-color:var(--ok);color:var(--ok);background:var(--ok-bg)}
 #controls button.toggle:not(.on){color:var(--mut)}
 #controls select:disabled{opacity:.45}
+/* ---------- phones: the tabs stay on one line, and move sideways when they do not fit ---------- */
+@media (max-width:700px){
+nav.tabs{overflow-x:auto;scrollbar-width:none;padding:0 12px}
+nav.tabs button,nav.tabs a{white-space:nowrap;flex:none}
+nav.tabs button .n{display:none}
+nav.tabs .spacer{display:none}
+}
 </style>
 </head>
 <body>
@@ -272,6 +279,7 @@ public class SplitSameAverage {
   </section>
 </main>
 <script src="https://jk-boot-up.github.io/voice/amy.js"></script>
+<script src="https://jk-boot-up.github.io/player/player.js"></script>
 <script>
 window.PROBLEM = {"num": 805, "title": "Split Array With Same Average", "idea": "Shift the numbers so that the average is 0, and combine the subset sums of both halves.", "time": "O(2^(n/2))", "timeWhy": "about 2 \u00b7 32768 subsets for 30 numbers.", "space": "O(2^(n/2))", "spaceWhy": "the sums of the left half.", "tc": "exp", "sc": "exp"};
 /*
