@@ -47,7 +47,7 @@ Each problem has its own folder, `NNNN-slug/`, with a README holding the stateme
 
 Every variant has `animation/index.html`, a single file that works offline.
 
-The narration uses the voice "Samantha" by default when the computer has it (Apple devices do), and otherwise another female English voice.
+The narration uses the voice "Amy" by default. She runs in the browser and comes from `https://jk-boot-up.github.io/voice/amy.js`, so she sounds the same on every computer; the list on the page also has the computer's own voices, which read when Amy cannot be loaded.
 The voice picked in the player is remembered.
 
 * **Walkthrough:** the algorithm is animated step by step on real input, with play, pause, step and speed controls.

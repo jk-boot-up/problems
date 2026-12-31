@@ -220,7 +220,8 @@
   /* ---------- player ---------- */
   let cur = 0, playing = false, token = 0, voiceOn = true, rate = 1, voice = null, timer = null, scIdx = 0;
   const $ = id => document.getElementById(id);
-  const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+  /* amy.js adds Amy to the computer's voices. Without it, for example offline, the computer's own voices read. */
+  const amy = window.amySpeech || null, synth = amy || window.speechSynthesis || null;
 
   function compPrev(i, c) {
     if (i <= 0) return null;
@@ -240,13 +241,15 @@
     const est = Math.max(1500, text.split(/\s+/).length * 400) / rate;
     const finish = () => { if (my !== token) return; $('narr').classList.remove('speaking'); clearTimeout(timer); timer = setTimeout(() => my === token && done && done(), 450 / rate); };
     if (voiceOn && synth) {
-      const u = new SpeechSynthesisUtterance(text);
+      const u = amy ? { text } : new SpeechSynthesisUtterance(text);
       u.rate = rate; u.pitch = 1.05; if (voice) { u.voice = voice; u.lang = voice.lang; }
       let ended = false;
-      u.onstart = () => my === token && $('narr').classList.add('speaking');
-      u.onend = u.onerror = () => { if (!ended) { ended = true; finish(); } };
+      const end = () => { if (!ended) { ended = true; finish(); } };
+      const guard = ms => { clearTimeout(timer); timer = setTimeout(() => my === token && end(), ms); }; // if no end is reported
+      u.onstart = () => { if (my !== token) return; $('narr').classList.add('speaking'); guard(est * 2.5 + 5000); prepare(cur + 1); };
+      u.onend = u.onerror = end;
+      guard(amy && voice && voice.amy ? 90000 : est * 2.5 + 3000); // the first time, Amy has to be downloaded
       synth.speak(u);
-      timer = setTimeout(() => { if (!ended) { ended = true; finish(); } }, est * 2.5 + 3000); // safety net
     } else timer = setTimeout(finish, est);
   }
   function loop() {
@@ -282,8 +285,9 @@
     try { localStorage.setItem('algo-theme', t); } catch (e) { }
     document.querySelectorAll('.themes button').forEach(b => b.classList.toggle('on', b.dataset.theme === t));
   }
-  /* Prefer a female English voice: "Samantha" first, then "Amy", then other well-known female system voices. */
-  const FEMALE = [/\bsamantha\b/i, /\bamy\b/i, /uk english female/i, /\b(aria|jenny|libby|sonia|zira|hazel|susan|emma|ava|allison|serena|kate|karen|moira|tessa|fiona|victoria|joanna|salli|kimberly|olivia|natasha|clara)\b/i, /female/i, /woman/i];
+  /* Amy is the default: she comes with the page, so she sounds the same on every computer. After her come the computer's own
+     English voices, "Samantha" and other well-known female ones first. */
+  const FEMALE = [/^amy$/i, /\bsamantha\b/i, /uk english female/i, /\b(aria|jenny|libby|sonia|zira|hazel|susan|emma|ava|allison|serena|kate|karen|moira|tessa|fiona|victoria|joanna|salli|kimberly|olivia|natasha|clara)\b/i, /female/i, /woman/i];
   function rankVoice(v) {
     const i = FEMALE.findIndex(re => re.test(v.name));
     return (i < 0 ? 50 : i) + (/en[-_]GB/i.test(v.lang) ? 0 : 0.5);
@@ -293,12 +297,14 @@
     const vs = synth.getVoices().filter(v => /^en/i.test(v.lang)).sort((a, b) => rankVoice(a) - rankVoice(b));
     const sel = $('voice');
     sel.innerHTML = vs.map((v, i) => `<option value="${i}">${esc(v.name)}${rankVoice(v) < 50 ? ' ♀' : ''}</option>`).join('') || '<option>default voice</option>';
-    let saved = null;
-    try { saved = localStorage.getItem('algo-narrator'); } catch (e) { }
-    voice = vs.find(v => v.name === saved) || vs[0] || null;
+    const chosen = amy && amy.chosen();
+    voice = vs.find(v => chosen && v.name === chosen.name) || vs[0] || null;
     if (voice) sel.value = String(vs.indexOf(voice));
-    sel.onchange = () => { voice = vs[+sel.value] || null; try { localStorage.setItem('algo-narrator', voice ? voice.name : ''); } catch (e) { } };
+    sel.onchange = () => { voice = vs[+sel.value] || null; if (voice && amy) amy.choose(voice); };
+    prepare(cur);
   }
+  /* Amy makes the sound of a step before it is needed. */
+  function prepare(i) { if (amy && voiceOn && frames[i]) amy.prepare(frames[i].say, rate); }
   function setVoiceOn(on) {
     voiceOn = on;
     const b = $('voiceOn');
